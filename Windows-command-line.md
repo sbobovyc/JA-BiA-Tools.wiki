@@ -6,11 +6,11 @@
 ## Changing directories
 1. To change to the C drive, type:  
 cd C:\
-2. To change to Steam directory, type:
+2. To change to Steam directory, type:  
 cd "C:\Program Files (x86)\Steam"
 
 ## Using tab completion
-1. type the following:
+1. type the following:  
 cd C:\Program
 2. now hit the tab key
 3. hit it again
