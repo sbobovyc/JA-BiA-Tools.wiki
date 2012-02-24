@@ -7,3 +7,4 @@ bin_win32\configs\clothings.txt - a config file that contains various informatio
 
 Explanation
 The following is a sample config for a tan bandana from clothings.txt.
+![clothing_cfg](http://github.com/sbobovyc/JA-BiA-Tools/raw/master/doc/clothing_config.png)
