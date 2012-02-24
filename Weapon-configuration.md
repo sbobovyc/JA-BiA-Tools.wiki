@@ -8,4 +8,6 @@ Explain how weapon/item icons are referenced and stored by the game.
 
 ## Explanation
 The following is a sample config for an AK 47 rifle from weapons.txt.
-![cv](http://sites.google.com/site/sbobovyc/_/rsrc/1328919542990/ja-bia/weapon-icons/weapon_config.png)
+![weapon_cfg](http://sites.google.com/site/sbobovyc/_/rsrc/1328919542990/ja-bia/weapon-icons/weapon_config.png)
+The AK47's picture is stored in ui_equipment_pictures_1.dds. The file is divided into a grid, with the top left corner being grid (0,0).  
+In the AK47's config file, the line "Picture 1 3 4 3" tells us that the AK47's pictures resides in this file, and that it is located starting at row 4 and column 3 and that it takes up 3 rows.
