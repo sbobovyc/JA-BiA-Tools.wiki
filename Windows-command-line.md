@@ -4,7 +4,7 @@
 3. once Windows finds the program, hit enter
 
 ## Changing directories
-1. To change to the C drive, type: 
+1. To change to the C drive, type:  
 cd C:\
 2. To change to Steam directory, type:
 cd "C:\Program Files (x86)\Steam"
