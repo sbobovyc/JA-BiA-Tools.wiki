@@ -1,6 +1,6 @@
 This document is for end users that want to use compiled executable. 
 
-## Downloading the tools tools:
+## Downloading the tools:
 1. click on the link below:  
 [Tools](http://github.com/sbobovyc/JA-BiA-Tools/tree/master/dist)  
 2. click on each file
