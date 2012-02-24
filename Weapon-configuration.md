@@ -8,5 +8,4 @@ Explain how weapon/item icons are referenced and stored by the game.
 
 ## Explanation
 The following is a sample config for an AK 47 rifle from weapons.txt.
-
-![weapon_cfg](http://github.com/sbobovyc/JA-BiA-Tools/blob/master/doc/weapon_config.svg)
+![cv](http://sites.google.com/site/sbobovyc/_/rsrc/1328919542990/ja-bia/weapon-icons/weapon_config.png)
