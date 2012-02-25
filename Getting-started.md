@@ -10,6 +10,7 @@ Note: find_pkle.exe has to be downloaded from http://docs.google.com/viewer?a=v&
 
 ## File formats
 * pak - custom archive format being used by JABiA
+* pak.crypt - encrypted pak files
 * ctx - compiled text, stores most in game text, supports multiple languages
 * deg - stores dynamic decal information
 * cui - compiled user interface file, definitions of in game GUI and its layout
