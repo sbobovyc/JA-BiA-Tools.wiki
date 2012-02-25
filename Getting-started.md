@@ -28,7 +28,12 @@ Each tool comes with help text.
 2. navigate to the directory that has the tools  
 3. run the tools with the -h flag:  
 pak_magick.exe -h  
-4. you should see some help text
+4. you should see some help text  
+
+Drag and drop
+* all the unpacking/packing tools work with drag and drop
+* Example: drag data_win32.pak into the pak_magick.exe icon
+
 
 ## First steps
 1. copy all .pak file found in JABiA's root directory to a work directory
