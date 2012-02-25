@@ -37,9 +37,10 @@ pak_magick.exe -h
 
 
 ## First steps
-1. start the game Alt Tab to Windows and run find_pkle.exe to get unencrypted configs_win32.pak and interface_win32.pak  
-2. copy configs_win32.pak,interface_win32.pak and all .pak file found in JABiA's root directory to a work directory  
-3. unpack configs_win32.pak and interface_win32.pak  
-4. unpack all the data*_win32.pak files  
-5. unpack all the voice*_win32.pak files  
-6. you now should have a bin_win32 directory containing all the game's configuration files and assets, excluding the levels and videos
+1. start the game  
+2. Alt Tab to Windows and run find_pkle.exe to get unencrypted configs_win32.pak and interface_win32.pak  
+3. copy configs_win32.pak,interface_win32.pak and all .pak file found in JABiA's root directory to a work directory  
+4. unpack configs_win32.pak and interface_win32.pak  
+5. unpack all the data*_win32.pak files  
+6. unpack all the voice*_win32.pak files  
+7. you now should have a bin_win32 directory containing all the game's configuration files and assets, excluding the levels and videos
