@@ -1,4 +1,4 @@
-This document is for end users that want to use compiled executable. 
+This document is for end users that want to start modding Jagged Alliance: Back in Action. This guide uses compiled versions of the tools. 
 
 ## Setting up the toolchain:
 1. click on the link below:  
