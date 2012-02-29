@@ -13,7 +13,7 @@ Alternate steps (if you want to download the entire repository)
 [Zipped repository](http://github.com/sbobovyc/JA-BiA-Tools/zipball/master)  
 2. save the file  
 3. unzip the files
-4. the tools are located in \dist
+4. the tools are located in sbobovyc-JA-BiA-Tools-{version}\dist
 
 ## File formats
 * pak - custom archive format being used by JABiA
