@@ -9,7 +9,7 @@ Note: find_pkle.exe has to be downloaded from http://docs.google.com/viewer?a=v&
 4. If you are not familiar with the Windows command line, read [a short primer.](http://github.com/sbobovyc/JA-BiA-Tools/wiki/Windows-command-line)  
 
 ## Alternate setup (if you want to download the entire repository)  
-1. click on the link below:
+1. click on the link below:  
 [Zipped repository](http://github.com/sbobovyc/JA-BiA-Tools/zipball/master)  
 2. save the file  
 3. unzip the files
