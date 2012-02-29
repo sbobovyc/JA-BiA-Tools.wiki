@@ -1,7 +1,7 @@
 Welcome to the JA-BiA-Tools wiki!  
 
 [Getting started](http://github.com/sbobovyc/JA-BiA-Tools/wiki/Getting-started)  
-[Creating a mod](http://github.com/sbobovyc/JA-BiA-Tools/wiki/Creating-a-mod)
+[Creating a mod](http://github.com/sbobovyc/JA-BiA-Tools/wiki/Creating-a-mod)  
 [Windows command line](http://github.com/sbobovyc/JA-BiA-Tools/wiki/Windows-command-line)  
 [Weapon configuration](http://github.com/sbobovyc/JA-BiA-Tools/wiki/Weapon-configuration)  
 [Item configuration](http://github.com/sbobovyc/JA-BiA-Tools/wiki/Item-configuration)  
