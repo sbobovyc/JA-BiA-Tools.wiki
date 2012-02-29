@@ -51,4 +51,4 @@ pak_magick.exe -h
 5. unpack configs_win32.pak and interface_win32.pak  
 6. unpack all the data*_win32.pak files sequentially, starting with data_win32.pak 
 7. unpack all the voice*_win32.pak files sequentially, starting with voice_win32.pak
-8. you now should have a bin_win32 directory containing all the game's configuration files and assets, excluding the levels, videos and sounds
+8. you now should have a bin_win32 directory containing all the game's configuration files and assets, excluding the levels, videos and some sounds
