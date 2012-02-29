@@ -3,7 +3,7 @@ This document is for end users that want to start modding Jagged Alliance: Back 
 ## Setting up the toolchain:
 1. click on the link below:  
 [Tools](http://github.com/sbobovyc/JA-BiA-Tools/tree/master/dist)  
-2. click on each file
+2. click on each file  
 3. click raw  
 Note: find_pkle.exe has to be downloaded from http://docs.google.com/viewer?a=v&pid=sites&srcid=ZGVmYXVsdGRvbWFpbnxzYm9ib3Z5Y3xneDo3NDFjMDEwZTYzZjE3MmIy
 4. If you are not familiar with the Windows command line, read [a short primer.](http://github.com/sbobovyc/JA-BiA-Tools/wiki/Windows-command-line)  
