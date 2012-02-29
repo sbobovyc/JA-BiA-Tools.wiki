@@ -31,11 +31,11 @@ Note: find_pkle.exe has to be downloaded from http://docs.google.com/viewer?a=v&
 * find_pkle.exe - grabs interface_win32.pak and configs_win32.pak from game memory
 
 ## Using the tools
-Each tool comes with help text.
-1. open a command line
-2. navigate to the directory that has the tools
+Each tool comes with help text.  
+1. open a command line  
+2. navigate to the directory that has the tools  
 3. run the tools with the -h flag:  
-pak_magick.exe -h
+pak_magick.exe -h  
 4. you should see some help text  
 
 ## Drag and drop  
