@@ -39,10 +39,9 @@ Each tool comes with help text.
 pak_magick.exe -h   
 4. you should see some help text  
 
-## Drag and drop  
+## Drag and drop 
 * all the unpacking/packing tools work with drag and drop  
-* example: drag data_win32.pak into the pak_magick.exe icon
-
+* example: drag data_win32.pak into the pak_magick.exe icon  
 
 ## First steps
 1. start the game  
