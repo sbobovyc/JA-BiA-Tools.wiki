@@ -8,6 +8,13 @@ This document is for end users that want to start modding Jagged Alliance: Back 
 Note: find_pkle.exe has to be downloaded from http://docs.google.com/viewer?a=v&pid=sites&srcid=ZGVmYXVsdGRvbWFpbnxzYm9ib3Z5Y3xneDo3NDFjMDEwZTYzZjE3MmIy
 4. If you are not familiar with the Windows command line, read [a short primer.](http://github.com/sbobovyc/JA-BiA-Tools/wiki/Windows-command-line) 
 
+Alternate steps (if you want to download the entire repository)
+1. click on the link below:
+[Zipped repository](http://github.com/sbobovyc/JA-BiA-Tools/zipball/master)  
+2. save the file  
+3. unzip the files
+4. the tools are located in \dist
+
 ## File formats
 * pak - custom archive format being used by JABiA
 * pak.crypt - encrypted pak files
@@ -39,8 +46,9 @@ pak_magick.exe -h
 ## First steps
 1. start the game  
 2. Alt Tab to Windows and run find_pkle.exe to get unencrypted configs_win32.pak and interface_win32.pak  
-3. copy configs_win32.pak,interface_win32.pak and all .pak file found in JABiA's root directory to a work directory  
-4. unpack configs_win32.pak and interface_win32.pak  
-5. unpack all the data*_win32.pak files  
-6. unpack all the voice*_win32.pak files  
-7. you now should have a bin_win32 directory containing all the game's configuration files and assets, excluding the levels and videos
+3. quit the game
+4. copy configs_win32.pak,interface_win32.pak and all .pak file found in JABiA's root directory to a work directory  
+5. unpack configs_win32.pak and interface_win32.pak  
+6. unpack all the data*_win32.pak files sequentially, starting with data_win32.pak 
+7. unpack all the voice*_win32.pak files sequentially, starting with voice_win32.pak
+8. you now should have a bin_win32 directory containing all the game's configuration files and assets, excluding the levels,videos and sounds
