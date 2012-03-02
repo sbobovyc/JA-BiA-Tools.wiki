@@ -5,7 +5,7 @@ Section 2 - mapping sound ids to sounds
 Section 3 - unknown, possibly mapping meta data of sound files to sound id  
 Section 4 - mapping font id to font files (jff)  
 Section 5 - mapping ui resources to files (dds)  
-Section 6 - mapping ui element graphics to ui resources  
+Section 6 - mapping ui icon graphics to ui resources  
 Section 7 - UI element definitions  
 Section 8 - game GUI definitions
 
