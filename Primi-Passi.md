@@ -11,7 +11,7 @@ Nota: find_pkle.exe dev'essere scaricato da http://docs.google.com/viewer?a=v&pi
 ## Preparazione alternativa (se si vogliono scaricare tutti i sorgenti)  
 1. Cliccare sul link sottostante:  
 [Sorgenti in archivio .zip](http://github.com/sbobovyc/JA-BiA-Tools/zipball/master)  
-2. Salvare il file
+2. Salvare l'archivio
 3. Estrarre i files
 4. Gli strumenti si trovano nella cartella sbobovyc-JA-BiA-Tools-{version}\dist
 
