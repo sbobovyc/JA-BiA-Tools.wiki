@@ -11,4 +11,4 @@ Welcome to the JA-BiA-Tools wiki!
 
 **Italiano**
 
-[Getting started](https://github.com/sbobovyc/JA-BiA-Tools/wiki/Primi-Passi)
+[Primi Passi](https://github.com/sbobovyc/JA-BiA-Tools/wiki/Primi-Passi)
