@@ -45,7 +45,7 @@ pak_magick.exe -h
 
 ## Primi Passi
 1. Avviare il gioco
-2. Torna al desktop (Alt+Tab) ed esegui find_pkle.exe per ottenere configs_win32.pak e interface_win32.pak decriptati
+2. Torna al desktop (Alt+Tab) ed esegui _find_pkle.exe_ per ottenere _configs_win32.pak_ ed _interface_win32.pak_ decriptati
 3. Uscire dal gioco
 4. Copiare configs_win32.pak,interface_win32.pak e tutti i files .pak nella cartella principale di JABIA in una cartella nella quale elaborarli  
 5. Estrarre configs_win32.pak e interface_win32.pak  
