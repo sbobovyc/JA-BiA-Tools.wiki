@@ -35,7 +35,7 @@ Ogni strumento è accompagnato dalla documentazione interna.
 
 1. Aprire il prompt dei comandi (esegui-> CMD)
 2. Accedere alla cartella che contiene gli strumenti
-3. Eseguire gli strumenti con l'argomento -h:
+3. Eseguire gli strumenti con l'argomento -h:  
 pak_magick.exe -h   
 4. Verrà visualizzata la documentazione interna
 
