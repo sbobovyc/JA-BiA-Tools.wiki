@@ -28,7 +28,7 @@ Nota: find_pkle.exe dev'essere scaricato da http://docs.google.com/viewer?a=v&pi
 * pak_magick.exe - spacchetta i files in formato .pak
 * ctx_magick.exe - decompila/compila i files in formato .ctx
 * deg_magick.exe - decompila/compila i files in formato .deg
-* find_pkle.exe - recupera _interface_win32.pak_ e _configs_win32.pak_ dalla memoria del gioco
+* find_pkle.exe - recupera interface_win32.pak e configs_win32.pak dalla memoria del gioco
 
 ## Utilizzo gli Strumenti
 Ogni strumento è accompagnato dalla documentazione interna.
