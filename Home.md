@@ -10,5 +10,4 @@ Welcome to the JA-BiA-Tools wiki!
 [GUI configuration](http://github.com/sbobovyc/JA-BiA-Tools/wiki/GUI-configuration)  
 
 **Italiano**
-
 [Primi Passi](https://github.com/sbobovyc/JA-BiA-Tools/wiki/Primi-Passi)
