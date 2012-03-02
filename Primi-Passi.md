@@ -1,7 +1,7 @@
 Questa documentazione è stata scritta per guidare gli utenti finali che vogliono cominciare a sviluppare modifiche (MOD) per Jagged Alliance: Back in Action. In questa guida si fa riferimento alle versioni compilate degli sturmenti.
 
 ## Preparare gli strumenti:
-1. Cliccare il link sottostante:
+1. Cliccare il link sottostante: 
 [Strumenti (Tools)](http://github.com/sbobovyc/JA-BiA-Tools/tree/master/dist)  
 2. Cliccare su ogni file 
 3. Cliccare Raw
