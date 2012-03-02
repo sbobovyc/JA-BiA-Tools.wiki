@@ -30,7 +30,7 @@ Nota: find_pkle.exe dev'essere scaricato da http://docs.google.com/viewer?a=v&pi
 * deg_magick.exe - decompila/compila i files in formato .deg
 * find_pkle.exe - recupera interface_win32.pak e configs_win32.pak dalla memoria del gioco
 
-## Utilizzando gli Strumenti
+## Utilizzo gli Strumenti
 Ogni strumento è accompagnato dalla documentazione interna.
 
 1. Aprire il prompt dei comandi (esegui-> CMD)
