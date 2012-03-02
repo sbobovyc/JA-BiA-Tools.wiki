@@ -9,5 +9,5 @@ Welcome to the JA-BiA-Tools wiki!
 [Decal configuration](http://github.com/sbobovyc/JA-BiA-Tools/wiki/Decal-configuration)  
 [GUI configuration](http://github.com/sbobovyc/JA-BiA-Tools/wiki/GUI-configuration)  
 
-**Italiano**
+**Italiano**  
 [Primi Passi](https://github.com/sbobovyc/JA-BiA-Tools/wiki/Primi-Passi)
