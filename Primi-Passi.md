@@ -18,9 +18,9 @@ Nota: find_pkle.exe dev'essere scaricato da http://docs.google.com/viewer?a=v&pi
 ## Formati dei files
 * pak - formato di archiviazione personalizzato utilizzato in JA: BIA
 * pak.crypt - file in formato pak successivamente criptati
-* ctx - testo compilato (Compiled TeXt), contengono i testi del gioco, supparta linguaggi multipli
+* ctx - testo compilato (Compiled TeXt), contengono i testi del gioco, supporta linguaggi multipli
 * deg - contiene informazioni riguardo le "dynamic decal"
-* cui - Compiled User Interface file, definisce la GUI e del suo posizionamento (layout)
+* cui - Compiled User Interface file, definisce la GUI ed il suo posizionamento (layout)
 * crf - Compiled Resource File, modelli tridimensionali (3D) usati da JA:BIA
 * caf - Compiled Animation File
 
