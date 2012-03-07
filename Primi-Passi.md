@@ -6,7 +6,7 @@ Questa documentazione è stata scritta per guidare gli utenti finali che voglion
 2. Cliccare su ogni file 
 3. Cliccare il tasto _Raw_ che si trova in alto a destra  
 Nota: find_pkle.exe dev'essere scaricato da http://docs.google.com/viewer?a=v&pid=sites&srcid=ZGVmYXVsdGRvbWFpbnxzYm9ib3Z5Y3xneDo3NDFjMDEwZTYzZjE3MmIy
-4. Se non si ha familiarità con la _riga di comando_ (CMD) di Windows, si consiglia di leggere [questa breve appendice.](http://github.com/sbobovyc/JA-BiA-Tools/wiki/Windows-command-line)
+4. Se non si ha familiarità con la _riga di comando_ (CMD) di Windows, si consiglia di leggere [questa breve appendice.](https://github.com/sbobovyc/JA-BiA-Tools/wiki/Prompt-dei-Comandi-di-Windows:-CMD)
 
 ## Preparazione alternativa (se si vogliono scaricare tutti i sorgenti)  
 1. Cliccare sul link sottostante:  
