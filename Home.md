@@ -12,4 +12,4 @@ Welcome to the JA-BiA-Tools wiki!
 **Italiano**  
 [Primi Passi](https://github.com/sbobovyc/JA-BiA-Tools/wiki/Primi-Passi)  
 [Creare un MOD](https://github.com/sbobovyc/JA-BiA-Tools/wiki/Creare-un-MOD)  
-[Prompt dei Comandi di WIndows](https://github.com/sbobovyc/JA-BiA-Tools/wiki/Prompt-dei-Comandi-di-Windows:-CMD)  
+[Prompt dei Comandi di WIndows (CMD)](https://github.com/sbobovyc/JA-BiA-Tools/wiki/Prompt-dei-Comandi-di-Windows:-CMD)  
