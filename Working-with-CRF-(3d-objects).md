@@ -1,4 +1,4 @@
-Warning, the Blender plugins are in early stages of development. Only the importer is being currently developed. 
+**Warning, the Blender plugins are in early stages of development. Only the importer is being currently developed. **  
 
 Installing plugins
 1. Download Blender plugins from https://github.com/sbobovyc/JA-BiA-Tools/tree/master/dist
