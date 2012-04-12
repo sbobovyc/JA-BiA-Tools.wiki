@@ -7,8 +7,9 @@ File->User Preferences-> Supported Level: Testing tab (on)->Addons->Import-Expor
 2. copy io_scene_crf directory to your user Blender directory  
 ex. C:\Users\sbobovyc\AppData\Roaming\Blender Foundation\Blender\2.62\scripts\addons\io_scene_crf  
 [Blender reference documentation](http://wiki.blender.org/index.php/Doc:2.6/Manual/Introduction/Installing_Blender/DirectoryLayout)  
-3. Activate plugin: File->User Preferences-> Supported Level: Testing tab (on), then Addons->Import-Export  
-JABIA CRF format (Testing)
+3. Activate testing plugins: File->User Preferences-> Supported Level: Testing tab (on)  
+4. Activate plugin: Addons->Import-Export  
+click the check box next to "JABIA CRF format"
 
 **Importing files**  
 1. File->Import->Compiled Resource File (.crf)  
