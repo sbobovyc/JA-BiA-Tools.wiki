@@ -7,3 +7,8 @@ ex. C:\Users\sbobovyc\AppData\Roaming\Blender Foundation\Blender\2.62\scripts\ad
 [Blender reference documentation](http://wiki.blender.org/index.php/Doc:2.6/Manual/Introduction/Installing_Blender/DirectoryLayout)  
 3. Activate plugin: File->User Preferences->Addons->Import-Export  
 JABIA CRF format (Testing)
+
+**Importing files**  
+1. File->Import->Compiled Resource File (.crf)  
+2. Select a file  
+3. The object, texture and normal texture should get importer
