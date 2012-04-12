@@ -11,4 +11,4 @@ JABIA CRF format (Testing)
 **Importing files**  
 1. File->Import->Compiled Resource File (.crf)  
 2. Select a file  
-3. The object, texture and normal texture should get importer
+3. Click import
