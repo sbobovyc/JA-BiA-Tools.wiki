@@ -1,0 +1,16 @@
+**Unpacking **  
+1. Run the following command:  
+ctx_magick.exe somefile.ctx
+2. This should generate a YAML file called somefile.ctx.txt. 
+
+**Editing**
+1. Open somefile.ctx.txt with a text editor.  
+* Make sure that your text editor does not replace spaces with tabs.
+* When you add items, you have to add the items to all languages.
+* All languages must end with the same item.
+2. Save the text file.
+
+**Packing**
+1. Run the following command:
+ctx_magick.exe somefile.ctx.txt
+2. This should generate a CTX file which you should copy into the appropriate location in bin_win32.
