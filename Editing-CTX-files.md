@@ -10,7 +10,7 @@ ctx_magick.exe somefile.ctx
 * All languages must end with the same item.  
 2. Save the text file.
 
-**Packing**
-1. Run the following command:
-ctx_magick.exe somefile.ctx.txt
+**Packing**  
+1. Run the following command:  
+ctx_magick.exe somefile.ctx.txt  
 2. This should generate a CTX file which you should copy into the appropriate location in bin_win32.
