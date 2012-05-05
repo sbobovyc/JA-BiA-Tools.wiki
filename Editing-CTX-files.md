@@ -3,11 +3,11 @@
 ctx_magick.exe somefile.ctx  
 2. This should generate a YAML file called somefile.ctx.txt. 
 
-**Editing**
+**Editing**  
 1. Open somefile.ctx.txt with a text editor.  
-* Make sure that your text editor does not replace spaces with tabs.
-* When you add items, you have to add the items to all languages.
-* All languages must end with the same item.
+* Make sure that your text editor does not replace spaces with tabs.  
+* When you add items, you have to add the items to all languages.  
+* All languages must end with the same item.  
 2. Save the text file.
 
 **Packing**
