@@ -8,7 +8,7 @@ ctx_magick.exe somefile.ctx
 * Make sure that your text editor does not replace spaces with tabs.  
 * When you add items, you have to add the items to all languages.  
 * All languages must end with the same item.  
-2. Save the text file.
+2. Save the text file after you've made changes.
 
 **Packing**  
 1. Run the following command:  
