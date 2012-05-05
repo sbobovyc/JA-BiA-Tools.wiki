@@ -1,4 +1,4 @@
-**Unpacking **  
+**Unpacking**  
 1. Run the following command:  
 ctx_magick.exe somefile.ctx
 2. This should generate a YAML file called somefile.ctx.txt. 
