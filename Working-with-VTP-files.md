@@ -1,7 +1,7 @@
-**Intro**
+**Intro**  
 VTP file connects various game assets to IDs used by the game. 
 
-**Content**
+**Content**  
 A VTP file is divide into five section:  
 Section 1: first set of 3d objects  
 Section 2: animations  
