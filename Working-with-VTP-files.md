@@ -10,7 +10,7 @@ Section 4: object materials
 Section 5: second set of 3d objects  
 
 To see a simple clear text content of the file, do the following command in the console:  
-**vtp_magick.exe -i -d "bin_win32\main.vtp" > out.txt  **  
+**vtp_magick.exe -i -d "bin_win32\main.vtp" > out.txt**  
 
 The text file should contain something like:  
 ################################
