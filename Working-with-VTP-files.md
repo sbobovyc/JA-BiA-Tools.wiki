@@ -13,8 +13,7 @@ To see a simple clear text content of the file, do the following command in the 
 **vtp_magick.exe -i -d "bin_win32\main.vtp" > out.txt**  
 
 The text file should contain something like:  
-`dfd`
-################################
+`################################
 Section 0, number of items 3842
 ################################  
 VTP ID: 1, pipeline_02_edge_round_01  
@@ -27,5 +26,4 @@ VTP ID: 8, europalette_01
 Variable: default = ['environment/europalette_01.crf', 'environment/europalette_02.crf']  
 
 VTP ID: 9, power_pole_industrial_01  
-Variable: default = ['environment/power_pole_industrial_01.crf']
-`
+Variable: default = ['environment/power_pole_industrial_01.crf']`
