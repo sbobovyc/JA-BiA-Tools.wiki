@@ -13,7 +13,7 @@ To see a simple clear text content of the file, do the following command in the 
 **vtp_magick.exe -i -d "bin_win32\main.vtp" > out.txt**  
 
 The text file should contain something like:  
-################################
+################################  
 Section 0, number of items 3842
 ################################  
 VTP ID: 1, pipeline_02_edge_round_01  
