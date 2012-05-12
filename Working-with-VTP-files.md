@@ -33,10 +33,10 @@ This output should help you with the next section.
 
 **Dumping VTP**
 To dump the VTP file to an editable YAML file:
-**vtp_magick.exe "bin_win32\main.vtp"**
+**vtp_magick.exe "bin_win32\main.vtp"**  
 This will generate main.vtp.txt.  
 
 **Packing VTP**
 To generate a new VTP file from a YAML file:
-**vtp_magick.exe main.vtp.txt **
+**vtp_magick.exe main.vtp.txt**  
 This will generate main.vtp.  
