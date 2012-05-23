@@ -1,4 +1,5 @@
-**Warning, the Blender (2.6 and up) plugins are in early stages of development. Only the importer is being currently developed.**  
+**Warning, the Blender 2.62 plugins are in early stages of development. The importer and exporter have severe limitations.**  
+**Blender 2.63 and up are not yet supported.**  
 
 **Installing plugins**  
 
@@ -14,4 +15,18 @@ click the check box next to "JABIA CRF format"
 **Importing files**  
 1. File->Import->Compiled Resource File (.crf)  
 2. Select a file  
-3. Click import
+3. Click import  
+
+**Import limitations**
+* can only import type 0x2 meshes  
+* no support for bones
+
+**Exporting files**  
+1. Select a single object.  
+2. File->Export->Compiled Resource File (.crf)  
+3. Click export
+
+**Export limitations**
+* no export support for multi-mesh objects 
+* to export a mesh, it must have a diffuse, normal and specular image 
+* each vertex can only be linked to one UV coordinate
