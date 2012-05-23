@@ -9,7 +9,7 @@ ctx_magick.exe somefile.ctx
 * When you add items, you have to add the items to all languages.  
 * All languages must end with the same item.  
 * Text containing punctuation marks must be surrounded with single quotes. For example:
-- [906, '4,73 x 33 mm sans douille']
+[906, '4,73 x 33 mm sans douille']
 2. Save the text file after you've made changes.
 
 **Packing**  
