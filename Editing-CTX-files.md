@@ -15,4 +15,7 @@ ctx_magick.exe somefile.ctx
 **Packing**  
 1. Run the following command:  
 ctx_magick.exe somefile.ctx.txt  
-2. This should generate a CTX file which you should copy into the appropriate location in bin_win32.
+2. This should generate a CTX file which you should copy into the appropriate location in bin_win32.  
+
+**CTX format** 
+Text in CTX files is stored in utf-16le.
