@@ -17,5 +17,5 @@ ctx_magick.exe somefile.ctx
 ctx_magick.exe somefile.ctx.txt  
 2. This should generate a CTX file which you should copy into the appropriate location in bin_win32.  
 
-**CTX format** 
+**CTX format**  
 Text in CTX files is stored in utf-16le.
