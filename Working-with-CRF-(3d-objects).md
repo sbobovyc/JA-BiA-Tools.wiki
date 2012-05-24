@@ -27,7 +27,8 @@ click the check box next to "JABIA CRF format"
 3. Click export
 
 **Export limitations**  
-* mesh gets modified, so back up your work
+* mesh gets modified, so back up your work  
+* mesh must be composed of triangles 
 * no export support for multi-mesh objects 
 * to export a mesh, it must have a diffuse, normal and specular image 
 * each vertex can only be linked to one UV coordinate
