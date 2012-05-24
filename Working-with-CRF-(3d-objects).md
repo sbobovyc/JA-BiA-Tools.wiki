@@ -26,7 +26,8 @@ click the check box next to "JABIA CRF format"
 2. File->Export->Compiled Resource File (.crf)  
 3. Click export
 
-**Export limitations**
+**Export limitations**  
+* mesh gets modified, so back up your work
 * no export support for multi-mesh objects 
 * to export a mesh, it must have a diffuse, normal and specular image 
 * each vertex can only be linked to one UV coordinate
