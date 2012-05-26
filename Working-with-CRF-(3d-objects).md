@@ -30,5 +30,7 @@ click the check box next to "JABIA CRF format"
 * mesh gets modified, so back up your work  
 * mesh must be composed of triangles 
 * no export support for multi-mesh objects 
-* to export a mesh, it must have a diffuse and normal texture (specular textures are also supported)
+* to export a mesh, it must have a diffuse and normal texture (specular textures are also supported)  
+* only one material per mesh  
+* the first texture in material is diffuse, second is normals, and third is specular
 * each vertex can only be linked to one UV coordinate
