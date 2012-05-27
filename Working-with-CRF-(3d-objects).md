@@ -1,5 +1,7 @@
 **Warning, the Blender 2.62 plugins are in early stages of development. The importer and exporter have severe limitations.**  
 **Blender 2.63 and up are not yet supported.**  
+**Huge thanks to Sir_Kane for the assistance of reversing CRF format.**
+
 
 **Installing plugins**  
 
