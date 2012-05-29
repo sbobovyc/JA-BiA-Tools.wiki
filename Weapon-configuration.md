@@ -15,7 +15,7 @@ The AK47's picture is stored in ui_equipment_pictures_1.dds. The file is divided
 In the AK47's config file, the line "Picture 1 3 4 3" tells us that the AK47's pictures resides in this file, and that it is located starting at row 4 and column 3 and that it takes up 3 rows.  
 ![weapons](http://github.com/sbobovyc/JA-BiA-Tools/raw/master/doc/ui_equipment_pictures_1_grid.png)  
 
-## GIMP tutorial  
+## GIMP grid tutorial  
 Make sure that you have the DDS plugin installed.  
 1. open an image, for example ui_equipment_pictures_0.dds  
 2. create a new transparent layer  
