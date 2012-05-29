@@ -23,4 +23,14 @@ Make sure that you have the DDS plugin installed.
 4. on Width, set Vertical and Horizontal to 3  
 5. on Spacing, set Vertical and Horizontal to 96  
 6. on Offset, set Vertical and Horizontal to 0  
-6. click ok
+7. click ok  
+
+## GIMP checkerboard tutorial  
+Make sure that you have the DDS plugin installed.  
+1. open an image, for example ui_equipment_pictures_0.dds  
+2. create a new transparent layer  
+3. select contrasting Background/Foreground colors
+3. click on Filters>Render>Pattern>Checkerboard  
+4. set Size to 96  
+5. click ok  
+6. adjust the checkerboard layer's opacity to 25 
