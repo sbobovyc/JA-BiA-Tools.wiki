@@ -37,3 +37,4 @@ click the check box next to "JABIA CRF format"
 * only one material per mesh  
 * the first texture in material is diffuse, second is normals, and third is specular
 * each vertex can only be linked to one UV coordinate
+* all normals must point inward 
