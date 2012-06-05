@@ -10,6 +10,7 @@ Welcome to the JA-BiA-Tools wiki!
 [GUI configuration](http://github.com/sbobovyc/JA-BiA-Tools/wiki/GUI-configuration)  
 [Working with CRF (3d) files](http://github.com/sbobovyc/JA-BiA-Tools/wiki/Working-with-CRF-%283d-objects%29)  
 [Working with CTX files](http://github.com/sbobovyc/JA-BiA-Tools/wiki/Editing-CTX-files)
+[Working with VTP files](https://github.com/sbobovyc/JA-BiA-Tools/wiki/Working-with-VTP-files)
 
 **Italiano**  
 [Primi Passi](https://github.com/sbobovyc/JA-BiA-Tools/wiki/Primi-Passi)  
