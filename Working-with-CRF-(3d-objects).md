@@ -1,6 +1,7 @@
 **Warning, the Blender 2.62 plugins are in early stages of development. The importer and exporter have severe limitations.**  
 **Blender 2.63 and up are not yet supported.**  
-**Huge thanks to Sir_Kane for the assistance of reversing CRF format.**
+**Huge thanks to Sir_Kane for the assistance of reversing CRF format.**  
+**Latest version of plugins is 0.1**
 
 
 **Installing plugins**  
@@ -24,17 +25,18 @@ click the check box next to "JABIA CRF format"
 * no support for bones
 
 **Exporting files**  
-1. Select a single object.  
+1. Select a single or multiple objects.  
 2. File->Export->Compiled Resource File (.crf)  
 3. Click export
 
 **Export limitations**  
 * mesh gets modified, so back up your work  
 * mesh must be composed of triangles (user must convert quads to triangles)
-* no export support for multi-mesh objects  
-* no export support for vertex colors
 * to export a mesh, it must have a diffuse and normal texture (specular textures are also supported)  
 * only one material per mesh  
 * the first texture in material is diffuse, second is normals, and third is specular
 * each vertex can only be linked to one UV coordinate
-* all normals must point inward 
+* all normals must point inward  
+
+**CRF file format**  
+[crf_format.pdf](https://github.com/sbobovyc/JA-BiA-Tools/raw/blender_0.1_tools/doc/crf_format.pdf)
