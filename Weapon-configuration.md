@@ -20,7 +20,7 @@ The following is a section in the VTP file that describes the M16 rifle. Notice 
 ```
 - !!python/object:vtp_file.VTP_item 
 constant_list: []
-  id: 438`
+  id: 438
   id_name: colt_m16a4_01
   unknown1: null
   unknown2: null
