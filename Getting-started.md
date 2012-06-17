@@ -48,7 +48,7 @@ pak_magick.exe -h
 pak_magick.exe now supports .pak.crypt files.**  
 1. copy configs_win32.pak,interface_win32.pak and all .pak/.pak.crypt files found in JABiA's root directory to a work directory  
 2. unpack configs_win32.pak and interface_win32.pak  
-3. unpack all the data*_win32.pak files sequentially, starting with data_win32.pak 
+3. unpack all the data*_win32.pak files sequentially, starting with data_win32.pak  
 4. unpack all the voice*_win32.pak files sequentially, starting with voice_win32.pak  
 5. unpack all .pak.crypt files  
 6. you now should have a bin_win32 directory containing all the game's configuration files and assets, excluding the levels, videos and some sounds
