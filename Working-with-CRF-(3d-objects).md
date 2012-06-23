@@ -1,7 +1,7 @@
 **Warning, the Blender 2.62 plugins are in early stages of development. The importer and exporter have severe limitations.**  
 **Blender 2.63 and up are not yet supported.**  
 **Huge thanks to Sir_Kane for the assistance of reversing CRF format.**  
-**Latest version of plugins is 0.1. You should delete any previous plugins and replace them with this version.**
+**Latest version of plugins is 0.3. You should delete any previous plugins and replace them with this version.**
 
 
 **Installing plugins**  
@@ -27,14 +27,19 @@ click the check box next to "JABIA CRF format"
 **Exporting files**  
 1. Select a single or multiple objects.  
 2. File->Export->Compiled Resource File (.crf)  
-3. Click export
+3. Click export  
+
+Now vertex color layer names are used to export various things:  
+* vertex_specular_colors  
+* vertex_specular_alpha  
+* vertex_blendweight_xyz  
+* vertex_blendweight_w
 
 **Export limitations**  
 * mesh gets modified, so back up your work  
 * mesh must be composed of triangles (user must convert quads to triangles)
 * to export a mesh, it must have a diffuse and normal texture (specular textures are also supported)  
 * only one material per mesh  
-* the first texture in material is diffuse, second is normals, and third is specular
 * each vertex can only be linked to one UV coordinate
 * all normals must point inward  
 
