@@ -20,6 +20,10 @@ click the check box next to "JABIA CRF format"
 2. Select a file  
 3. Click import  
 
+* Added option to use precomputed normals from the CRF file. This is just for testing since Blender should compute the exact same normals.
+* Normals are now scaled -1 to 1. Visualizing the normals may produce unexpected results since Blender clamps colors 0.0 to 1.0. This option will probably be removed in the future.
+* Added option to visualize blendweights. They are scaled 0.0 to 1.0. 
+
 **Import limitations**
 * can only import type 0x2 meshes  
 * no support for bones
