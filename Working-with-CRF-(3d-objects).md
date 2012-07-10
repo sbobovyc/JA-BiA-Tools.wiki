@@ -1,7 +1,7 @@
 **Warning, the Blender 2.62 plugins are in early stages of development. The importer and exporter have severe limitations.**  
 **Blender 2.63 and up are not yet supported.**  
 **Huge thanks to Sir_Kane for the assistance of reversing CRF format.**  
-**Latest version of plugins is 0.3. You should delete any previous plugins and replace them with this version.**
+**Latest version of plugins is 0.4. You should delete any previous plugins and replace them with this version.**
 
 
 **Installing plugins**  
@@ -25,7 +25,7 @@ click the check box next to "JABIA CRF format"
 * Added option to visualize blendweights. They are scaled 0.0 to 1.0. 
 
 **Import limitations**
-* can only import type 0x2 meshes  
+* can import type 0x2 meshes, some 0x4 meshes can be imported
 * no support for bones
 
 **Exporting files**  
@@ -40,6 +40,7 @@ Now vertex color layer names are used to export various things:
 * vertex_blendweight_w
 
 **Export limitations**  
+* only export type 0x2 meshes
 * mesh gets modified, so back up your work  
 * mesh must be composed of triangles (user must convert quads to triangles)
 * to export a mesh, it must have a diffuse and normal texture (specular textures are also supported)  
