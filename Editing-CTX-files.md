@@ -31,6 +31,6 @@ ctx_magic.exe somefile.sqlite
 **CTX format**  
 Text in CTX files is stored in utf-16le.  
 
-**Notes on sqlite**
-Since it is a database, you can run queries on the data.
+**Notes on sqlite**  
+You can run queries on the data.
 ![ctx2](https://raw.github.com/sbobovyc/JA-BiA-Tools/master/doc/ctx_sql_2.png)
