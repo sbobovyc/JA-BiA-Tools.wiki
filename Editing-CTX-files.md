@@ -10,6 +10,8 @@ ctx_magick.exe somefile.ctx
 * When you add items, you have to add the items to all languages.  
 2. Save the database after you've made changes.
 
+![ctx1](https://raw.github.com/sbobovyc/JA-BiA-Tools/master/doc/ctx_sql_1.png)
+
 **Editing YAML file**  
 1. Open somefile.ctx.txt with a text editor.  
 * Make sure that your text editor does not replace spaces with tabs.  
@@ -27,4 +29,8 @@ ctx_magic.exe somefile.sqlite
 2. This should generate a CTX file which you should copy into the appropriate location in bin_win32.  
 
 **CTX format**  
-Text in CTX files is stored in utf-16le.
+Text in CTX files is stored in utf-16le.  
+
+**Notes on sqlite**
+Since it is a database, you can run queries on the data.
+![ctx2](https://raw.github.com/sbobovyc/JA-BiA-Tools/master/doc/ctx_sql_2.png)
