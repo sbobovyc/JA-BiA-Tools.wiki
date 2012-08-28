@@ -27,7 +27,6 @@ This document is for end users that want to start modding Jagged Alliance: Back 
 * pak_magick.exe - unpacks .pak files
 * ctx_magick.exe - decompiles/compiles .ctx files
 * deg_magick.exe - decompiles/compiles .deg files
-* find_pkle.exe - grabs interface_win32.pak and configs_win32.pak from game memory
 
 ## Using the tools  
 Each tool comes with help text.  
@@ -40,8 +39,8 @@ pak_magick.exe -h
 
 ## Drag and drop 
 * all the unpacking/packing tools work with drag and drop  
-* example: drag data_win32.pak into the pak_magick.exe icon
-  [pak_magick video example](http://youtu.be/ueFphPKt0Ps)
+* example: drag data_win32.pak into the pak_magick.exe icon  
+[pak_magick video example](http://youtu.be/ueFphPKt0Ps)
 
 ## First steps
 **find_pkle.exe has been discontinued!  
