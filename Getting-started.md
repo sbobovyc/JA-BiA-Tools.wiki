@@ -14,6 +14,9 @@ This document is for end users that want to start modding Jagged Alliance: Back 
 3. unzip the files
 4. the tools are located in sbobovyc-JA-BiA-Tools-{version}\dist
 
+## Video example  
+[Installing JABIA modding tools](http://youtu.be/n-ST5STjXls)
+
 ## File formats
 * pak - custom archive format being used by JABiA
 * pak.crypt - encrypted pak files
