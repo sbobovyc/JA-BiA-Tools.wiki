@@ -1,7 +1,7 @@
-**Warning, the Blender 2.62 plugins are in early stages of development. The importer and exporter have severe limitations.**  
-**Blender 2.63 and up are not yet supported.**  
+**Warning, the Blender 2.63 plugins are in early stages of development. The importer and exporter have severe limitations.**  
+**Blender 2.62 and up are no longer supported.**  
 **Huge thanks to Sir_Kane for the assistance of reversing CRF format.**  
-**Latest version of plugins is 0.4. You should delete any previous plugins and replace them with this version.**
+**Latest version of plugins is 0.5. You should delete any previous plugins and replace them with this version.**
 
 
 **Installing plugins**  
@@ -23,6 +23,7 @@ click the check box next to "JABIA CRF format"
 * Added option to use precomputed normals from the CRF file. This is just for testing since Blender should compute the exact same normals.
 * Normals are now scaled -1 to 1. Visualizing the normals may produce unexpected results since Blender clamps colors 0.0 to 1.0. This option will probably be removed in the future.
 * Added option to visualize blendweights. They are scaled 0.0 to 1.0. 
+* If you see weird black artifacts, go into mesh edit mode and flip normals. 
 
 **Import limitations**
 * can import type 0x2 meshes, some 0x4 meshes can be imported
