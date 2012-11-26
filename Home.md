@@ -1,4 +1,5 @@
 Welcome to the JA-BiA-Tools wiki!  
+[New! Mod projects](http://github.com/sbobovyc/JA-BiA-Tools/wiki/New!-Mod-projects)
 
 **English**  
 [Getting started](http://github.com/sbobovyc/JA-BiA-Tools/wiki/Getting-started)  
