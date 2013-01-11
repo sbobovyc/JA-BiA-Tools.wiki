@@ -3,6 +3,10 @@ Watch the videos to get more details.
 [Video 1, general introduction](http://youtu.be/gB4Vm7Q9AMk)  
 [Video 2, installation instructions](http://youtu.be/iUOKk4aGFV0)
 
+**Character debugger** is a tool I wrote to help me debug and reverse engineer, but I made it publicly available so others can use it to develop. You can also use it as a trainer, you dirty cheater.  
+**Xpmod** changes how your mercs level up. Instead of giving skill points to a merc when he levels up, your skills will improve as you use them. At the moment, your attributes can not be increased.  
+**Loot drop mod** changes what loot can be dropped. All weapons, helmets, eye wear, vests,  shirt, shoes, and pants have a drop chance of 100%. The only exception is when the item is too damaged.
+
 **Quick instructions**  
 1. Install the x86 version of Visual Studio Redistributable 2012  
 http://www.microsoft.com/en-us/download/details.aspx?id=30679  
