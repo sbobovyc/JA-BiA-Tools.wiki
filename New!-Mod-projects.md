@@ -12,4 +12,7 @@ Watch the videos to get more details.
 http://www.microsoft.com/en-us/download/details.aspx?id=30679  
 2. Install the mod launcher  
 http://github.com/sbobovyc/JA-BiA-Tools/raw/master/dist/experimental/jabia_mod_launcher_setup.exe  
-3. Run the launcher, check which mods you want to use
+3. Run the launcher, check which mods you want to use  
+
+**Screenshots**  
+![debugger](https://raw.github.com/sbobovyc/JA-BiA-Tools/master/doc/character_debugger.png)
