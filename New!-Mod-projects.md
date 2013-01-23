@@ -16,4 +16,6 @@ http://github.com/sbobovyc/JA-BiA-Tools/raw/master/dist/experimental/jabia_mod_l
 3. Run the launcher, check which mods you want to use  
 
 **Screenshots**  
-![debugger](https://raw.github.com/sbobovyc/JA-BiA-Tools/master/doc/character_debugger.png)
+![launcher](https://raw.github.com/sbobovyc/JA-BiA-Tools/master/doc/mod_launcher.png)  
+![debugger](https://raw.github.com/sbobovyc/JA-BiA-Tools/master/doc/character_debugger.png)  
+![camera](https://raw.github.com/sbobovyc/JA-BiA-Tools/master/doc/camera_tweaker.png)
