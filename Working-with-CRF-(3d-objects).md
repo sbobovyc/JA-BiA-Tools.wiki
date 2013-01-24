@@ -1,5 +1,5 @@
 **Warning, the Blender 2.63 plugins are in early stages of development. The importer and exporter have severe limitations.**  
-**Blender 2.62 and up are no longer supported.**  
+**Blender 2.62 and below are no longer supported.**  
 **Huge thanks to Sir_Kane for the assistance of reversing CRF format.**  
 **Latest version of plugins is 0.5. You should delete any previous plugins and replace them with this version.**
 
@@ -48,6 +48,23 @@ Now vertex color layer names are used to export various things:
 * only one material per mesh  
 * each vertex can only be linked to one UV coordinate
 * all normals must point inward  
+
+**Quickstart for creating new models**  
+1. Create mesh in blender or import base mesh into blender without materials, bones, animations and any sort of modifiers  
+2. Select model and assign its diffuse and normal maps, then under Image Mapping, change coordinate from 'Generated' to 'UV'  
+**Tip:** To specify the normal map, go to Image Sampling and click on the 'Normal Map' box, then under 'Influence', uncheck the Diffuse C (color) and check the Geometry N (normals)  
+3. Go into Edit Mode select all faces for the model, select 'Mesh>Faces>Triangulate all faces' and 'Mesh>Normals>Recalculate Inside'  
+4. Create UVmap for the model by dragging a new window and making it show 'UV/Image edit' instead of '3d View'  
+**Tip:** When UV Mapping, make sure to 'split' or 'detach' the selected faces being unwrapped by pressing Ctrl Y in the 3d View  
+5. In the 'Object Data' tab, under Vertex Colors, add the following:  
+vertex_normal_xyz  
+vertex_normal_w  
+vertex_specular_colors  
+vertex_specular_alpha  
+vertex_blendweight_xyz  
+vertex_blendweight_w  
+6. Export the selected object as CRF twice as the same file.  The first try won't generate the crf (just a dummy file), but exporting it a second time will generate the proper crf.  
+
 
 **CRF file format**  
 [crf_format.pdf](https://github.com/sbobovyc/JA-BiA-Tools/raw/blender_0.1_tools/doc/crf_format.pdf)
