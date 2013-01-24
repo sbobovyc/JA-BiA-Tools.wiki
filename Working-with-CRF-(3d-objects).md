@@ -1,7 +1,7 @@
-**Warning, the Blender 2.63 plugins are in early stages of development. The importer and exporter have severe limitations.**  
+**Warning, the Blender 2.65 plugins are in early stages of development. The importer and exporter have severe limitations.**  
 **Blender 2.62 and below are no longer supported.**  
 **Huge thanks to Sir_Kane for the assistance of reversing CRF format.**  
-**Latest version of plugins is 0.5. You should delete any previous plugins and replace them with this version.**
+**Latest version of plugins is 0.6. You should delete any previous plugins and replace them with this version.**
 
 
 **Installing plugins**  
@@ -9,7 +9,7 @@
 File->User Preferences-> Supported Level: Testing tab (on)->Addons->Import-Export->JABIA CRF format
 1. Download Blender plugins from [dist](https://github.com/sbobovyc/JA-BiA-Tools/tree/master/dist)  
 2. copy io_scene_crf directory to your user Blender directory  
-ex. C:\Users\sbobovyc\AppData\Roaming\Blender Foundation\Blender\2.62\scripts\addons\io_scene_crf  
+ex. C:\Users\sbobovyc\AppData\Roaming\Blender Foundation\Blender\2.65\scripts\addons\io_scene_crf  
 [Blender reference documentation](http://wiki.blender.org/index.php/Doc:2.6/Manual/Introduction/Installing_Blender/DirectoryLayout)  
 3. Activate testing plugins: File->User Preferences-> Supported Level, make sure "Testing" is enabled  
 4. Activate plugin: Addons->Import-Export  
