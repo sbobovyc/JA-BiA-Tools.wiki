@@ -63,7 +63,7 @@ vertex_specular_colors
 vertex_specular_alpha  
 vertex_blendweight_xyz  
 vertex_blendweight_w  
-6. Export the selected object as CRF twice as the same file.  The first try won't generate the crf (just a dummy file), but exporting it a second time will generate the proper crf.  
+6. Export the selected object as CRF twice as the same file.  The first try won't generate the crf (just a dummy file), **but exporting it a second time will generate the proper crf**.  
 
 
 **CRF file format**  
