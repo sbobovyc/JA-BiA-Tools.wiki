@@ -27,7 +27,7 @@ This document is for end users that want to start modding Jagged Alliance: Back 
 * caf - compiled animation file
 
 ## Tool description
-* pak_magick.exe - unpacks .pak and pak.crypt files
+* pak_magick.exe - unpacks .pak and .pak.crypt files
 * ctx_magick.exe - decompiles/compiles .ctx files
 * deg_magick.exe - decompiles/compiles .deg files
 
@@ -46,8 +46,7 @@ pak_magick.exe -h
 [pak_magick video example](http://youtu.be/ueFphPKt0Ps)
 
 ## First steps
-**find_pkle.exe has been discontinued!  
-pak_magick.exe now supports .pak.crypt files.**  
+**pak_magick.exe now supports .pak.crypt files.**  
 1. copy configs_win32.pak,interface_win32.pak and all .pak/.pak.crypt files found in JABiA's root directory to a work directory  
 2. unpack configs_win32.pak and interface_win32.pak  
 3. unpack all the data\*_win32.pak files sequentially, starting with data_win32.pak  
