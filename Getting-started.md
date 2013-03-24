@@ -27,7 +27,7 @@ This document is for end users that want to start modding Jagged Alliance: Back 
 * caf - compiled animation file
 
 ## Tool description
-* pak_magick.exe - unpacks .pak files
+* pak_magick.exe - unpacks .pak and pak.crypt files
 * ctx_magick.exe - decompiles/compiles .ctx files
 * deg_magick.exe - decompiles/compiles .deg files
 
