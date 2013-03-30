@@ -1,1 +1,1 @@
-CPX files are nothing more than renames NXS (Nvidia physx) files. 
+CPX files are nothing more than renamed NXS (Nvidia physx) files. 
