@@ -29,3 +29,10 @@ smrn (normal)
 lcps (specular texture)  
 0x1000  
 lcps (specular constant)
+
+ts  
+0x1000000050000000  
+sffd (diffuse)  
+lcps (specular texture)  
+smrn (normal)  
+1tsc through 7tsc
