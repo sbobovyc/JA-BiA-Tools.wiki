@@ -13,7 +13,8 @@ Welcome to the JA-BiA-Tools wiki!
 [Working with CTX files](http://github.com/sbobovyc/JA-BiA-Tools/wiki/Editing-CTX-files)  
 [Working with VTP files](https://github.com/sbobovyc/JA-BiA-Tools/wiki/Working-with-VTP-files)  
 
-**Reverse engineering notes**
+**Reverse engineering notes**  
+[CRF materials] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/CRF-materials)  
 
 **Italiano**  
 [Primi Passi](https://github.com/sbobovyc/JA-BiA-Tools/wiki/Primi-Passi)  
