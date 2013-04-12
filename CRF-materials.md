@@ -1,0 +1,31 @@
+JABIA uses Lightsprint SDK for global illumination. 
+
+Each mesh within a CRF file has materials. There are many kinds of materials. The type of materials seeks to be specified with a string and two ints.
+
+nm  
+0x1000000030000000  
+sffd (diffuse)  
+smrn (normal)  
+1tsc (custom1, overlay reference)  
+0x1000  
+lcps (specular constant)
+
+nm  
+0x1000000040000000  
+sffd (diffuse)  
+smrn (normal)  
+1tsc (custom1, overlay reference)  
+lcps (specular texture)  
+0x2000  
+lcps (specular constant)  
+1tsc (custom1, unknown)  
+1tsc (custom1, unknown)
+
+nm  
+0x1000000040000000  
+sffd (diffuse)  
+smrn (normal)  
+1tsc (custom1, overlay reference)  
+lcps (specular texture)  
+0x1000  
+lcps (specular constant)
