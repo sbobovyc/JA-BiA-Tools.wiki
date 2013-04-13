@@ -30,6 +30,12 @@ lcps (specular texture)
 0x1000  
 lcps (specular constant)
 
+tm  
+0x1000000030000000  
+sffd (diffuse)  
+smrn (normal)  
+lcps  (specular texture)  
+
 ts  
 0x1000000050000000  
 sffd (diffuse)  
