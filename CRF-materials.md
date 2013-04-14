@@ -9,8 +9,9 @@ sffd (diffuse)
 smrn (normal)  
 1tsc (custom1, overlay reference)  
 0x1000  
-lcps (specular constant)
+lcps (specular constant)  
 
+(Example: akm_01.crf)  
 nm  
 0x1000000040000000  
 sffd (diffuse)  
