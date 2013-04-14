@@ -20,8 +20,9 @@ lcps (specular texture)
 0x2000  
 lcps (specular constant)  
 1tsc (custom1, unknown)  
-1tsc (custom1, unknown)
+1tsc (custom1, unknown)  
 
+(Example: ak_47_01.crf)  
 nm  
 0x1000000040000000  
 sffd (diffuse)  
