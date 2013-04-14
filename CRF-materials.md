@@ -45,4 +45,15 @@ ts
 sffd (diffuse)  
 lcps (specular texture)  
 smrn (normal)  
-1tsc through 7tsc
+1tsc  
+2tsc  
+0x7000 (number of custom options)  
+1tsc  
+2tsc  
+3tsc  
+4tcs  
+5tcs  
+6tcs  
+7tcs  
+
+
