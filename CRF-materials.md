@@ -46,13 +46,13 @@ ts
 sffd (diffuse)  
 lcps (specular texture)  
 smrn (normal)  
-1tsc  
-2tsc  
+1tsc (overlay texture)   
+2tsc (unknown texture)  
 0x7000 (number of custom options)  
-1tsc (overlay texture)  
-2tsc (unknown texture)   
-3tsc  
-4tcs  
+1tsc (optional)  
+2tsc (optional)  
+3tsc (optional)  
+4tcs (optional)  
 5tcs  
 6tcs  
 7tcs  
