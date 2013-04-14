@@ -7,7 +7,7 @@ nm
 0x1000000030000000  
 sffd (diffuse)  
 smrn (normal)  
-1tsc (custom1, overlay reference)  
+1tsc (custom1, overlay texture)  
 0x1000  
 lcps (specular constant)  
 
@@ -16,7 +16,7 @@ nm
 0x1000000040000000  
 sffd (diffuse)  
 smrn (normal)  
-1tsc (custom1, overlay reference)  
+1tsc (custom1, overlay texture)  
 lcps (specular texture)  
 0x2000  
 lcps (specular constant)  
@@ -28,7 +28,7 @@ nm
 0x1000000040000000  
 sffd (diffuse)  
 smrn (normal)  
-1tsc (custom1, overlay reference)  
+1tsc (custom1, overlay texture)  
 lcps (specular texture)  
 0x1000  
 lcps (specular constant)  
@@ -49,8 +49,8 @@ smrn (normal)
 1tsc  
 2tsc  
 0x7000 (number of custom options)  
-1tsc  
-2tsc  
+1tsc (overlay texture)  
+2tsc (unknown texture)   
 3tsc  
 4tcs  
 5tcs  
