@@ -2,7 +2,7 @@ JABIA uses Lightsprint SDK for global illumination.
 
 Each mesh within a CRF file has materials. There are many kinds of materials. The type of materials seeks to be specified with a string and two ints.  
 
-(Example: asset_car_01.crf)  
+(Example: balustrade02_1m.crf)  
 nm  
 0x1000000030000000  
 sffd (diffuse)  
