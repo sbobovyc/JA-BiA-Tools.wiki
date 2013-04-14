@@ -40,6 +40,7 @@ sffd (diffuse)
 smrn (normal)  
 lcps  (specular texture)  
 
+(Example: m_torso_shirt_01.crf)  
 ts  
 0x1000000050000000  
 sffd (diffuse)  
