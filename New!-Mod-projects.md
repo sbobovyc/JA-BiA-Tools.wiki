@@ -15,6 +15,11 @@ http://www.microsoft.com/en-us/download/details.aspx?id=30679
 http://github.com/sbobovyc/JA-BiA-Tools/raw/master/dist/experimental/jabia_mod_launcher_setup.exe  
 3. Run the launcher, check which mods you want to use  
 
+**Tuning xpmod to your liking**  
+You can look at the source code to see how I calculate things for xpmod [here](https://github.com/sbobovyc/JA-BiA-Tools/blob/master/src/experimental/vs12/JABIA/JABIA_xpmod/src/xpmod.cpp).  
+Most of the parameters for formulas are in an xml file in the mods/xpmod directory. Just edit the xml file and then use the launcher to run the game with xpmod enabled. 
+
+
 **Screenshots**  
 ![launcher](https://raw.github.com/sbobovyc/JA-BiA-Tools/master/doc/mod_launcher.png)  
 ![debugger](https://raw.github.com/sbobovyc/JA-BiA-Tools/master/doc/character_debugger.png)  
