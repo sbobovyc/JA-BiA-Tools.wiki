@@ -16,7 +16,6 @@ Welcome to the JA-BiA-Tools wiki!
 **Reverse engineering notes**  
 [CRF materials] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/CRF-materials)  
 [Making of the money cheat] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Making-of-the-money-cheat)  
-
 [Refactoring code] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Refactoring-code)  
 
 **Italiano**  
