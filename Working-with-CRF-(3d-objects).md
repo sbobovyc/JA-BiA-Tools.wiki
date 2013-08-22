@@ -6,7 +6,7 @@
 
 **Installing plugins**  
 
-File->User Preferences-> Supported Level: Testing tab (on)->Addons->Import-Export->JABIA CRF format
+File->User Preferences-> Supported Level: Testing tab (on)->Addons->Import-Export->JABIA CRF format  
 1. Download Blender plugins from [dist](https://github.com/sbobovyc/JA-BiA-Tools/tree/master/dist)  
 2. copy io_scene_crf directory to your user Blender directory  
 ex. C:\Users\sbobovyc\AppData\Roaming\Blender Foundation\Blender\2.68\scripts\addons\io_scene_crf  
