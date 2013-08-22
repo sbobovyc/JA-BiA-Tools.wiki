@@ -11,9 +11,11 @@ Watch the videos to get more details.
 **Quick instructions**  
 1. Install the x86 version of Visual Studio Redistributable 2012  
 http://www.microsoft.com/en-us/download/details.aspx?id=30679  
-2. Install the mod launcher  
+2. Install Microsoft .NET Framework 4.5  
+http://www.microsoft.com/en-us/download/details.aspx?id=30653  
+3. Install the mod launcher  
 http://github.com/sbobovyc/JA-BiA-Tools/raw/master/dist/experimental/jabia_mod_launcher_setup.exe  
-3. Run the launcher, check which mods you want to use  
+4. Run the launcher, check which mods you want to use  
 
 **Tuning xpmod to your liking**  
 You can look at the source code to see how I calculate things for xpmod [here](https://github.com/sbobovyc/JA-BiA-Tools/blob/master/src/experimental/vs12/JABIA/JABIA_xpmod/src/xpmod.cpp).  
