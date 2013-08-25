@@ -3,7 +3,7 @@ This is a story of how I made JABIA weapons more durable.
 **Reconnaissance**  
 I reverse engineered the character data structure a while ago. It contains various character statistics and inventory. The details can be found by looking at the source code. One of the pieces of information that is in the character data structure is the durability of the currently held weapon. I know that each time the mercenary shoots a firearm, one point of durability is subtracted. Also, once durability gets below a certain threshold, the firearm starts to jam.  
 
-Knowing these facts, I fired up the game with character debugger turned on. Character debugger conveniently displays the memory address of the currently selected character. Once I have the the character's base address, I used Cheat Engine's structure dissect to find the address of the currently held weapon's durability. Once I had the address, I asked Cheat Engine to tell me what accessed the durability. 
+Knowing these facts, I fired up the game with the character debugger turned on. Character debugger conveniently displays the memory address of the currently selected character. Once I have the the character's base address, I used Cheat Engine's structure dissect to find the address of the currently held weapon's durability. Once I had the address, I asked Cheat Engine to tell me what accessed the durability. 
 
 Going back to the game, I move the mercenary around, opened the inventory, traded with another merc. I did everything except fire the weapon. This exercised all the code that referenced the durability without modifying it. Then, I fired the weapon once. A few new functions where now accessing the durability. I looked at each of those calls to see where the durability was being modified.  
 
