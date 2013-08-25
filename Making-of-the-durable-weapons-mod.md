@@ -19,10 +19,12 @@ One function was clearly where the durability was modified:
 .text:0054228B sets    dl
 .text:0054228E dec     edx
 .text:0054228F and     eax, edx
-.text:00542291 mov     [ecx+18Ch], ax                  ; copy new weapon durability value to character struct  
-```  
+.text:00542291 mov     [ecx+18Ch], ax                  ; copy new weapon durability value to character struct        
+```        
 
-A very simple solution to durability degradation would be to patch `mov [ecx+18Ch], ax` with 7 NOPs to prevent durability from changing. However, I choose not to go this route because it would make all the repair items useless and unbalance the game.  
+A very simple solution to durability degradation would be to patch `mov [ecx+18Ch]`, ax with 7 NOPs to prevent durability from changing. However, I choose not to go this route because it would make all the repair items useless and unbalance the game.  
 
-There was another interesting function that accessed durability:
+There was another interesting function that accessed durability:        
+
+test
 
