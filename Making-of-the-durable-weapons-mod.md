@@ -19,23 +19,10 @@ One function was clearly where the durability was modified:
 .text:0054228B sets    dl
 .text:0054228E dec     edx
 .text:0054228F and     eax, edx
-.text:00542291 mov     [ecx+18Ch], ax                  ; copy new weapon durability value to character struct
+.text:00542291 mov     [ecx+18Ch], ax                  ; copy new weapon durability value to character struct  
 ```  
+
 A very simple solution to durability degradation would be to patch `mov [ecx+18Ch], ax` with 7 NOPs to prevent durability from changing. However, I choose not to go this route because it would make all the repair items useless and unbalance the game.  
 
 There was another interesting function that accessed durability:
 
-.text:005420C4 loc_5420C4:                             ; CODE XREF: sub_542060+60j
-.text:005420C4 cvtsi2ss xmm0, dword ptr [eax+0Ch]      ; get max durability of weapon and convert it to float, haha got pointer to weapon!
-.text:005420C9 movsx   ecx, [esi+JABIA_Character_inventory.weapon_in_hand_durability] ; copy weapon in hand durability to ecx
-.text:005420CD mulss   xmm0, ds:dword_73AE80           ; multipley max durability by constant (0.9)
-.text:005420D5 cvttss2si edi, xmm0                     ; convert result of multiplcation from float to int
-.text:005420D9 mov     esi, edi                        ; copy max_durability*0.9 to esi
-.text:005420DB sub     esi, ecx                        ; (max_durability*0.9) - current durability
-.text:005420DD test    esi, esi
-.text:005420DF jle     short loc_54210F                ; if esi < 0, then jump
-.rdata:0073AE88 flt_73AE88 dd 0.02                      ; DATA XREF: sub_420FF
-
-
-After figuring this out, I patched the game to use a multiplier of 0.02 instead of 0.9 and set the weapon's durability to just a few hundred points. It no longer jammed.
-To make a mod, simply patch [F3 0F 59 05 80 AE 73 0] to [F3 0F 59 05 X X X X X], where the
