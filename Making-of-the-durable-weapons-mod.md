@@ -34,8 +34,8 @@ There was another interesting function that accessed durability:
 .text:005420DB sub     esi, ecx                        ; (max_durability*0.9) - current durability
 .text:005420DD test    esi, esi
 .text:005420DF jle     short loc_54210F                ; if esi < 0, then jump
-
 .rdata:0073AE88 flt_73AE88 dd 0.02                      ; DATA XREF: sub_420FF
+
 
 After figuring this out, I patched the game to use a multiplier of 0.02 instead of 0.9 and set the weapon's durability to just a few hundred points. It no longer jammed.
 To make a mod, simply patch [F3 0F 59 05 80 AE 73 0] to [F3 0F 59 05 X X X X X], where the
