@@ -1,4 +1,4 @@
-This is a story how I made JABIA weapons more durable.
+This is a story of how I made JABIA weapons more durable.
 
 **Reconnaissance**  
 I reverse engineered the character data structure a while ago. It contains various character statistics and inventory. The details can be found by looking at the source code. One of the pieces of information that is in the character data structure is the durability of the currently held weapon. I know that each time the mercenary shoots a firearm, one point of durability is subtracted. Also, once durability gets below a certain threshold, the firearm starts to jam.  
