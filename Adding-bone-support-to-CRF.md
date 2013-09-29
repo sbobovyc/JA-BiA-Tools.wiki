@@ -75,3 +75,14 @@ ID: 8, Name: Bone01_L_Hand, Children: [9, 11, 13], Unknown: 243, 139, 68, 111
 ID: 26, Name: Bone01_L_Calf, Children: [27], Unknown: 208, 43, 157, 115
 ....
 ```
+
+In Blender:
+```
+from bpy_extras.io_utils import axis_conversion
+import mathutils
+
+m = mathutils.Matrix(crf_joint.matrix)
+m = m.inverted().transposed()
+rot = axis_conversion(from_forward='-Z', from_up='Y').to_4x4()
+m = rot * m
+```
