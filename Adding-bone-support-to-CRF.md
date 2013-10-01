@@ -75,6 +75,8 @@ ID: 8, Name: Bone01_L_Hand, Children: [9, 11, 13], Unknown: 243, 139, 68, 111
 ID: 26, Name: Bone01_L_Calf, Children: [27], Unknown: 208, 43, 157, 115
 ....
 ```
+ those matrices are the world transforms of the bind pose for each joint
+
 
 In Blender:
 ```
