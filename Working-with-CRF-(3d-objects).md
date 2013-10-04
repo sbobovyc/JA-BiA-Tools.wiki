@@ -21,12 +21,12 @@ click the check box next to "JABIA CRF format"
 
 * Added option to use precomputed normals from the CRF file. This is just for testing since Blender should compute the exact same normals.
 * Normals are now scaled -1 to 1. Visualizing the normals may produce unexpected results since Blender clamps colors 0.0 to 1.0. This option will probably be removed in the future.
-* Added option to visualize blendweights. They are scaled 0.0 to 1.0. 
-* If you see weird black artifacts, go into mesh edit mode and flip normals. 
+* Added option to visualize blendweights. They are scaled 0.0 to 1.0.  
+* ~~If you see weird black artifacts, go into mesh edit mode and flip normals.~~ **Fixed in 0.8**  
 
 **Importer details**
 * can import most meshes (weapons, character models)
-* no support for bones
+* ~~no support for bones~~ **In 0.8, skeleton is importer but vertices are not skinned yet**  
 
 **Exporting files**  
 1. Select a single or multiple objects.  
