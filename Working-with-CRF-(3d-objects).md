@@ -26,7 +26,7 @@ click the check box next to "JABIA CRF format"
 
 **Importer details**
 * can import most meshes (weapons, character models)
-* ~~no support for bones~~ **In 0.8, skeleton is importer but vertices are not skinned yet**  
+* ~~no support for bones~~ **In 0.8, skeleton is imported but vertices are not skinned yet**  
 
 **Exporting files**  
 1. Select a single or multiple objects.  
