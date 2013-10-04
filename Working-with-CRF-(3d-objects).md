@@ -1,7 +1,7 @@
 **Warning, the Blender 2.68 plugins are in early stages of development. The importer and exporter have severe limitations.**  
 **Blender 2.62 and below are no longer supported.**  
 **Huge thanks to Sir_Kane for the assistance of reversing CRF format. Also, thanks to Joe for the quick intro to plugins.**  
-**Latest version of plugins is 0.7. You should delete any previous plugins and replace them with this version.**
+**Latest version of plugins is 0.8. You should delete any previous plugins and replace them with this version.**
 
 
 **Installing plugins**  
