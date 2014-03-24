@@ -1,8 +1,10 @@
-From weapon durability, we know:
+Having reverse engineered the character data structure and how weapon durability is calculated, I wanted to reverse engineer data structures of weapons, ammunition and items. These are defined in text files like weapons.txt, ammo.txt and items.txt.
+
+I know that the maximum weapon durability of the currently used weapon is accessed here:
 ```
 .text:005420C4 cvtsi2ss xmm0, dword ptr [eax+0Ch]      ; get max durability of weapon and convert it to 
 ```
-Here eax points to weapon the beginning of the weapon data structure.
+So, eax points to weapon the beginning of the weapon data structure.
 
 Set the weapon to ak47 and compare to what is in weapons.txt. Started dissecting the data structure with help of cheat engine.
 
