@@ -4,9 +4,9 @@ I know that the maximum weapon durability of the currently used weapon is access
 ```
 .text:005420C4 cvtsi2ss xmm0, dword ptr [eax+0Ch]      ; get max durability of weapon and convert it to float
 ```
-So, eax points to weapon the beginning of the weapon data structure.
+So, eax points to weapon data structure, with the durability 0xC bytes from the begging of the structure.
 
-Set the weapon to ak47 and compare to what is in weapons.txt. Started dissecting the data structure with help of cheat engine.
+I set the merc's weapon to ak47. Using cheat engine, I started dissecting the data structure, comparing the values I saw to one's found in weapons.txt.
 
 This corresponds to the Armament comment in weapons.txt
 ```
