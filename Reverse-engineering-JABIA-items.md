@@ -7,7 +7,12 @@ I know that the maximum weapon durability of the currently used weapon is access
 So, eax points to weapon data structure, with the durability 0xC bytes from the begging of the structure.
 
 I set the merc's weapon to FN FAL. Using cheat engine, I started dissecting the data structure, comparing the values I saw to one's found in weapons.txt.
-![weapon_struct](https://github.com/sbobovyc/JA-BiA-Tools/blob/blender_0.9_tools/doc/weapon_constructor/weapon_struct.png)
+
+Here is what cheat engine found automatically:
+![weapon_struct](https://raw.githubusercontent.com/sbobovyc/JA-BiA-Tools/blender_0.9_tools/doc/weapon_constructor/weapon_struct.png)
+
+I had to manually figure out some of the fields:
+![weapon_struct_dissect](https://raw.githubusercontent.com/sbobovyc/JA-BiA-Tools/blender_0.9_tools/doc/weapon_constructor/weapon_struct_dissect.png)
 
 This corresponds to the Armament comment in weapons.txt
 ```
@@ -31,4 +36,4 @@ Looking at which function access the weapon id, I saw this:
 00417258 - 0FB7 4A 04  - movzx ecx,word ptr [edx+04]
 00417280 - 0FB7 49 04  - movzx ecx,word ptr [ecx+04]
 ```
-So weapon data structure starts 4 bytes before the id.
+So, weapon data structure starts 4 bytes before the id. To determine the size of the data structure, I added a few different offsets to the weapon pointer till I could see the ID of the next weapon. I found that it is 128 bytes long.
