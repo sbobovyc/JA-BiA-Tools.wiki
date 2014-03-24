@@ -25,9 +25,7 @@ Once weapons are parsed from config files, their addresses don't change. At this
 * Set two weapons to be the same except for one not being deliverable. Figured out which was deliverable bit.
 * Set two weapons to be the same except for one with DisableAttachments. Figured out which was disalbeattachments bit.
 
-I had to manually figure out some of the fields:
-![weapon_struct_dissect](https://raw.githubusercontent.com/sbobovyc/JA-BiA-Tools/blender_0.9_tools/doc/weapon_constructor/weapon_struct_dissect.png)
-This corresponds to the Armament comment in weapons.txt
+Also, weapons.txt had some useful comments. This led me to figure out the Armament field.
 ```
 #define LAUNCHER 0
 #define RIFLE 1
@@ -41,3 +39,5 @@ Ammunition types
 #define 38cal 3
 and so on
 ```
+Here is the more complete dissection of the data structure:
+![weapon_struct_dissect](https://raw.githubusercontent.com/sbobovyc/JA-BiA-Tools/blender_0.9_tools/doc/weapon_constructor/weapon_struct_dissect.png)
