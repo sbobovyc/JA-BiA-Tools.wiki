@@ -6,7 +6,8 @@ I know that the maximum weapon durability of the currently used weapon is access
 ```
 So, eax points to weapon data structure, with the durability 0xC bytes from the begging of the structure.
 
-I set the merc's weapon to ak47. Using cheat engine, I started dissecting the data structure, comparing the values I saw to one's found in weapons.txt.
+I set the merc's weapon to FN FAL. Using cheat engine, I started dissecting the data structure, comparing the values I saw to one's found in weapons.txt.
+![weapon_struct](https://github.com/sbobovyc/JA-BiA-Tools/blob/blender_0.9_tools/doc/weapon_constructor/weapon_struct.png)
 
 This corresponds to the Armament comment in weapons.txt
 ```
