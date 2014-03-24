@@ -41,3 +41,177 @@ and so on
 ```
 Here is the more complete dissection of the data structure:
 ![weapon_struct_dissect](https://raw.githubusercontent.com/sbobovyc/JA-BiA-Tools/blender_0.9_tools/doc/weapon_constructor/weapon_struct_dissect.png)
+
+Experimenting further, I kept on adding 128 bytes to the offset until I went pas the weapons. Turns out, right after the weapons lie attachments, then clothing, then items, then ammo, then consumables,
+then collectibles.
+
+```
+typdef struct Attachment {
+	uint32_t	Class; // = 4 for attachments, 0 for weapons
+	uint32_t	ID;
+	uint32_t	ResourceID;
+	bool		Deliverable;
+	uint32_t	Price;
+	uint32_t	Weight;
+	uint32_t	unknown;
+	uint32_t	ui_equipment_icons_# (Icon);
+	uint16_t	icon_x_upper_left;
+	uint16_t	icon_y_upper_left;
+	uint16_t	icon_x_lower_right;
+	uint16_t	icon_y_lower_right;
+	uint32_t	ui_equipment_pictures_# (Picture);
+	uint16_t	picture_x_upper_left;
+	uint16_t	picture_y_upper_left;
+	uint16_t	picture_x_lower_right;
+	uint16_t	picture_y_lower_right;
+	uint32_t	Armament;
+	uint32_t	Accuracy;
+	uint32_t	Silencing;
+	uint32_t	Aimtime;
+	... enough to fill 128 bytes
+}
+
+enum Slots {Cap=0, Attachment=1, Glasses=2, Torso=3, Vest=4, Legs=5,  Feet=6} 
+enum Property {NightVision=0, GasProtection=1}
+typdef struct Clothing {
+	uint32_t	Class; // = 2 for cloths
+	uint32_t	EquipmentId;
+	uint32_t	ResourceID;
+	bool		Deliverable;
+	uint32_t	Price;
+	uint32_t	Weight;
+	uint32_t	unknown;
+	uint32_t	ui_equipment_icons_# (Icon);
+	uint16_t	icon_x_upper_left;
+	uint16_t	icon_y_upper_left;
+	uint16_t	icon_x_lower_right;
+	uint16_t	icon_y_lower_right;
+	uint32_t	ui_equipment_pictures_# (Picture);
+	uint16_t	picture_x_upper_left;
+	uint16_t	picture_y_upper_left;
+	uint16_t	picture_x_lower_right;
+	uint16_t	picture_y_lower_right;
+	Slot		Slot
+	uint32_t	Armor;
+	uint32_t	CamoNight;
+	uint32_t	CamoUrban;
+	uint32_t	CamoWoods;
+	uint32_t	CamoDesert;
+	Property	Property;
+	... enough to fill 128 bytes
+}
+
+enum ItemTypes = {Medikit=0, Grenade=1, Mine=2, Defuse=3, Explosive=4, Opener=5, Tool=6}
+
+typdef struct Items {
+	uint32_t	Class; // = 3 for items
+	uint32_t	EquipmentId;
+	uint32_t	ResourceID;
+	bool		Deliverable;
+	uint32_t	Price;
+	uint32_t	Weight;
+	uint32_t	unknown;
+	uint32_t	ui_equipment_icons_# (Icon);
+	uint16_t	icon_x_upper_left;
+	uint16_t	icon_y_upper_left;
+	uint16_t	icon_x_lower_right;
+	uint16_t	icon_y_lower_right;
+	uint32_t	ui_equipment_pictures_# (Picture);
+	uint16_t	picture_x_upper_left;
+	uint16_t	picture_y_upper_left;
+	uint16_t	picture_x_lower_right;
+	uint16_t	picture_y_lower_right;
+	ItemTypes	ItemTypes 
+	SubType 	SubType;
+// SubTypes:
+//			for Medikit  hp (1) bleeding (2) wounds (3)
+//			for Grenade  smoke (1), stun (2), frag (3), gas (4)
+//			for C4	     timer (1), remote (2), clock (3), remote control (4)
+//			for Openers  key (1), crowbar (2), lockpick (3)
+	uint32_t	Charges;
+	uint32_t	Requirement;
+	uint32_t	Efficiency;
+	float		Range; // in decimeter, default 1
+	... enough to fill 128 bytes
+}
+
+
+hehe, can get a list of all the keys :)
+
+typdef struct Ammo {
+	uint32_t	Class; // = 1 for ammo
+	uint32_t	EquipmentId;
+	uint32_t	ResourceID;
+	bool		Deliverable;
+	uint32_t	Price;
+	uint32_t	Weight;
+	uint32_t	unknown;
+	uint32_t	ui_equipment_icons_# (Icon);
+	uint16_t	icon_x_upper_left;
+	uint16_t	icon_y_upper_left;
+	uint16_t	icon_x_lower_right;
+	uint16_t	icon_y_lower_right;
+	uint32_t	ui_equipment_pictures_# (Picture);
+	uint16_t	picture_x_upper_left;
+	uint16_t	picture_y_upper_left;
+	uint16_t	picture_x_lower_right;
+	uint16_t	picture_y_lower_right;
+	uint32_t	Ammunition;
+	uint32_t	unknown;
+	uint32_t	Projectiles;
+	uint32_t	BoxSize;
+	float		ArmorFactor;
+	... enough to fill 128 bytes
+}
+
+enum Type {Food=0, Drink=1};
+enum FoodSubType {Fruits=5, Meats=20, Cereals=5, Vegetables=5, Sweets=10};
+enum DrinkSubType {Softdrink=3, Alcohol=6};
+
+typdef struct Ammo {
+	uint32_t	Class; // = 5 for consumable
+	uint32_t	EquipmentId;
+	uint32_t	ResourceID;
+	bool		Deliverable;
+	uint32_t	Price;
+	uint32_t	Weight;
+	uint32_t	FoodSubType;
+	uint32_t	ui_equipment_icons_# (Icon);
+	uint16_t	icon_x_upper_left;
+	uint16_t	icon_y_upper_left;
+	uint16_t	icon_x_lower_right;
+	uint16_t	icon_y_lower_right;
+	uint32_t	ui_equipment_pictures_# (Picture);
+	uint16_t	picture_x_upper_left;
+	uint16_t	picture_y_upper_left;
+	uint16_t	picture_x_lower_right;
+	uint16_t	picture_y_lower_right;
+	uint32_t	Type;
+	uint32_t	Stacksize;
+	int32_t		Efficiency;
+	... enough to fill 128 bytes
+}
+
+typdef struct Collectible {
+	uint32_t	Class; // = 6 for collectible
+	uint32_t	EquipmentId;
+	uint32_t	ResourceID;
+	bool		Deliverable;
+	uint32_t	Price;
+	uint32_t	Weight;
+	uint32_t	StackSize;
+	uint32_t	ui_equipment_icons_# (Icon);
+	uint16_t	icon_x_upper_left;
+	uint16_t	icon_y_upper_left;
+	uint16_t	icon_x_lower_right;
+	uint16_t	icon_y_lower_right;
+	uint32_t	ui_equipment_pictures_# (Picture);
+	uint16_t	picture_x_upper_left;
+	uint16_t	picture_y_upper_left;
+	uint16_t	picture_x_lower_right;
+	uint16_t	picture_y_lower_right;
+	uint32_t	StackSize;
+	uint8_t		ConvertToMoney;
+	... enough to fill 128 bytes
+}
+```
