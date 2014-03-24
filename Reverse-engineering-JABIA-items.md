@@ -1,5 +1,6 @@
 Having reverse engineered the character data structure and how weapon durability is calculated, I wanted to reverse engineer data structures of weapons, ammunition and items. These are defined in text files like weapons.txt, ammo.txt and items.txt.
 
+**Reconnaissance**  
 I know that the maximum weapon durability of the currently used weapon is accessed here:
 ```
 .text:005420C4 cvtsi2ss xmm0, dword ptr [eax+0Ch]      ; get max durability of weapon and convert it to float
