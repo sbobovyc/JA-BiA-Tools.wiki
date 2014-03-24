@@ -11,9 +11,23 @@ I set the merc's weapon to FN FAL. Using cheat engine, I started dissecting the 
 Here is what cheat engine found automatically:
 ![weapon_struct](https://raw.githubusercontent.com/sbobovyc/JA-BiA-Tools/blender_0.9_tools/doc/weapon_constructor/weapon_struct.png)
 
+Looking at which function access the weapon id, I saw this:
+```
+00431554 - 0FB7 4E 04  - movzx ecx,word ptr [esi+04]
+004240B4 - 0FB7 48 04  - movzx ecx,word ptr [eax+04]
+00417258 - 0FB7 4A 04  - movzx ecx,word ptr [edx+04]
+00417280 - 0FB7 49 04  - movzx ecx,word ptr [ecx+04]
+```
+So, weapon data structure starts 4 bytes before the id. To determine the size of the data structure, I added a few different offsets to the weapon pointer till I could see the ID of the next weapon. I found that it is 128 bytes long.
+
+Once weapons are parsed from config files, their addresses don't change.
+I then started pocking around with the unknown fields.
+Set two weapons to have the same exact configs. Only the thing that changed was the last pointer.
+Set two weapons to be the same except for one not being deliverable. Figured out which was deliverable bit.
+Set two weapons to be the same except for one with DisableAttachments. Figured out which was disalbeattachments bit.
+
 I had to manually figure out some of the fields:
 ![weapon_struct_dissect](https://raw.githubusercontent.com/sbobovyc/JA-BiA-Tools/blender_0.9_tools/doc/weapon_constructor/weapon_struct_dissect.png)
-
 This corresponds to the Armament comment in weapons.txt
 ```
 #define LAUNCHER 0
@@ -28,12 +42,3 @@ Ammunition types
 #define 38cal 3
 and so on
 ```
-
-Looking at which function access the weapon id, I saw this:
-```
-00431554 - 0FB7 4E 04  - movzx ecx,word ptr [esi+04]
-004240B4 - 0FB7 48 04  - movzx ecx,word ptr [eax+04]
-00417258 - 0FB7 4A 04  - movzx ecx,word ptr [edx+04]
-00417280 - 0FB7 49 04  - movzx ecx,word ptr [ecx+04]
-```
-So, weapon data structure starts 4 bytes before the id. To determine the size of the data structure, I added a few different offsets to the weapon pointer till I could see the ID of the next weapon. I found that it is 128 bytes long.
