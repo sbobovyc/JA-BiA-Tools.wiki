@@ -20,11 +20,10 @@ Looking at which function access the weapon id, I saw this:
 ```
 So, weapon data structure starts 4 bytes before the id. To determine the size of the data structure, I added a few different offsets to the weapon pointer till I could see the ID of the next weapon. I found that it is 128 bytes long.
 
-Once weapons are parsed from config files, their addresses don't change.
-I then started pocking around with the unknown fields.
-Set two weapons to have the same exact configs. Only the thing that changed was the last pointer.
-Set two weapons to be the same except for one not being deliverable. Figured out which was deliverable bit.
-Set two weapons to be the same except for one with DisableAttachments. Figured out which was disalbeattachments bit.
+Once weapons are parsed from config files, their addresses don't change. At this point, I then started pocking around with the unknown fields. Here are some of the things I did:
+* Set two weapons to have the same exact configs. Only the thing that changed was the last pointer.
+* Set two weapons to be the same except for one not being deliverable. Figured out which was deliverable bit.
+* Set two weapons to be the same except for one with DisableAttachments. Figured out which was disalbeattachments bit.
 
 I had to manually figure out some of the fields:
 ![weapon_struct_dissect](https://raw.githubusercontent.com/sbobovyc/JA-BiA-Tools/blender_0.9_tools/doc/weapon_constructor/weapon_struct_dissect.png)
