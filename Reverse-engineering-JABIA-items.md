@@ -2,7 +2,7 @@ Having reverse engineered the character data structure and how weapon durability
 
 I know that the maximum weapon durability of the currently used weapon is accessed here:
 ```
-.text:005420C4 cvtsi2ss xmm0, dword ptr [eax+0Ch]      ; get max durability of weapon and convert it to 
+.text:005420C4 cvtsi2ss xmm0, dword ptr [eax+0Ch]      ; get max durability of weapon and convert it to float
 ```
 So, eax points to weapon the beginning of the weapon data structure.
 
