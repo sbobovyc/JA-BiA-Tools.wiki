@@ -72,7 +72,7 @@ This is a python script that can parse most CRF files. It is very helpful during
 * print out various information about the CRF
 
 For example, the following will scale the AKM by 10 and translate it 10 on y axis:  
-```python crf_magick.py -s 10 -t 0 10 0 akm_01.crf new_akm.crf```  
+```python crf_magick.py --write -s 10 -t 0 10 0 akm_01.crf new_akm.crf```  
 
 The following will read in the AKM and write it out:  
 ```python crf_magick.py --write akm_01.crf new_akm.crf```  
