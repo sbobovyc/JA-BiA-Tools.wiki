@@ -1,7 +1,7 @@
 Welcome to the JA-BiA-Tools wiki!  
 [New! Mod projects](http://github.com/sbobovyc/JA-BiA-Tools/wiki/New!-Mod-projects)
 
-**English**  
+**Modding notes**  
 [Getting started](http://github.com/sbobovyc/JA-BiA-Tools/wiki/Getting-started)  
 [Creating a mod](http://github.com/sbobovyc/JA-BiA-Tools/wiki/Creating-a-mod)  
 [Windows command line](http://github.com/sbobovyc/JA-BiA-Tools/wiki/Windows-command-line)  
