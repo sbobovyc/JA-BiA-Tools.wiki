@@ -20,8 +20,3 @@ Welcome to the JA-BiA-Tools wiki!
 [Refactoring code] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Refactoring-code)  
 [Adding bone support to CRF] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Adding-bone-support-to-CRF)  
 [Reverse engineering JABIA items] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Reverse-engineering-JABIA-items)
-
-**Italiano**  
-[Primi Passi](https://github.com/sbobovyc/JA-BiA-Tools/wiki/Primi-Passi)  
-[Creare un MOD](https://github.com/sbobovyc/JA-BiA-Tools/wiki/Creare-un-MOD)  
-[Prompt dei Comandi di WIndows (CMD)](https://github.com/sbobovyc/JA-BiA-Tools/wiki/Prompt-dei-Comandi-di-Windows:-CMD)  
