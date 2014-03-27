@@ -32,3 +32,19 @@ I repeated the same process for weapon attachments.
 0052E56D   . 5E             POP ESI
 0052E56E   . C2 0800        RETN 8                                   
 ```
+
+Clothing  
+```
+.text:005A5C22 push    eax
+.text:005A5C23 push    offset aConfigsClothin          ; "configs/clothings.txt"
+.text:005A5C28 lea     ecx, [esp+54h+var_38]
+.text:005A5C2C push    ebp
+.text:005A5C2D push    ecx
+.text:005A5C2E or      ebx, 2
+.text:005A5C31 call    sub_403470
+.text:005A5C36 add     esp, 0Ch
+.text:005A5C39 push    eax
+.text:005A5C3A push    esi
+.text:005A5C3B call    sub_5C6560
+.text:005A5C40 jmp     short loc_5A5C44
+```
