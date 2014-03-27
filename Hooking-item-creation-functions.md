@@ -25,4 +25,10 @@ Once I found the function where the data structure for the weapons was filled in
 
 This hook gets executed for each weapon during game loading time.  
 
-I repeated the same process for weapon attachments.
+I repeated the same process for weapon attachments.  
+```
+0052E566   . E8 F5000000    CALL GameJABi.0052E660
+0052E56B   . 8BC6           MOV EAX,ESI
+0052E56D   . 5E             POP ESI
+0052E56E   . C2 0800        RETN 8                                   
+```
