@@ -14,6 +14,15 @@ Once I reverse engineered most of the item data structures, I wanted to store th
 ```
 From that point, I traced through the functions till I could see one of the weapons in memory. For example, the first few bytes for AK 47 look like this:
 ```00 00 00 00 01 00 00 00 0F 01 00 00 01 00 00 00 88 0E 00 00 CC 10 00 00 01 00 00 00 00 00 00 00```
-Once I found the function where the data structure for the weapons was filled in, I made a return hook in which I recorded the weapon in a list. This hook gets executed for each weapon during game loading time.  
+Once I found the function where the data structure for the weapons was filled in, I made a return hook in which I recorded the weapon in a list. Here is where the return hook went:
+```
+0052E323  |. 5F             POP EDI
+0052E324  |. 5E             POP ESI
+0052E325  |. 8BC3           MOV EAX,EBX
+0052E327  |. 5B             POP EBX
+0052E328  \. C2 0800        RETN 8
+```  
+
+This hook gets executed for each weapon during game loading time.  
 
 I repeated the same process for weapon attachments.
