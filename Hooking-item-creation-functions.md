@@ -48,3 +48,11 @@ Clothing
 .text:005A5C3B call    sub_5C6560
 .text:005A5C40 jmp     short loc_5A5C44
 ```
+
+Search for patter:```02 00 00 00 CE 04```  
+
+```
+0052E3BB   . 8BC6           MOV EAX,ESI
+0052E3BD   . 5E             POP ESI
+0052E3BE   . C2 0800        RETN 8
+```
