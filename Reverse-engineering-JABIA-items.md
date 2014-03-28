@@ -46,6 +46,8 @@ Here is the more complete dissection of the data structure:
 Experimenting further, I kept on adding 128 bytes to the offset until I went pas the weapons. Turns out, right after the weapons lie attachments, then clothing, then items, then ammo, then consumables,
 then collectibles. 
 
+![clothing dissect](https://raw.githubusercontent.com/sbobovyc/JA-BiA-Tools/blender_0.9_tools/doc/item_constructor/clothing_dissect.png)
+
 ```
 typdef struct Attachment {
 	uint32_t	Class; // = 4 for attachments, 0 for weapons
