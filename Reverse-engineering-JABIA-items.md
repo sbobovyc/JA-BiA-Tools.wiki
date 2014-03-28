@@ -41,7 +41,6 @@ Ammunition types
 and so on
 ```
 Here is the more complete dissection of the data structure:
-![weapon_struct_dissect](https://raw.githubusercontent.com/sbobovyc/JA-BiA-Tools/blender_0.9_tools/doc/weapon_constructor/weapon_struct_dissect.png)
 
 Experimenting further, I kept on adding 128 bytes to the offset until I went pas the weapons. Turns out, right after the weapons lie attachments, then clothing, then items, then ammo, then consumables,
 then collectibles. 
