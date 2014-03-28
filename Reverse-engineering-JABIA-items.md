@@ -10,7 +10,7 @@ So, eax points to weapon data structure, with the durability 0xC bytes from the 
 I set the merc's weapon to FN FAL. Using cheat engine, I started dissecting the data structure, comparing the values I saw to one's found in weapons.txt.
 
 Here is what cheat engine found automatically:
-![weapon_struct](https://raw.githubusercontent.com/sbobovyc/JA-BiA-Tools/blender_0.9_tools/doc/weapon_constructor/weapon_struct.png)
+![weapon_struct](https://raw.githubusercontent.com/sbobovyc/JA-BiA-Tools/blender_0.9_tools/doc/item_constructor/weapon_struct.png)
 
 Looking at which function access the weapon id, I saw this:
 ```
