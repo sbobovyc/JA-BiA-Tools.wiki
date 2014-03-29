@@ -1,7 +1,7 @@
-**Warning, the Blender 2.68 plugins are in early stages of development. The importer and exporter have severe limitations.**  
+**Warning, the Blender 2.69 plugins are in early stages of development. The importer and exporter have severe limitations.**  
 **Blender 2.62 and below are no longer supported.**  
 **Huge thanks to Sir_Kane for the assistance of reversing CRF format. Also, thanks to Joe for the quick intro to plugins.**  
-**Latest version of plugins is 0.8. You should delete any previous plugins and replace them with this version.**
+**Latest version of plugins is 0.9. You should delete any previous plugins and replace them with this version.**
 
 
 **Installing plugins**  
@@ -26,7 +26,7 @@ click the check box next to "JABIA CRF format"
 
 **Importer details**
 * can import most meshes (weapons, character models)
-* ~~no support for bones~~ **In 0.8, skeleton is imported but vertices are not skinned yet**  
+* ~~no support for bones~~ **In 0.9, skeleton is imported but vertices are not skinned yet**  
 
 **Exporting files**  
 1. Select a single or multiple objects.  
