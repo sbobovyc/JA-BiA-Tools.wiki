@@ -19,5 +19,5 @@ Welcome to the JA-BiA-Tools wiki!
 [Making of the durable weapons mod] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Making-of-the-durable-weapons-mod)  
 [Refactoring code] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Refactoring-code)  
 [Adding bone support to CRF] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Adding-bone-support-to-CRF)  
-[Reverse engineering JABIA items] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Reverse-engineering-JABIA-items)
+[Reverse engineering JABIA items] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Reverse-engineering-JABIA-items)  
 [Reversing XP updating] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Reversing-XP-updating)
