@@ -33,3 +33,42 @@ GameJABiA.exe+14C4B7 - 72 D7                 - jb GameJABiA.exe+14C490
 GameJABiA.exe+14C4B9 - 5E                    - pop esi
 GameJABiA.exe+14C4BA - C3                    - ret 
 ```
+
+```
+	_asm{
+		push esi	           // push exp increase on stack
+		mov esi,eax
+		xor al,al            // zero out eax
+		test esi,esi         // is esi 0?
+		jle jmp1     // if esi != 0 continue else jmp to return
+		mov edx,DWORD PTR DS:[ecx+0x10]         // ecx is the character (this pointer - 0x110), get current exp from character datastructure and put it in edx
+		cmp edx,0x000059D8         // exp >= 23000?
+		jae jmp1     // if yes, return
+		add esi,edx          // else
+		cmp DWORD PTR DS: [ecx+0x0C],0x0A    // level >= 10?
+		mov DWORD PTR DS:[ecx+0x10],esi         // copy new exp into character datastructure
+		jae jmp1     // if yes, return
+		nop 
+	jmp3:
+		mov edx,DWORD PTR DS:[ecx+0x0C]		
+		CMP ESI,DWORD PTR DS:[EDX*4+0x71DF84] // find xp required for next level and compare to current level
+		jb jmp1									// and current xp > xp for next level? if yes then don't jump
+		cmp edx,0x0A							// current level >= 10?
+		jae jmp2								// if yes then jump 
+		lea eax,DWORD PTR DS:[edx+0x01]			// increment level
+		mov DWORD PTR DS:[ecx+0x0C],eax			// store level in character data structure
+		MOV EAX,DWORD PTR DS:[EAX*4+0x71DFAC]   // look up how many training points we get for this level
+		mov eax, 0x2
+		add DWORD PTR DS:[ecx+0x14],eax         // add 2 training points into character data structure
+	jmp2:
+		cmp DWORD PTR DS: [ecx+0x0C],0x0A		// current level < 10?
+		mov al,0x01
+		jb jmp3									// if yes, then jump
+	jmp1:
+		push ecx
+		call changeCharacterStats
+		pop ecx
+		pop esi
+		ret 
+	}
+```
