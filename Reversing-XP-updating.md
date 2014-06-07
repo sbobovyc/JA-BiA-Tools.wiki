@@ -66,7 +66,7 @@ GameJABiA.exe+14C4BA - C3                    - ret
 		jb jmp3									// if yes, then jump
 	jmp1:
 		push ecx
-		call changeCharacterStats
+		call changeCharacterStats                      // call custom function to increase stats
 		pop ecx
 		pop esi
 		ret 
