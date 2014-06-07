@@ -52,7 +52,7 @@ GameJABiA.exe+14C4BA - C3                    - ret
 	jmp3:
 		mov edx,DWORD PTR DS:[ecx+0x0C]		
 		CMP ESI,DWORD PTR DS:[EDX*4+0x71DF84] // find xp required for next level and compare to current level
-		jb jmp1									// and current xp > xp for next level? if yes then don't jump
+		jb jmp1									// is current xp > xp for next level? if yes then don't jump
 		cmp edx,0x0A							// current level >= 10?
 		jae jmp2								// if yes then jump 
 		lea eax,DWORD PTR DS:[edx+0x01]			// increment level
@@ -66,7 +66,7 @@ GameJABiA.exe+14C4BA - C3                    - ret
 		jb jmp3									// if yes, then jump
 	jmp1:
 		push ecx
-		call changeCharacterStats                   // call custom function to increase stats
+		call changeCharacterStats                // call custom function to increase stats
 		pop ecx
 		pop esi
 		ret 
