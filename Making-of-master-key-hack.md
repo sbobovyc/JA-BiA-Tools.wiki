@@ -1,9 +1,9 @@
-1. watch what accesses the items slot while a key is in it  
-2. look which instructions use the address while not using a door  
-3. then look which instructions are used when hovering over a door  
-4. found instruction that accesses the variable when hovering over the door  
+1. Watched which instructions accessed the items slot while a key is there.
+2. Noted which instructions used the address while not interacting with any doors.  
+3. Noted which instructions used the address when hovering over a locked door.
+4. Found one instruction that accesses the variable only when hovering over the door.  
 
-replace JNZ at 533611 with NOP so that any key will open any door  
+I then traced through the code to figure out how the key id in the character's inventory was used. Here is the dump of the instructions with comments:  
 ```
 005335F8  |> 0FB787 9001000>MOVZX EAX,WORD PTR DS:[EDI+190]          ;  EDI is ptr to character, +190 is offset to item (in this case keys)
 005335FF  |. 66:83F8 FF     CMP AX,0FFFF			     ; is the item slot empty?, if yes then go to exit
@@ -28,5 +28,4 @@ replace JNZ at 533611 with NOP so that any key will open any door
 00533629  |. 5D             POP EBP
 0053362A  \. C2 0800        RETN 8				     ; hit this return when character has the wrong key
 ```  
-
 To make any key open any locked door, I just replaced the JNZ at 0x533611 with NOPs.
