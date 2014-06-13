@@ -28,5 +28,5 @@ replace JNZ at 533611 with NOP so that any key will open any door
 00533629  |. 5D             POP EBP
 0053362A  \. C2 0800        RETN 8				     ; hit this return when character has the wrong key
 ```  
-replace JNZ at 533611 with NOP so that any key will open any door  
-00533611     75 0F          JNZ SHORT GameJABi.00533622		     ; if the IDs don't match, then go to exit
+
+To make any key open any locked door, I just replaced the JNZ at 0x533611 with NOPs.
