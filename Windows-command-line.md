@@ -23,4 +23,4 @@ cd C:\Program
 4. you should see the file's path  
 
 ## Enabling copy/paste in prompt  
-[Link to tutorial](http://blogs.msdn.com/b/adioltean/archive/2004/12/27/332974.aspx)
+[Useful copy/paste trick in CMD.EXE](http://blogs.msdn.com/b/adioltean/archive/2004/12/27/332974.aspx)
