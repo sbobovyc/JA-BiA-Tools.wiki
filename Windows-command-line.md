@@ -20,4 +20,7 @@ cd C:\Program
 1. start a command prompt
 2. drag a file's icon into the command prompt window
 3. let go of the icon
-4. you should see the file's path
+4. you should see the file's path  
+
+## Enabling copy/paste in prompt  
+[Link to tutorial](http://blogs.msdn.com/b/adioltean/archive/2004/12/27/332974.aspx)
