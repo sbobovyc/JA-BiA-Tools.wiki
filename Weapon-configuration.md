@@ -13,7 +13,7 @@ The following is a sample config for an AK 47 rifle from weapons.txt.
 The AK47's picture is stored in ui_equipment_pictures_1.dds. The file is divided into a grid, with the top left corner being grid (0,0).  
 
 In the AK47's config file, the line "Picture 1 3 4 3" tells us that the AK47's pictures resides in this file, and that it is located starting at row 4 and column 3 and that it takes up 3 rows.  
-![weapons](http://github.com/sbobovyc/JA-BiA-Tools/blob/master/doc/ui_equipment_pictures_1_grid.png)  
+![weapons](https://github.com/sbobovyc/JA-BiA-Tools/blob/master/doc/ui_equipment_pictures_1_grid.png)  
 
 ## Weapons in VTP file  
 The following is a section in the VTP file that describes the M16 rifle. Notice that there is a default, upgradable and shadow meshes. Only the default mesh needs to be defined. The upgradable mesh is used when attachments are put on the weapon. 
