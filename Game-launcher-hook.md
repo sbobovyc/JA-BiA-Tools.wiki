@@ -25,3 +25,4 @@ push    0               ; lpApplicationName
 call    ds:CreateProcessA
 mov     [ebp+var_3E4], eax
 ```
+In this call, the launcher starts the game. The goal would be to hook this call.
