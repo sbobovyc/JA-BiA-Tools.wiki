@@ -1,4 +1,6 @@
-JaggedAllianceBia.exe is packed, so start the launcher, attach ollydbg, dump process with OllyDumpEx. Then using IDA, find call to CreateProcess.  
+Hooking the game executable is not reliable due to timing differences between PCs. Instead, hook the launcher's CreateProcess. Start the process in suspend, then inject mods, and lastly resume proccess.
+
+JaggedAllianceBia.exe is packed, so start the launcher, attach ollydbg, dump process with OllyDumpEx. Then using IDA, find call to CreateProcessA.  
 
 ```
 push    44h
@@ -25,4 +27,83 @@ push    0               ; lpApplicationName
 call    ds:CreateProcessA
 mov     [ebp+var_3E4], eax
 ```
-In this call, the launcher starts the game. The goal would be to hook this call.
+In this call, the launcher starts the game. The goal would be to hook this call.  
+
+Here is a simple skeleton for the injected DLL:  
+```
+// dllmain.cpp : Defines the entry point for the DLL application.
+#include "stdafx.h"
+#include "detours.h"
+
+#pragma comment(lib,"detours.lib")
+
+// Target pointer for the uninstrumented 
+//
+
+BOOL (WINAPI *pCreateProcessA) (
+    _In_opt_ LPCSTR lpApplicationName,
+    _Inout_opt_ LPSTR lpCommandLine,
+    _In_opt_ LPSECURITY_ATTRIBUTES lpProcessAttributes,
+    _In_opt_ LPSECURITY_ATTRIBUTES lpThreadAttributes,
+    _In_ BOOL bInheritHandles,
+    _In_ DWORD dwCreationFlags,
+    _In_opt_ LPVOID lpEnvironment,
+    _In_opt_ LPCSTR lpCurrentDirectory,
+    _In_ LPSTARTUPINFOA lpStartupInfo,
+    _Out_ LPPROCESS_INFORMATION lpProcessInformation
+    ) = CreateProcessA;
+
+BOOL WINAPI MyCreateProcessA(
+    _In_opt_ LPCSTR lpApplicationName,
+    _Inout_opt_ LPSTR lpCommandLine,
+    _In_opt_ LPSECURITY_ATTRIBUTES lpProcessAttributes,
+    _In_opt_ LPSECURITY_ATTRIBUTES lpThreadAttributes,
+    _In_ BOOL bInheritHandles,
+    _In_ DWORD dwCreationFlags,
+    _In_opt_ LPVOID lpEnvironment,
+    _In_opt_ LPCSTR lpCurrentDirectory,
+    _In_ LPSTARTUPINFOA lpStartupInfo,
+    _Out_ LPPROCESS_INFORMATION lpProcessInformation
+    );
+
+
+BOOL WINAPI DllMain(HINSTANCE hinst, DWORD dwReason, LPVOID reserved)
+{
+    if (DetourIsHelperProcess()) {
+        return TRUE;
+    }
+
+    if (dwReason == DLL_PROCESS_ATTACH) {
+        DetourRestoreAfterWith();
+        DetourTransactionBegin();
+        DetourUpdateThread(GetCurrentThread());
+        DetourAttach(&(PVOID&)pCreateProcessA, MyCreateProcessA);
+        DetourTransactionCommit();
+    }
+    else if (dwReason == DLL_PROCESS_DETACH) {
+        DetourTransactionBegin();
+        DetourUpdateThread(GetCurrentThread());
+        DetourDetach(&(PVOID&)pCreateProcessA, MyCreateProcessA);
+        DetourTransactionCommit();
+    }
+    return TRUE;
+}
+
+BOOL WINAPI MyCreateProcessA(
+    _In_opt_ LPCSTR lpApplicationName,
+    _Inout_opt_ LPSTR lpCommandLine,
+    _In_opt_ LPSECURITY_ATTRIBUTES lpProcessAttributes,
+    _In_opt_ LPSECURITY_ATTRIBUTES lpThreadAttributes,
+    _In_ BOOL bInheritHandles,
+    _In_ DWORD dwCreationFlags,
+    _In_opt_ LPVOID lpEnvironment,
+    _In_opt_ LPCSTR lpCurrentDirectory,
+    _In_ LPSTARTUPINFOA lpStartupInfo,
+    _Out_ LPPROCESS_INFORMATION lpProcessInformation
+    ) {
+
+	OutputDebugString(L"In MyCreateProcessA!");
+	BOOL result = pCreateProcessA(lpApplicationName, lpCommandLine, lpProcessAttributes, lpThreadAttributes, bInheritHandles, dwCreationFlags, lpEnvironment, lpCurrentDirectory, lpStartupInfo, lpProcessInformation);
+	return result;
+}
+```
