@@ -29,7 +29,7 @@ mov     [ebp+var_3E4], eax
 ```
 In this call, the launcher starts the game. The goal would be to hook this call.  
 
-Here is a simple skeleton for the injected DLL:  
+Here is the code for the injected DLL:  
 ```
 // dllmain.cpp : Defines the entry point for the DLL application.
 #include "stdafx.h"
@@ -103,7 +103,7 @@ BOOL WINAPI MyCreateProcessA(
     ) {
 
 	OutputDebugString(L"In MyCreateProcessA!");
-        dwCreationFlags |= CREATE_SUSPENDED; // Add suspend to creation flags
+    dwCreationFlags |= CREATE_SUSPENDED; // Add suspend to creation flags
 	BOOL result = pCreateProcessA(lpApplicationName, lpCommandLine, lpProcessAttributes, lpThreadAttributes, bInheritHandles, dwCreationFlags, lpEnvironment, lpCurrentDirectory, lpStartupInfo, lpProcessInformation);
 	return result;
 }
