@@ -29,7 +29,7 @@ mov     [ebp+var_3E4], eax
 ```
 In this call, the launcher starts the game. The goal would be to hook this call.  
 
-Here is the code for the injected DLL:  
+Using Microsoft Detours, I hook the CreateProcessA function call, modify the creation flags, and then call CreateProcessA:
 ```
 // dllmain.cpp : Defines the entry point for the DLL application.
 #include "stdafx.h"
