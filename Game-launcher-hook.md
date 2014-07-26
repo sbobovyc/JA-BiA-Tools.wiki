@@ -1,4 +1,4 @@
-JaggedAllianceBia.exe is packed, so start the launcher, attach ollydbg, dump process. Then using IDA, find call to CreateProcess.  
+JaggedAllianceBia.exe is packed, so start the launcher, attach ollydbg, dump process with OllyDumpEx. Then using IDA, find call to CreateProcess.  
 
 ```
 push    44h
