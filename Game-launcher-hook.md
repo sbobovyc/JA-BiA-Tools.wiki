@@ -103,7 +103,15 @@ BOOL WINAPI MyCreateProcessA(
     ) {
 
 	OutputDebugString(L"In MyCreateProcessA!");
+        dwCreationFlags |= CREATE_SUSPENDED; // Add suspend to creation flags
 	BOOL result = pCreateProcessA(lpApplicationName, lpCommandLine, lpProcessAttributes, lpThreadAttributes, bInheritHandles, dwCreationFlags, lpEnvironment, lpCurrentDirectory, lpStartupInfo, lpProcessInformation);
 	return result;
 }
 ```
+
+* Manually injected JABIA_launch_hook.dll into launcher. Here is the pic:
+* You can see that the game executable was launched in suspend mode. Here is the pic:
+* I manually injected JABIA_debug.dll.
+* after injecting debugger and resuming main game thread, game crashed.
+* This is because the game is packed. The DLL creates a thread that patches the executable before it has a chance to unpack itself.
+* Need to create the DLL thread in suspend mode, resume the game process to let the unpacking routine finish, then resume the DLL thread. 
