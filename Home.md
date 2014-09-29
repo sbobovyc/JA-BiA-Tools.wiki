@@ -13,6 +13,9 @@ Welcome to the JA-BiA-Tools wiki!
 [Working with CTX files](http://github.com/sbobovyc/JA-BiA-Tools/wiki/Editing-CTX-files)  
 [Working with VTP files](https://github.com/sbobovyc/JA-BiA-Tools/wiki/Working-with-VTP-files)  
 
+**Developer notes**  
+[Compiling project from source](https://github.com/sbobovyc/JA-BiA-Tools/wiki/Compiling-project-from-source)  
+
 **Reverse engineering notes**  
 [CRF materials] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/CRF-materials)  
 [Making of the money cheat] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Making-of-the-money-cheat)  
