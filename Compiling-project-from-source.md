@@ -7,9 +7,9 @@ pyyaml
 pycrypto 2.6.1  
 upx391
 
-Optionally, some old/experimental code requires these:
-wxpython 2.9.4
-pydot
+Optionally, some old/experimental code requires these:  
+wxpython 2.9.4  
+pydot  
 pyparsing  
 
 **Python - binaries**  
