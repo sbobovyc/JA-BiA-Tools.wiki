@@ -110,4 +110,15 @@ xbyte4 specular;
 short2 texcoord0;
 short2 texcoord1;
 ubyte4 unknown;
+```  
+
+Hands, buffer1 layout code in PIX:  
+```
+/* Specify buffer layout with type/name pairs, e.g. "float3 position;"
+   HLSL Base types: bool, byte, short, int, half, float, double
+   HLSL Vector Types: float3, vector<uint,3>, float3x3, matrix<xshort,2,2>
+   Modifiers for byte/short/int: s=signed, u=unsigned, x=unsigned hex */
+
+ubyte4 blendweight;
+byte4 blendindices;
 ```
