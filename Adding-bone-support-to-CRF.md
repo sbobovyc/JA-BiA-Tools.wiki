@@ -97,7 +97,7 @@ m = rot * m
 Using this information, it's possible to create an armature.  
 
 Next, blendweights for each vertex are needed.  
-Hands, buffer0  
+Hands, buffer0 layout code in PIX:  
 ```
 /* Specify buffer layout with type/name pairs, e.g. "float3 position;"
    HLSL Base types: bool, byte, short, int, half, float, double
