@@ -96,4 +96,18 @@ m = rot * m
 
 Using this information, it's possible to create an armature.  
 
-Next, blendweights for each vertex are needed. 
+Next, blendweights for each vertex are needed.  
+Hands, buffer0  
+```
+/* Specify buffer layout with type/name pairs, e.g. "float3 position;"
+   HLSL Base types: bool, byte, short, int, half, float, double
+   HLSL Vector Types: float3, vector<uint,3>, float3x3, matrix<xshort,2,2>
+   Modifiers for byte/short/int: s=signed, u=unsigned, x=unsigned hex */
+
+float3 positions;
+xbyte4 diffuse;
+xbyte4 specular;
+short2 texcoord0;
+short2 texcoord1;
+ubyte4 unknown;
+```
