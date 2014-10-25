@@ -95,6 +95,7 @@ m = rot * m
 ![joint matrix 2](https://github.com/sbobovyc/JA-BiA-Tools/raw/master/doc/bones/joint_matrices2.png)  
 
 Using this information, it's possible to create an armature.  
+![joint matrix 2](https://github.com/sbobovyc/JA-BiA-Tools/raw/master/doc/bones/joint_relationships2.png) 
 
 Next, blendweights for each vertex are needed.  
 Hands, buffer0 layout code in PIX:  
