@@ -86,13 +86,13 @@ import mathutils
 m = mathutils.Matrix(crf_joint.matrix)
 m = m.inverted().transposed()
 ```
-![joint matrix 1](https://github.com/sbobovyc/JA-BiA-Tools/raw/master/doc/joint_matrices1.png)
+![joint matrix 1](https://github.com/sbobovyc/JA-BiA-Tools/raw/master/doc/bones/joint_matrices1.png)
 
 ```
 rot = axis_conversion(from_forward='-Z', from_up='Y').to_4x4()
 m = rot * m
 ```
-![joint matrix 2](https://github.com/sbobovyc/JA-BiA-Tools/raw/master/doc/joint_matrices2.png)  
+![joint matrix 2](https://github.com/sbobovyc/JA-BiA-Tools/raw/master/doc/bones/joint_matrices2.png)  
 
 Using this information, it's possible to create an armature.  
 
