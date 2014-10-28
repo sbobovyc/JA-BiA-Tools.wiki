@@ -1,5 +1,5 @@
 Big thanks to noword.forever.
-`
+```
 0x1c  int16    the min code in characters  
 0x1e  int16    the max code in characters  
 0x20  int16    the number of chars  
@@ -19,4 +19,4 @@ int32 zero,
 int32 mask,  
 int64 zero,  
 }
-`
+```
