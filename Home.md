@@ -25,4 +25,5 @@ Welcome to the JA-BiA-Tools wiki!
 [Reverse engineering JABIA items] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Reverse-engineering-JABIA-items)  
 [Hooking item creation functions] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Hooking-item-creation-functions)  
 [Reversing XP updating] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Reversing-XP-updating)  
-[Making of loot drop mod] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Making-of-loot-drop-mod)
+[Making of loot drop mod] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Making-of-loot-drop-mod)  
+[JFF files] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Working-with-JFF-files)
