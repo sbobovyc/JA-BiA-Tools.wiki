@@ -94,6 +94,13 @@ m = rot * m
 ```
 ![joint matrix 2](https://github.com/sbobovyc/JA-BiA-Tools/raw/master/doc/bones/joint_matrices2.png)  
 
+Lastly, the matrix needs to be flipped across the x axis.  
+```
+rot = axis_conversion(from_forward='-Z', from_up='Y').to_4x4()
+m = rot * m
+m[0][3] = -m[0][3] # flip across x axis
+```
+
 Using this information, it's possible to create an armature.  
 ![joint matrix 2](https://github.com/sbobovyc/JA-BiA-Tools/raw/master/doc/bones/joint_relationships2.png) 
 
