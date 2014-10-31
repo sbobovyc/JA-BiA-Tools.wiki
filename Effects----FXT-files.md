@@ -18,3 +18,14 @@ VTP file has entries for effects. For example, looking at weapons.txt entry for 
     unknown: 2
 ```  
 The two files, shot_single_fnp90.fxt and shot_burst_fn_p90.fxt are binary files. Looking at their dumps, it looks like the string for the sound file and some shader code is there. 
+
+```
+struct FXT {
+    ubyte magic; // 0x08
+    ubyte unknown[20];
+    uint32 effect_name_length;
+    char name[];
+    char metp; // "metp"
+    ...
+}
+```
