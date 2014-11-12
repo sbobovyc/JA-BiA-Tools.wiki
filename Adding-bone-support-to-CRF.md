@@ -104,7 +104,8 @@ m[0][3] = -m[0][3] # flip across x axis
 Using this information, it's possible to create an armature.  
 ![joint matrix 2](https://github.com/sbobovyc/JA-BiA-Tools/raw/master/doc/bones/joint_relationships2.png)  
 
-**CRF has a list of joints and their relationships, not bones. Blender does not support bones of length 0. The matrices are just translations for each joint in world coordinates.**  
+**CRF has a list of joints and their relationships, not bones. Blender does not support bones of length 0. The matrices are just translations for each joint in world coordinates. 
+Show join positions as spheres. Create bones between joints. Terminating joints, like fingers, create a bone that has same direction as parent bone.**  
 
 Next, blendweights for each vertex are needed.  
 Hands, buffer0 layout code in PIX:  
