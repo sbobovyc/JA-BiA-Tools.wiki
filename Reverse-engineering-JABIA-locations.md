@@ -1,3 +1,4 @@
+```
 #!/usr/bin/env python
 
 import immlib
@@ -30,3 +31,4 @@ def main(args):
             hook.add("ReturnLog 0x%08X"%f, ret)
 
     return "Found returns, attached hooks"
+```
