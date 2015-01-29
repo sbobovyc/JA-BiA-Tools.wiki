@@ -3,7 +3,7 @@
 
 import immlib
 from immlib import LogBpHook, BpHook
-```
+
 class ReturnLog(LogBpHook):
     def __init__(self):
         LogBpHook.__init__(self)
@@ -15,7 +15,7 @@ class ReturnLog(LogBpHook):
         imm.addKnowledge("0x%08X" % eip, eip)
         self.UnHook()
         imm.deleteBreakpoint(eip, eip+4)
-
+```
 def main(args):
     imm = immlib.Debugger()
     module = imm.getModule(imm.getDebuggedName())
