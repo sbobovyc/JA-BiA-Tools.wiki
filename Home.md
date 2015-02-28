@@ -26,4 +26,5 @@ Welcome to the JA-BiA-Tools wiki!
 [Hooking item creation functions] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Hooking-item-creation-functions)  
 [Reversing XP updating] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Reversing-XP-updating)  
 [Making of loot drop mod] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Making-of-loot-drop-mod)  
+[Making of master key mod] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Making-of-master-key-hack)  
 [JFF files] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Working-with-JFF-files)
