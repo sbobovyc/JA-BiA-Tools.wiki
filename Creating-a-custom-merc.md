@@ -1,0 +1,3 @@
+You can create your own merc by modding the game configs. Here is the wiki for the modding tools: https://github.com/sbobovyc/JA-BiA-Tools/wiki  
+
+Read Getting started, Creating a mod, Editing CTX files. You basically need to dump the configs_win32.pak.crypt and modify bin_win32\configs\main_characters.txt. In order to change the merc's name, dump interface_win32.pak.crypt and use ctx_magick to dump jabia\bin_win32\interface\character.ctx. Modify the merc's name and recompile the character.ctx.txt back into character.ctx with ctx_magick.
