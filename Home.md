@@ -12,6 +12,7 @@ Welcome to the JA-BiA-Tools wiki!
 [Working with CRF (3d) files](http://github.com/sbobovyc/JA-BiA-Tools/wiki/Working-with-CRF-%283d-objects%29)  
 [Editing CTX files](http://github.com/sbobovyc/JA-BiA-Tools/wiki/Editing-CTX-files)  
 [Working with VTP files](https://github.com/sbobovyc/JA-BiA-Tools/wiki/Working-with-VTP-files)  
+[Creating a custom merc](https://github.com/sbobovyc/JA-BiA-Tools/wiki/Creating-a-custom-merc)  
 
 **Developer notes**  
 [Compiling project from source](https://github.com/sbobovyc/JA-BiA-Tools/wiki/Compiling-project-from-source)  
