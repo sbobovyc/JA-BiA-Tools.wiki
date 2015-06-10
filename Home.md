@@ -19,13 +19,14 @@ Welcome to the JA-BiA-Tools wiki!
 
 **Reverse engineering notes**  
 [CRF materials] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/CRF-materials)  
-[Making of the money cheat] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Making-of-the-money-cheat)  
-[Making of the durable weapons mod] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Making-of-the-durable-weapons-mod)  
 [Refactoring code] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Refactoring-code)  
 [Adding bone support to CRF] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Adding-bone-support-to-CRF)  
 [Reverse engineering JABIA items] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Reverse-engineering-JABIA-items)  
 [Hooking item creation functions] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Hooking-item-creation-functions)  
 [Reversing XP updating] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Reversing-XP-updating)  
+[JFF files] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Working-with-JFF-files)
+[Making of the money cheat] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Making-of-the-money-cheat)  
+[Making of the durable weapons mod] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Making-of-the-durable-weapons-mod)  
 [Making of loot drop mod] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Making-of-loot-drop-mod)  
 [Making of master key mod] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Making-of-master-key-hack)  
-[JFF files] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Working-with-JFF-files)
+
