@@ -24,7 +24,7 @@ Welcome to the JA-BiA-Tools wiki!
 [Reverse engineering JABIA items] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Reverse-engineering-JABIA-items)  
 [Hooking item creation functions] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Hooking-item-creation-functions)  
 [Reversing XP updating] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Reversing-XP-updating)  
-[JFF files] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Working-with-JFF-files)
+[JFF files] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Working-with-JFF-files)  
 [Making of the money cheat] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Making-of-the-money-cheat)  
 [Making of the durable weapons mod] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Making-of-the-durable-weapons-mod)  
 [Making of loot drop mod] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Making-of-loot-drop-mod)  
