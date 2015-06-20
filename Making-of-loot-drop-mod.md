@@ -5,7 +5,7 @@
 offset 0053A3F0
 void __userpurge weapon_drop(int a1<esi>, int a2, int a3)
 a1 is pointer to character inventory,
-a2 is pointer to be used by item drop functino,
+a2 is pointer to be used by item drop function,
 a3 is some kind of random seed
 
 
