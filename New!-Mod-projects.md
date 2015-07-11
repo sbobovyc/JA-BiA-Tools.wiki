@@ -15,7 +15,6 @@ http://www.microsoft.com/en-us/download/details.aspx?id=30679
 2. Install Microsoft .NET Framework 4.5  
 http://www.microsoft.com/en-us/download/details.aspx?id=30653  
 3. Install the mod launcher  
-http://github.com/sbobovyc/JA-BiA-Tools/raw/master/dist/experimental/jabia_mod_launcher_setup.exe  
 4. Run the launcher, check which mods you want to use  
 
 **Tuning xpmod to your liking**  
