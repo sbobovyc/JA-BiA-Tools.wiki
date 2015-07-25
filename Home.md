@@ -29,4 +29,5 @@ Welcome to the JA-BiA-Tools wiki!
 [Making of the durable weapons mod] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Making-of-the-durable-weapons-mod)  
 [Making of loot drop mod] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Making-of-loot-drop-mod)  
 [Making of master key mod] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Making-of-master-key-hack)  
+[Reverse engineering weapons] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Reverse-engineering-JABIA-weapons)
 
