@@ -144,7 +144,7 @@ Every time character gains XP, a message show up over the character with the num
 005A9B49    50              PUSH EAX
 005A9B4A    8D4F 64         LEA ECX,DWORD PTR DS:[EDI+64]
 005A9B4D    E8 6E31E7FF     CALL GameJABi.0041CCC0
-``
+```
 
 
 case 4 must be enemy hit
