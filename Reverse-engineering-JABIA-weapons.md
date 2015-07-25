@@ -18,10 +18,12 @@ Ammunition types
 and so on
 
 Looking at which function access the weapon id, we see:
+```
 00431554 - 0FB7 4E 04  - movzx ecx,word ptr [esi+04]
 004240B4 - 0FB7 48 04  - movzx ecx,word ptr [eax+04]
 00417258 - 0FB7 4A 04  - movzx ecx,word ptr [edx+04]
 00417280 - 0FB7 49 04  - movzx ecx,word ptr [ecx+04]
+```
 
 So weapon data structure starts 4 bytes before the id.
 
