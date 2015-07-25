@@ -5,6 +5,7 @@ so eax points to weapon.
 Set the weapon to ak47 and compare to what is in weapons.txt. Started dissecting the data structure with help of cheat engine.
 
 This corresponds to the Armament comment in weapons.txt
+```
 #define LAUNCHER 0
 #define RIFLE 1
 #define HANDGUN 2
@@ -15,6 +16,7 @@ Ammunition types
 #define NONE 0
 #define 357cal 1
 #define 38cal 3
+```
 and so on
 
 Looking at which function access the weapon id, we see:
@@ -49,8 +51,7 @@ Video, show weapons.txt, cheat engine, debug view, code, but first show addition
 
 right after weapon data structure, come attachments, then clothing, then items, then ammo, then consumables,
 then collectibles
-
-
+```
 typdef struct Attachment {
 	uint32_t	Class; // = 4 for attachments, 0 for weapons
 	uint32_t	ID;
@@ -75,7 +76,9 @@ typdef struct Attachment {
 	uint32_t	Aimtime;
 	... enough to fill 128 bytes
 }
+```
 
+```
 enum Slots {Cap=0, Attachment=1, Glasses=2, Torso=3, Vest=4, Legs=5,  Feet=6} 
 enum Property {NightVision=0, GasProtection=1}
 typdef struct Clothing {
@@ -105,7 +108,9 @@ typdef struct Clothing {
 	Property	Property;
 	... enough to fill 128 bytes
 }
+```
 
+```
 enum ItemTypes = {Medikit=0, Grenade=1, Mine=2, Defuse=3, Explosive=4, Opener=5, Tool=6}
 
 typdef struct Items {
@@ -139,10 +144,11 @@ typdef struct Items {
 	float		Range; // in decimeter, default 1
 	... enough to fill 128 bytes
 }
-
+```
 
 hehe, can get a list of all the keys :)
 
+```
 typdef struct Ammo {
 	uint32_t	Class; // = 1 for ammo
 	uint32_t	EquipmentId;
@@ -168,7 +174,9 @@ typdef struct Ammo {
 	float		ArmorFactor;
 	... enough to fill 128 bytes
 }
+```
 
+```
 enum Type {Food=0, Drink=1};
 enum FoodSubType {Fruits=5, Meats=20, Cereals=5, Vegetables=5, Sweets=10};
 enum DrinkSubType {Softdrink=3, Alcohol=6};
@@ -196,7 +204,9 @@ typdef struct Ammo {
 	int32_t		Efficiency;
 	... enough to fill 128 bytes
 }
+```
 
+```
 typdef struct Collectible {
 	uint32_t	Class; // = 6 for collectible
 	uint32_t	EquipmentId;
@@ -219,27 +229,33 @@ typdef struct Collectible {
 	uint8_t		ConvertToMoney;
 	... enough to fill 128 bytes
 }
-
+```
 
 These functions access the internationalized string
+```
 006B2990 - 8B 44 8E F8  - mov eax,[esi+ecx*4-08]
 006B2998 - 8B 44 8E FC  - mov eax,[esi+ecx*4-04]
 006B29D8 - 8A 06  - mov al,[esi]
 006B29DC - 8A 46 01  - mov al,[esi+01]
+```
 
 Looks like after ctx gets copied into memory, the correct language text gets copied to another location in slightly different format.
 
 Simply find the ctx in memory and index into it using IDs.
+```
 DC 00 10 00 00 00 63 6F 75 72 69 65 72 5F 64 63 5F 64 6D 5F 30 30
 DC 00 10 00 00 00 courier_dc_dm_00
 
 006BFF0C  |. 66:0F6F76 60   |MOVQ MM6,QWORD PTR DS:[ESI+60]
 006BFF42  \. C3             RETN //EAX has pointer to PKLE
+```
 
 At this point, i thought memory scanning was the easiest approach
 
 
 For Attachments, look past the last weapon data structure, step through code till the next byte patter is in memory
 silencer looks like this in memory when on main screen:
+```
 04 00 00 00 5A 00 AD BA 6D 11 00 00 01 00 00 00
 0052E56E   . C2 0800        RETN 8                                   ;  good candiate for return hook for attachment constructor, pointer in eax
+```
