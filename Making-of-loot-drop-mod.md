@@ -1,8 +1,25 @@
-Using character debugger, switched one of the enemies to human militia side. 
+To figure out how loot was dropped, I needed to know which functions accessed the inventory when an enemy is killed. Using the character debugger, switched one of the enemies to human militia side. I also noted the memory address of that particular enemy and used Cheat Engine's dissect data structure feature to find the address of the equipped helmet. I used the "Find out what accesses this address" breakpoint to figure out from where the inventory is accessed.
+
+
+The function starts here:
 ```
-00562A4E | lea esi,dword ptr ds:[eax+178]          ; get pointer to character inventory
-00562A54 | call gamejabia.53A3F0                   ; call loot drop function
+GameJABiA.exe+13A3F0 - fld qword ptr [GameJABiA.exe+33AE48]
 ```
+
+Back tracing, it is called from here:
+```
+GameJABiA.exe+162A40 - jmp GameJABiA.exe+162A59
+GameJABiA.exe+162A42 - mov ecx,[ebp+00003154]
+GameJABiA.exe+162A48 - push ecx
+GameJABiA.exe+162A49 - lea edx,[esp+48]
+GameJABiA.exe+162A4D - push edx
+GameJABiA.exe+162A4E - lea esi,[eax+00000178]     // get pointer to character inventory
+GameJABiA.exe+162A54 - call GameJABiA.exe+13A3F0  // call loot drop function
+GameJABiA.exe+162A59 - mov ecx,[ebp+00003154]
+```
+
+
+
 
 ```
 offset 0053A3F0
