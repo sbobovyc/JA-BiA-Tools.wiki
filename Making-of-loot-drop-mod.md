@@ -27,53 +27,6 @@ a3 is some kind of random seed
 I placed a breakpoint on loot_drop and followed its execution. 
 
 
-Address 0x53A540 contains a jump table:
-```
-.text:0053A52E align 10h
-.text:0053A530 off_53A530 dd offset loc_53A48C         ; DATA XREF: loot_drop+23r
-.text:0053A530 dd offset loc_53A4DA                    ; jump table for switch statement
-.text:0053A530 dd offset loc_53A41A
-.text:0053A530 dd offset loc_53A43C
-.text:0053A540 byte_53A540 db      0,     3,     3,     3 ; DATA XREF: loot_drop+1Cr
-.text:0053A540 db      1,     3,     1,     1          ; indirect table for switch statement
-.text:0053A540 db      2
-.text:0053A549 align 10h
-```
-
-
-```
-All unequiped items always drop.
-Equiped weapon has a 25% drop rate, if durability is above 6.
-Equiped shirt, shoes, pants has 12.5% drop rate, if durability is above 10.
-Equiped ammo always drops.
-Equiped specials, helmet, eyewear, vest, weapon attachments do not drop.
-
-
-
-0072FA14 location of weapon drop percentage, default 0.25 also seems to be used in perception calculations. 
-00728F48 location of item drop percentage, default 0.125.
-
-GameJABiA.exe+13A3F0 - DD 05 48AE7300        - fld qword ptr [GameJABiA.exe+33AE48]
-GameJABiA.exe+13A3F6 - 53                    - push ebx
-GameJABiA.exe+13A3F7 - 55                    - push ebp
-GameJABiA.exe+13A3F8 - 8B 6C 24 10           - mov ebp,[esp+10]
-GameJABiA.exe+13A3FC - 57                    - push edi
-GameJABiA.exe+13A3FD - 33 DB                 - xor ebx,ebx
-GameJABiA.exe+13A3FF - 66 83 7C DE 10 FF     - cmp word ptr [esi+ebx*8+10],FF		// is item slot empty? ebx is a counter
-GameJABiA.exe+13A405 - 74 35                 - je GameJABiA.exe+13A43C
-GameJABiA.exe+13A407 - 83 FB 08              - cmp ebx,08					// switch (cases 0..8)
-GameJABiA.exe+13A40A - 77 30                 - ja GameJABiA.exe+13A43C
-GameJABiA.exe+13A40C - 0FB6 83 40A55300      - movzx eax,byte ptr [ebx+GameJABiA.exe+13A540] // 0x53a540 is indirect table for switch [0, 3, 3, 3, 1, 3, 1, 1, 2]
-GameJABiA.exe+13A413 - FF 24 85 30A55300     - jmp dword ptr [eax*4+GameJABiA.exe+13A530]
-GameJABiA.exe+13A41A - 66 83 7E 52 00        - cmp word ptr [esi+52],00
-GameJABiA.exe+13A41F - 0F9F C0               - setg al
-GameJABiA.exe+13A422 - 84 C0                 - test al,al
-
-
-.text:0053A4C5 fld     ds:flt_72FA14 // load 0.25
-```
-
-
 The execution can be summarized like this. Each equipment slot is checked if it contains an item and the type of the item. If the item type is special, hat, eyewear, vest or weapon attachment then it will not be dropped. Items that are eligible for drops have their durability recalculated and if it is high enough then the item has a chance of being dropped. Once exception is ammo, which does not have durability, so it always get dropped. 
 
 
@@ -136,3 +89,54 @@ Same with shirt, shoes, and pants:
 .text:0053A4F3 mov     [esi+ebx*8+14h], ax             ; save new calculated durability in character struct
 .text:0053A4F8 jle     loc_53A43C                      ; jumptable 0053A413 default case
 ```
+
+
+
+
+Address 0x53A540 contains a jump table:
+```
+.text:0053A52E align 10h
+.text:0053A530 off_53A530 dd offset loc_53A48C         ; DATA XREF: loot_drop+23r
+.text:0053A530 dd offset loc_53A4DA                    ; jump table for switch statement
+.text:0053A530 dd offset loc_53A41A
+.text:0053A530 dd offset loc_53A43C
+.text:0053A540 byte_53A540 db      0,     3,     3,     3 ; DATA XREF: loot_drop+1Cr
+.text:0053A540 db      1,     3,     1,     1          ; indirect table for switch statement
+.text:0053A540 db      2
+.text:0053A549 align 10h
+```
+
+
+```
+All unequiped items always drop.
+Equiped weapon has a 25% drop rate, if durability is above 6.
+Equiped shirt, shoes, pants has 12.5% drop rate, if durability is above 10.
+Equiped ammo always drops.
+Equiped specials, helmet, eyewear, vest, weapon attachments do not drop.
+
+
+
+0072FA14 location of weapon drop percentage, default 0.25 also seems to be used in perception calculations. 
+00728F48 location of item drop percentage, default 0.125.
+
+GameJABiA.exe+13A3F0 - DD 05 48AE7300        - fld qword ptr [GameJABiA.exe+33AE48]
+GameJABiA.exe+13A3F6 - 53                    - push ebx
+GameJABiA.exe+13A3F7 - 55                    - push ebp
+GameJABiA.exe+13A3F8 - 8B 6C 24 10           - mov ebp,[esp+10]
+GameJABiA.exe+13A3FC - 57                    - push edi
+GameJABiA.exe+13A3FD - 33 DB                 - xor ebx,ebx
+GameJABiA.exe+13A3FF - 66 83 7C DE 10 FF     - cmp word ptr [esi+ebx*8+10],FF		// is item slot empty? ebx is a counter
+GameJABiA.exe+13A405 - 74 35                 - je GameJABiA.exe+13A43C
+GameJABiA.exe+13A407 - 83 FB 08              - cmp ebx,08					// switch (cases 0..8)
+GameJABiA.exe+13A40A - 77 30                 - ja GameJABiA.exe+13A43C
+GameJABiA.exe+13A40C - 0FB6 83 40A55300      - movzx eax,byte ptr [ebx+GameJABiA.exe+13A540] // 0x53a540 is indirect table for switch [0, 3, 3, 3, 1, 3, 1, 1, 2]
+GameJABiA.exe+13A413 - FF 24 85 30A55300     - jmp dword ptr [eax*4+GameJABiA.exe+13A530]
+GameJABiA.exe+13A41A - 66 83 7E 52 00        - cmp word ptr [esi+52],00
+GameJABiA.exe+13A41F - 0F9F C0               - setg al
+GameJABiA.exe+13A422 - 84 C0                 - test al,al
+
+
+.text:0053A4C5 fld     ds:flt_72FA14 // load 0.25
+```
+
+
