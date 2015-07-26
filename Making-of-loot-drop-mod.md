@@ -74,4 +74,4 @@ GameJABiA.exe+13A422 - 84 C0                 - test al,al
 ```
 
 
-The execution can be summarized like this. Each equipment slot is checked if it contains an item, that item's durability is checked and if high enough then the item has a chance of being dropped. 
+The execution can be summarized like this. Each equipment slot is checked if it contains an item, that item's durability is checked and if high enough then the item has a chance of being dropped. Once exception is ammo, which does not have durability, so it gets dropped. 
