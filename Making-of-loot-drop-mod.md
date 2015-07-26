@@ -76,6 +76,41 @@ GameJABiA.exe+13A422 - 84 C0                 - test al,al
 
 The execution can be summarized like this. Each equipment slot is checked if it contains an item and the type of the item. If the item type is special, hat, eyewear, or vest then it will not be dropped. that item's durability is checked and if high enough then the item has a chance of being dropped. Once exception is ammo, which does not have durability, so it gets dropped. 
 
+
+Here is the loop that looks at the equipped items:
+```
+.text:0053A3FF loc_53A3FF:                             
+.text:0053A3FF cmp     word ptr [esi+ebx*8+10h], 0FFFFh ; is currently equiped item 0xFFFF (i.e. empty)?
+.text:0053A405 jz      short loc_53A43C                ; jumptable 0053A413 default case
+.text:0053A407 cmp     ebx, 8                          ; switch 9 cases, is this item ammo?
+.text:0053A40A ja      short loc_53A43C                ; jumptable 0053A413 default case
+.text:0053A40C movzx   eax, ds:byte_53A540[ebx]        ; get switch case from jump table
+.text:0053A413 jmp     ds:off_53A530[eax*4]            ; switch jump
+.text:0053A41A
+.text:0053A41A loc_53A41A:                             ; DATA XREF: .text:off_53A530
+.text:0053A41A cmp     word ptr [esi+52h], 0           ;  jumptable 0053A413 case 8
+.text:0053A41A                                         ;  if ammo > 0, drop it
+.text:0053A41F setnle  al
+.text:0053A422 test    al, al
+.text:0053A424 jz      short loc_53A43C                ; jumptable 0053A413 default case
+.text:0053A426
+.text:0053A426 call_drop_item:                         ; CODE XREF: loot_drop+E5j
+.text:0053A426                                         ; loot_drop+139j
+.text:0053A426 mov     edi, [esp+0Ch+arg_0]            ; in this label, drop the selected item
+.text:0053A42A fstp    st
+.text:0053A42C lea     eax, [esi+ebx*8+10h]
+.text:0053A430 push    eax
+.text:0053A431 call    sub_430C40
+.text:0053A436 fld     ds:dbl_73AE48
+.text:0053A43C
+.text:0053A43C loc_53A43C:                             ; CODE XREF: loot_drop+15
+.text:0053A43C                                         ; loot_drop+1A
+.text:0053A43C inc     ebx                             ; jumptable 0053A413 default case
+.text:0053A43D cmp     ebx, 0Ah                        ; loop through the 10 equiped items (hat, weapon, vest, etc)
+.text:0053A440 jb      short loc_53A3FF                ; equiped items loop
+```
+
+
 When the primary weapon is dropped, it's durability is randomly reduced.
 ```
 .text:0053A48C movsx   edi, word ptr [esi+14h]         ; jumptable 0053A413 case 0, get durability of weapon
