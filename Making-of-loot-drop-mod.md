@@ -19,7 +19,7 @@ Equiped specials, helmet, eyewear, vest, weapon attachments do not drop.
 
 
 
-0072FA14 location of weapon drop percentage, default 0.25 also seems to be used in perception calculations. This could be replaced with 0071E02C, which is 1.0. 
+0072FA14 location of weapon drop percentage, default 0.25 also seems to be used in perception calculations. 
 00728F48 location of item drop percentage, default 0.125.
 
 GameJABiA.exe+13A3F0 - DD 05 48AE7300        - fld qword ptr [GameJABiA.exe+33AE48]
