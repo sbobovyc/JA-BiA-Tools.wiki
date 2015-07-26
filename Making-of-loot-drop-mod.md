@@ -15,7 +15,6 @@ GameJABiA.exe+162A49 - lea edx,[esp+48]
 GameJABiA.exe+162A4D - push edx
 GameJABiA.exe+162A4E - lea esi,[eax+00000178]     // get pointer to character inventory
 GameJABiA.exe+162A54 - call GameJABiA.exe+13A3F0  // call loot drop function
-GameJABiA.exe+162A59 - mov ecx,[ebp+00003154]
 ```
 
 
