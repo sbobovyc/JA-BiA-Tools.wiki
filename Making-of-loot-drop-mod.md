@@ -72,3 +72,6 @@ GameJABiA.exe+13A422 - 84 C0                 - test al,al
 
 .text:0053A4C5 fld     ds:flt_72FA14 // load 0.25
 ```
+
+
+The execution can be summarized like this. Each equipment slot is checked if it contains an item, that item's durability is checked and if high enough then the item has a chance of being dropped. 
