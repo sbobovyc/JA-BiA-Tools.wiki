@@ -124,7 +124,7 @@ When the primary weapon is dropped, it's durability is randomly reduced.
 .text:0053A4A8 jle     short loc_53A43C                ; jumptable 0053A413 default case
 ```
 
-Save with hirt, shoes, and pants:
+Same with shirt, shoes, and pants:
 ```
 .text:0053A4DA movsx   edi, word ptr [esi+ebx*8+14h]   ; jumptable 0053A413 cases 4,6,7 (get durability of shirt, shoes, pants)
 .text:0053A4DF mov     ecx, ebp
