@@ -1,3 +1,4 @@
+Using character debugger, switched one of the enemies to human militia side. 
 ```
 00562A54    E8 9779FDFF     CALL GameJABi.0053A3F0
 
