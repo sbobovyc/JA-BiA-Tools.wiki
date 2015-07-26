@@ -80,7 +80,7 @@ The execution can be summarized like this. Each equipment slot is checked if it 
 Here is the loop that looks at the equipped items:
 ```
 .text:0053A3FF loc_53A3FF:                             
-.text:0053A3FF cmp     word ptr [esi+ebx*8+10h], 0FFFFh ; is currently equiped item 0xFFFF (i.e. empty)?
+.text:0053A3FF cmp     word ptr [esi+ebx*8+10h], 0FFFFh ; is currently equipped item 0xFFFF (i.e. empty)?
 .text:0053A405 jz      short loc_53A43C                ; jumptable 0053A413 default case
 .text:0053A407 cmp     ebx, 8                          ; switch 9 cases, is this item ammo?
 .text:0053A40A ja      short loc_53A43C                ; jumptable 0053A413 default case
@@ -106,8 +106,8 @@ Here is the loop that looks at the equipped items:
 .text:0053A43C loc_53A43C:                             ; CODE XREF: loot_drop+15
 .text:0053A43C                                         ; loot_drop+1A
 .text:0053A43C inc     ebx                             ; jumptable 0053A413 default case
-.text:0053A43D cmp     ebx, 0Ah                        ; loop through the 10 equiped items (hat, weapon, vest, etc)
-.text:0053A440 jb      short loc_53A3FF                ; equiped items loop
+.text:0053A43D cmp     ebx, 0Ah                        ; loop through the 10 equipped items (hat, weapon, vest, etc)
+.text:0053A440 jb      short loc_53A3FF                ; equipped items loop
 ```
 
 
