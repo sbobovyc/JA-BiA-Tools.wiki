@@ -26,6 +26,21 @@ a3 is some kind of random seed
 
 I placed a breakpoint on loot_drop and followed its execution. 
 
+
+Address 0x53A540 contains a jump table:
+```
+.text:0053A52E align 10h
+.text:0053A530 off_53A530 dd offset loc_53A48C         ; DATA XREF: loot_drop+23r
+.text:0053A530 dd offset loc_53A4DA                    ; jump table for switch statement
+.text:0053A530 dd offset loc_53A41A
+.text:0053A530 dd offset loc_53A43C
+.text:0053A540 byte_53A540 db      0,     3,     3,     3 ; DATA XREF: loot_drop+1Cr
+.text:0053A540 db      1,     3,     1,     1          ; indirect table for switch statement
+.text:0053A540 db      2
+.text:0053A549 align 10h
+```
+
+
 ```
 All unequiped items always drop.
 Equiped weapon has a 25% drop rate, if durability is above 6.
