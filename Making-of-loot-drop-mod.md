@@ -77,3 +77,14 @@ GameJABiA.exe+13A422 - 84 C0                 - test al,al
 The execution can be summarized like this. Each equipment slot is checked if it contains an item, that item's durability is checked and if high enough then the item has a chance of being dropped. Once exception is ammo, which does not have durability, so it gets dropped. 
 
 When the primary weapon is dropped, it's durability is randomly reduced.
+```
+.text:0053A48C movsx   edi, word ptr [esi+14h]         ; jumptable 0053A413 case 0, get durability of weapon
+.text:0053A490 mov     ecx, ebp
+.text:0053A492 call    sub_495B20
+.text:0053A497 mul     edi
+.text:0053A499 mov     cl, 20h
+.text:0053A49B call    sub_6C9C30
+.text:0053A4A0 cmp     ax, 6                           ; is new weapon durability above 6?
+.text:0053A4A4 mov     [esi+14h], ax                   ; save new calculated durability in character struct
+.text:0053A4A8 jle     short loc_53A43C                ; jumptable 0053A413 default case
+```
