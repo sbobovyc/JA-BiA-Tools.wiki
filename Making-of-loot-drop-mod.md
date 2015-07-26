@@ -1,8 +1,10 @@
 Using character debugger, switched one of the enemies to human militia side. 
 ```
-00562A54    E8 9779FDFF     CALL GameJABi.0053A3F0
+00562A4E | lea esi,dword ptr ds:[eax+178]          ; get pointer to character inventory
+00562A54 | call gamejabia.53A3F0                   ; call loot drop function
+```
 
-
+```
 offset 0053A3F0
 void __userpurge weapon_drop(int a1<esi>, int a2, int a3)
 a1 is pointer to character inventory,
