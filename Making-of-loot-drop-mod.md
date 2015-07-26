@@ -6,7 +6,7 @@ The function starts here:
 GameJABiA.exe+13A3F0 - fld qword ptr [GameJABiA.exe+33AE48]
 ```
 
-Back tracing, it is called from here:
+This function is called from here:
 ```
 GameJABiA.exe+162A40 - jmp GameJABiA.exe+162A59
 GameJABiA.exe+162A42 - mov ecx,[ebp+00003154]
@@ -16,20 +16,15 @@ GameJABiA.exe+162A4D - push edx
 GameJABiA.exe+162A4E - lea esi,[eax+00000178]     // get pointer to character inventory
 GameJABiA.exe+162A54 - call GameJABiA.exe+13A3F0  // call loot drop function
 ```
-
-
-
-
+EAX contains the pointer to the character and offset 0x178 is the address of the character inventory, so the functions signature is:
 ```
-offset 0053A3F0
 void __userpurge weapon_drop(int a1<esi>, int a2, int a3)
 a1 is pointer to character inventory,
 a2 is pointer to be used by item drop function,
 a3 is some kind of random seed
+```
 
-
-
-
+```
 All unequiped items always drop.
 Equiped weapon has a 25% drop rate, if durability is above 6.
 Equiped shirt, shoes, pants has 12.5% drop rate, if durability is above 10.
