@@ -140,3 +140,10 @@ GameJABiA.exe+13A422 - 84 C0                 - test al,al
 ```
 
 
+
+The weapons drop percentage is set by:
+```
+0053A4C5 | D9 05 14 FA 72 00        | fld dword ptr ds:[72FA14]               
+```
+
+The FLD instruction pushes the value at address 0x72FA14 into the FPU register stack. I just patch this instruction to load 1.0 so that weapons are always dropped. 
