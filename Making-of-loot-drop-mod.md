@@ -88,3 +88,16 @@ When the primary weapon is dropped, it's durability is randomly reduced.
 .text:0053A4A4 mov     [esi+14h], ax                   ; save new calculated durability in character struct
 .text:0053A4A8 jle     short loc_53A43C                ; jumptable 0053A413 default case
 ```
+
+Save with hirt, shoes, and pants:
+```
+.text:0053A4DA movsx   edi, word ptr [esi+ebx*8+14h]   ; jumptable 0053A413 cases 4,6,7 (get durability of shirt, shoes, pants)
+.text:0053A4DF mov     ecx, ebp
+.text:0053A4E1 call    sub_495B20
+.text:0053A4E6 mul     edi
+.text:0053A4E8 mov     cl, 20h
+.text:0053A4EA call    sub_6C9C30
+.text:0053A4EF cmp     ax, 0Ah                         ; is new item durability above 10?
+.text:0053A4F3 mov     [esi+ebx*8+14h], ax             ; save new calculated durability in character struct
+.text:0053A4F8 jle     loc_53A43C                      ; jumptable 0053A413 default case
+```
