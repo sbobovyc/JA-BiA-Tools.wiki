@@ -4,12 +4,12 @@ To figure out how loot was dropped, I needed to know which functions accessed th
 
 ![loot_drop_cap](https://github.com/sbobovyc/JA-BiA-Tools/blob/master/doc/loot_drop/loot_drop_cap.png)
 
-The function starts here:
+The "loot drop" function starts here:
 ```
 GameJABiA.exe+13A3F0 - fld qword ptr [GameJABiA.exe+33AE48]
 ```
 
-This function is called from here:
+Backtracking, the loot drop function is called from:
 ```
 GameJABiA.exe+162A40 - jmp GameJABiA.exe+162A59
 GameJABiA.exe+162A42 - mov ecx,[ebp+00003154]
@@ -19,7 +19,8 @@ GameJABiA.exe+162A4D - push edx
 GameJABiA.exe+162A4E - lea esi,[eax+00000178]     // get pointer to character inventory
 GameJABiA.exe+162A54 - call GameJABiA.exe+13A3F0  // call loot drop function
 ```
-EAX contains the pointer to the character and offset 0x178 is the address of the character inventory, so the functions signature is:
+
+So, EAX contains the pointer to the character and offset 0x178 is the address of the character inventory. The loot drop function signature is:
 ```
 void __userpurge loot_drop(int a1<esi>, int a2, int a3)
 a1 is pointer to character inventory,
@@ -29,11 +30,10 @@ a3 is some kind of random seed
 
 I placed a breakpoint on loot_drop and followed its execution. 
 
+The execution can be summarized like this. Each equipment slot is checked if it contains an item and the type of the item. If the item type is special, hat, eye wear, vest or weapon attachment then it will not be dropped. Items that are eligible for drops have their durability recalculated and if it is high enough then the item has a chance of being dropped. Once exception is ammo, which does not have durability, so it always get dropped. 
 
-The execution can be summarized like this. Each equipment slot is checked if it contains an item and the type of the item. If the item type is special, hat, eyewear, vest or weapon attachment then it will not be dropped. Items that are eligible for drops have their durability recalculated and if it is high enough then the item has a chance of being dropped. Once exception is ammo, which does not have durability, so it always get dropped. 
 
-
-Here is the loop that looks at the equipped items:
+The first the loop looks at the character's equipped items:
 ```
 .text:0053A3FF loc_53A3FF:                             
 .text:0053A3FF cmp     word ptr [esi+ebx*8+10h], 0FFFFh ; is currently equipped item 0xFFFF (i.e. empty)?
@@ -67,7 +67,7 @@ Here is the loop that looks at the equipped items:
 ```
 
 
-When the primary weapon is dropped, it's durability is randomly reduced.
+When the primary weapon is dropped, it's durability is randomly reduced:
 ```
 .text:0053A48C movsx   edi, word ptr [esi+14h]         ; jumptable 0053A413 case 0, get durability of weapon
 .text:0053A490 mov     ecx, ebp
@@ -93,8 +93,7 @@ Same with shirt, shoes, and pants:
 .text:0053A4F8 jle     loc_53A43C                      ; jumptable 0053A413 default case
 ```
 
-
-
+The decision of how to deal with an equipped item is done through a switch statement which is implemented through a jump table.
 
 Address 0x53A540 contains a jump table:
 ```
@@ -109,16 +108,12 @@ Address 0x53A540 contains a jump table:
 .text:0053A549 align 10h
 ```
 
-
+All unequipped items always drop.
+Equipped weapon has a 25% drop rate, if durability is above 6.
+Equipped shirt, shoes, pants has 12.5% drop rate, if durability is above 10.
+Equipped ammo always drops.
+Equipped specials, helmet, eye wear, vest, weapon attachments do not drop.
 ```
-All unequiped items always drop.
-Equiped weapon has a 25% drop rate, if durability is above 6.
-Equiped shirt, shoes, pants has 12.5% drop rate, if durability is above 10.
-Equiped ammo always drops.
-Equiped specials, helmet, eyewear, vest, weapon attachments do not drop.
-
-
-
 0072FA14 location of weapon drop percentage, default 0.25 also seems to be used in perception calculations. 
 00728F48 location of item drop percentage, default 0.125.
 
