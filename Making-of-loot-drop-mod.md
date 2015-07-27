@@ -1,4 +1,4 @@
-To figure out how loot was dropped, I needed to know which functions accessed the inventory when an enemy is killed. Using the character debugger, switched one of the enemies to human militia side. I also noted the memory address of that particular enemy and used Cheat Engine's dissect data structure feature to find the address of the equipped helmet. I used the "Find out what accesses this address" breakpoint to figure out from where the inventory is accessed.
+To figure out how loot was dropped, I needed to know which functions accessed the inventory when an enemy is killed. Using the character debugger, I switched one of the enemies to human militia side. I also noted the memory address of that particular enemy and used Cheat Engine's dissect data structure feature to find the address of the equipped helmet. I used the "Find out what accesses this address" breakpoint to figure out from where the inventory is accessed.
 
 ![loot_drop_start](https://github.com/sbobovyc/JA-BiA-Tools/blob/master/doc/loot_drop/loot_drop_start.png)
 
@@ -28,14 +28,14 @@ a2 is pointer to be used by item drop function,
 a3 is some kind of random seed
 ```
 
-I placed a breakpoint on loot_drop and followed its execution. The execution can be summarized like this. Each equipment slot is checked if it contains an item and the type of the item. If the item type is special, hat, eye wear, vest or weapon attachment then it will not be dropped. Items that are eligible for drops have their durability recalculated and if it is high enough then the item has a chance of being dropped. Once exception is ammo, which does not have durability, so it always get dropped. 
+I placed a breakpoint on loot_drop and followed its execution. The execution can be summarized like this. Each equipment slot is checked if it contains an item and the type of the item. If the item type is special, hat, eye wear, vest, or weapon attachment, then it will not be dropped. Items that are eligible for drops have their durability recalculated and if it is high enough then the item has a chance of being dropped. Once exception is ammo, which does not have durability, so it always get dropped. 
 
-The first the loop looks at the character's equipped items:
+The first loop looks at the character's equipped items:
 ```
 .text:0053A3FF loc_53A3FF:                             ; CODE XREF: loot_drop+50j
 .text:0053A3FF cmp     word ptr [esi+ebx*8+10h], 0FFFFh ; is currently equipped item 0xFFFF (i.e. empty)?
 .text:0053A405 jz      short loc_53A43C                ; jumptable 0053A413 default case
-.text:0053A407 cmp     ebx, 8                          ; switch 9 cases, is couner > 8?
+.text:0053A407 cmp     ebx, 8                          ; switch 9 cases, is counter > 8?
 .text:0053A40A ja      short loc_53A43C                ; jumptable 0053A413 default case
 .text:0053A40C movzx   eax, ds:byte_53A540[ebx]        ; get switch case from jump table
 .text:0053A413 jmp     ds:off_53A530[eax*4]            ; switch jump
@@ -64,7 +64,7 @@ The first the loop looks at the character's equipped items:
 ```
 
 
-When the primary weapon is dropped, it's durability is randomly reduced:
+When the primary weapon is dropped, its durability is randomly reduced:
 ```
 .text:0053A48C movsx   edi, word ptr [esi+14h]         ; jumptable 0053A413 case 0, get durability of weapon
 .text:0053A490 mov     ecx, ebp
@@ -132,7 +132,7 @@ All unequipped items always drop.
 ```
 
 Equipped weapon has a 25% drop rate (this constant is also used in perception calculations), if durability is above 6.
-Equipped shirt, shoes, pants has 12.5% drop rate, if durability is above 10.
+Equipped shirt, shoes, pants have a 12.5% drop rate, if durability is above 10.
 Equipped ammo always drops.
 Equipped specials, helmet, eye wear, vest, weapon attachments do not drop.
 
