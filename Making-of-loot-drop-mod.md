@@ -1,5 +1,8 @@
 To figure out how loot was dropped, I needed to know which functions accessed the inventory when an enemy is killed. Using the character debugger, switched one of the enemies to human militia side. I also noted the memory address of that particular enemy and used Cheat Engine's dissect data structure feature to find the address of the equipped helmet. I used the "Find out what accesses this address" breakpoint to figure out from where the inventory is accessed.
 
+![loot_drop_start](https://github.com/sbobovyc/JA-BiA-Tools/blob/master/doc/loot_drop/loot_drop_start.png)
+
+![loot_drop_cap](https://github.com/sbobovyc/JA-BiA-Tools/blob/master/doc/loot_drop/loot_drop_cap.png)
 
 The function starts here:
 ```
