@@ -106,39 +106,43 @@ Address 0x53A540 contains a jump table:
 ```
 
 All unequipped items always drop.
-Equipped weapon has a 25% drop rate, if durability is above 6.
+```
+.text:0053A447 mov     ebp, 12h                        ; set loop counter to 18
+.text:0053A44C lea     esp, [esp+0]
+.text:0053A450
+.text:0053A450 loc_53A450:                             ; CODE XREF: loot_drop+8Ej
+.text:0053A450 cmp     word ptr [ebx], 0FFFFh
+.text:0053A454 jz      short loc_53A478
+.text:0053A456 mov     edi, [esp+0Ch+arg_0]
+.text:0053A45A push    ebx
+.text:0053A45B call    sub_430C40
+.text:0053A460 or      ecx, 0FFFFFFFFh
+.text:0053A463 xor     edx, edx
+.text:0053A465 xor     eax, eax
+.text:0053A467 mov     [ebx], cx
+.text:0053A46A xor     ecx, ecx
+.text:0053A46C mov     [ebx+2], dx
+.text:0053A470 mov     [ebx+4], ax
+.text:0053A474 mov     [ebx+6], cx
+.text:0053A478
+.text:0053A478 loc_53A478:                             ; CODE XREF: loot_drop+64j
+.text:0053A478 add     ebx, 8
+.text:0053A47B sub     ebp, 1                          ; decrement loop counter
+.text:0053A47E jnz     short loc_53A450                ; inventory items loop
+```
+
+Equipped weapon has a 25% drop rate (this constant is also used in perception calculations), if durability is above 6.
 Equipped shirt, shoes, pants has 12.5% drop rate, if durability is above 10.
 Equipped ammo always drops.
 Equipped specials, helmet, eye wear, vest, weapon attachments do not drop.
-```
-0072FA14 location of weapon drop percentage, default 0.25 also seems to be used in perception calculations. 
-00728F48 location of item drop percentage, default 0.125.
-
-GameJABiA.exe+13A3F0 - DD 05 48AE7300        - fld qword ptr [GameJABiA.exe+33AE48]
-GameJABiA.exe+13A3F6 - 53                    - push ebx
-GameJABiA.exe+13A3F7 - 55                    - push ebp
-GameJABiA.exe+13A3F8 - 8B 6C 24 10           - mov ebp,[esp+10]
-GameJABiA.exe+13A3FC - 57                    - push edi
-GameJABiA.exe+13A3FD - 33 DB                 - xor ebx,ebx
-GameJABiA.exe+13A3FF - 66 83 7C DE 10 FF     - cmp word ptr [esi+ebx*8+10],FF		// is item slot empty? ebx is a counter
-GameJABiA.exe+13A405 - 74 35                 - je GameJABiA.exe+13A43C
-GameJABiA.exe+13A407 - 83 FB 08              - cmp ebx,08					// switch (cases 0..8)
-GameJABiA.exe+13A40A - 77 30                 - ja GameJABiA.exe+13A43C
-GameJABiA.exe+13A40C - 0FB6 83 40A55300      - movzx eax,byte ptr [ebx+GameJABiA.exe+13A540] // 0x53a540 is indirect table for switch [0, 3, 3, 3, 1, 3, 1, 1, 2]
-GameJABiA.exe+13A413 - FF 24 85 30A55300     - jmp dword ptr [eax*4+GameJABiA.exe+13A530]
-GameJABiA.exe+13A41A - 66 83 7E 52 00        - cmp word ptr [esi+52],00
-GameJABiA.exe+13A41F - 0F9F C0               - setg al
-GameJABiA.exe+13A422 - 84 C0                 - test al,al
-
-
-.text:0053A4C5 fld     ds:flt_72FA14 // load 0.25
-```
-
-
 
 The weapons drop percentage is set by:
 ```
-0053A4C5 | D9 05 14 FA 72 00        | fld dword ptr ds:[72FA14]               
+.text:0053A4C5 fld     ds:flt_72FA14                   ; weapon drop chance, 25%             
 ```
 
-The FLD instruction pushes the value at address 0x72FA14 into the FPU register stack. I just patch this instruction to load 1.0 so that weapons are always dropped. 
+The item drop percentage is set by:
+```
+.text:0053A519 fld     ds:dword_728F48                 ; item drop chance, 12.5%
+```
+The FLD instruction pushes the value at address 0x72FA14 into the FPU register stack. I just patch this instruction to load 1.0 so that weapons are always dropped. I can use a similar approach to change the chance that items drop. 
