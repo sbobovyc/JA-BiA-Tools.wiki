@@ -20,7 +20,7 @@ GameJABiA.exe+162A4E - lea esi,[eax+00000178]     // get pointer to character in
 GameJABiA.exe+162A54 - call GameJABiA.exe+13A3F0  // call loot drop function
 ```
 
-So, EAX contains the pointer to the character and offset 0x178 is the address of the character inventory. The loot drop function signature is:
+So, ESI contains the pointer to the character and offset 0x178 is the address of the character inventory. The loot drop function signature is:
 ```
 void __userpurge loot_drop(int a1<esi>, int a2, int a3)
 a1 is pointer to character inventory,
