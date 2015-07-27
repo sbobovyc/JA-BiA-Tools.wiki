@@ -28,10 +28,7 @@ a2 is pointer to be used by item drop function,
 a3 is some kind of random seed
 ```
 
-I placed a breakpoint on loot_drop and followed its execution. 
-
-The execution can be summarized like this. Each equipment slot is checked if it contains an item and the type of the item. If the item type is special, hat, eye wear, vest or weapon attachment then it will not be dropped. Items that are eligible for drops have their durability recalculated and if it is high enough then the item has a chance of being dropped. Once exception is ammo, which does not have durability, so it always get dropped. 
-
+I placed a breakpoint on loot_drop and followed its execution. The execution can be summarized like this. Each equipment slot is checked if it contains an item and the type of the item. If the item type is special, hat, eye wear, vest or weapon attachment then it will not be dropped. Items that are eligible for drops have their durability recalculated and if it is high enough then the item has a chance of being dropped. Once exception is ammo, which does not have durability, so it always get dropped. 
 
 The first the loop looks at the character's equipped items:
 ```
