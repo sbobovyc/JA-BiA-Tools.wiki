@@ -30,7 +30,7 @@ There was another interesting function that accessed durability:
 .text:005420C4 loc_5420C4:                             ; CODE XREF: sub_542060+60
 .text:005420C4 cvtsi2ss xmm0, dword ptr [eax+0Ch]      ; get max durability of weapon and convert it to float, haha got pointer to weapon!
 .text:005420C9 movsx   ecx, [esi+JABIA_Character_inventory.weapon_in_hand_durability] ; copy weapon in hand durability to ecx
-.text:005420CD mulss   xmm0, ds:dword_73AE80           ; multipley max durability by constant (0.9)
+.text:005420CD mulss   xmm0, ds:dword_73AE80           ; multiply max durability by constant (0.9)
 .text:005420D5 cvttss2si edi, xmm0                     ; convert result of multiplcation from float to int
 .text:005420D9 mov     esi, edi                        ; copy max_durability*0.9 to esi
 .text:005420DB sub     esi, ecx                        ; (max_durability*0.9) - current durability
