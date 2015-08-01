@@ -46,3 +46,10 @@ def main(args):
 
 
 Constructor is at GameJABiA.exe+0x194451 and only executes once. State of each location must be saved in save game. 
+
+
+!loadKnowledge  
+!jabia  
+!saveKnowledge  
+!printKnowledge  
+!collectLoopRets
