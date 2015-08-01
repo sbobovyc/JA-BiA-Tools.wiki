@@ -4,7 +4,7 @@ Memory scan for "meduna_airport" and found a list of map location objects in mem
 Part of Meduna airport object
 6D 65 64 75 6E 61 5F 61 69 72 70 6F 72 74 00 BA 0E 00 00 00 0F 00 00 00 00 00 00 00 27 00 00 00
 ```
-The strategy is to put breakpoints on all the function returns, let the game run in the main menu and collect which returns are hit then remove these breakpoints. Let the game load a save, scanning for the byte pattern each time a breakpoint is hit. The first return where the byte pattern is found will be used to hook.  
+The strategy is to find the game loop functions by putting breakpoints on all the function returns, letting the game run in the main menu and collect which returns are hit, record them in a list and then remove these breakpoints. Let the game load a save, scanning for the byte pattern each time a breakpoint is hit. The first return where the byte pattern is found will be used to hook.  
 
 ```
 #!/usr/bin/env python
