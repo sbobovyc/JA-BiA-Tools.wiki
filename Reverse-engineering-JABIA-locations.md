@@ -1,3 +1,5 @@
+Memory scan for "meduna_airport" and found a list of map location objects in memory.   
+
 ```
 #!/usr/bin/env python
 
