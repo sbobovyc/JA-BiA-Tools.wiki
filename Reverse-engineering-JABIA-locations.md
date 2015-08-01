@@ -9,6 +9,8 @@ The strategy is to find the game loop functions by putting breakpoints on all th
 
 Unfortunately, the game crashed a lot so I had to collect the loop returns in stages, saving the addresses to Immunity's knowledge database and dumping it to disk. Once I got past some initial crashes, the game would pause every once in a while though return hook was supposed to resume the process. I was able to continuously update the list of black listed returns while resuming the process. This methodology was able to eliminate 365 function returns out of ~15,000. 
 
+Once I was able to run the game in the main menu without hitting breakpoints, I clicked on the options button to eliminate other function returns. 
+
 ```
 #!/usr/bin/env python
 
