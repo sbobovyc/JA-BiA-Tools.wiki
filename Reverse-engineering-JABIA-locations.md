@@ -53,3 +53,4 @@ Constructor is at GameJABiA.exe+0x194451 and only executes once. State of each l
 !saveKnowledge  
 !printKnowledge  
 !collectLoopRets
+!deleteBreakpoints
