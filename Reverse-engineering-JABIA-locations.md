@@ -1,4 +1,9 @@
-Memory scan for "meduna_airport" and found a list of map location objects in memory.   
+Memory scan for "meduna_airport" and found a list of map location objects in memory. Map locations are parsed on save game load. 
+
+```
+Part of Meduna airport object
+6D 65 64 75 6E 61 5F 61 69 72 70 6F 72 74 00 BA 0E 00 00 00 0F 00 00 00 00 00 00 00 27 00 00 00
+```
 
 ```
 #!/usr/bin/env python
