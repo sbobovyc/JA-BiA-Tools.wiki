@@ -40,3 +40,6 @@ def main(args):
 
     return "Found returns, attached hooks"
 ```
+
+
+Constructor is at GameJABiA.exe+0x194451
