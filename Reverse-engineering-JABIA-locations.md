@@ -7,7 +7,7 @@ Part of Meduna airport object
 The strategy is to find the game loop functions by putting breakpoints on all the function returns, letting the game run in the main menu and collect which returns are hit, record them in a list and then remove these breakpoints. Let the game load a save, scanning for the byte pattern each time a breakpoint is hit. The first return where the byte pattern is found will be used to hook.  
 
 
-Unfortunately, the game crashed a lot so I had to collect the loop returns in stages, saving the addresses to Immunity's knowledge database and dumping it to disk. Once I got past some initial crashes, the game would pause every once in a while though return hook was supposed to resume the process. I was able to continuously update the list of black listed returns while resuming the process. 
+Unfortunately, the game crashed a lot so I had to collect the loop returns in stages, saving the addresses to Immunity's knowledge database and dumping it to disk. Once I got past some initial crashes, the game would pause every once in a while though return hook was supposed to resume the process. I was able to continuously update the list of black listed returns while resuming the process. This methodology was able to eliminate 365 function returns out of ~15,000. 
 
 ```
 #!/usr/bin/env python
