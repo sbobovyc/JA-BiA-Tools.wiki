@@ -11,8 +11,7 @@ I collected the loop return address while in the load save game menu. Unfortunat
 
 
 
-Constructor is at GameJABiA.exe+0x194451 and only executes once. State of each location must be saved in save game. 
-
+Constructor is at GameJABiA.exe+0x194451 and only executes once. State of each location must be saved in save game. Had to manually add a few addresses. 
 
 Log data, item 15
  Address=00403697
