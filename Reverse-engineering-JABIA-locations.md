@@ -14,6 +14,12 @@ I collected the loop return address while in the load save game menu. Unfortunat
 Constructor is at GameJABiA.exe+0x194451 and only executes once. State of each location must be saved in save game. 
 
 
+Log data, item 15
+ Address=00403697
+ Message=[23:36:16] Single step event at GameJABi.00403697
+
+
+
 !loadKnowledge  
 !jabia  
 !saveKnowledge  
