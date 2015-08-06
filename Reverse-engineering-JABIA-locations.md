@@ -17,7 +17,7 @@ Log data, item 15
  Address=00403697
  Message=[23:36:16] Single step event at GameJABi.00403697
 
-
+Logging breakpoint hook executes too slowly to have the memory scan and the return sync up. 
 
 !loadKnowledge  
 !jabia  
