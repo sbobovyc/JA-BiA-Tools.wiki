@@ -71,4 +71,6 @@ This was especially handy to figure out how traits were set. It's through a poin
 00567E84  \. C2 0C00        RETN 0C // pointer to character config struct in EAX
 ``` 
 
-After hooking return, printing address of each parsed config, used cheat engine to cross reference and figure out fields
+After hooking return, printing address of each parsed config, used cheat engine to cross reference and figure out fields.  
+
+Turns out, the JABIA character data structure has a pointer to the character config data structure at offset 0xc.
