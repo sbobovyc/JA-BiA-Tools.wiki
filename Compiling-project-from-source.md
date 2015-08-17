@@ -19,4 +19,4 @@ pywin32
 Simply run bia_tools.bat script located in the root of the project and the EXEs will be generated and put into dist/ directory.  
 
 **C++/C#**  
-TODO
+Visual Studio 2015
