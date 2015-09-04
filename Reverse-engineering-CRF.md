@@ -13,7 +13,7 @@ ushort2 uv1;
 ubyte4 blendweight;
 ```
 
-Specular constant (defined in object materials) is passed through constant float register 8. Example, USP 45 has a specular constant of (0.170, 0.170, 0.170). Looking at device state at the call to DrawIndexedPrimitive it will be in that register.  
+Specular constant (defined in object materials) is passed through pixel shader constant float register 8. Example, USP 45 has a specular constant of (0.170, 0.170, 0.170, 0). Looking at device state at the call to DrawIndexedPrimitive that constant will be in that register.  
 
 Vertex shader for static models:
 ```
@@ -44,15 +44,22 @@ Vertex shader for static models:
     // temp0.y = normal.y * 2 - 1
     // temp0.z = normal.x * 2 - 1
     mad r0.xyz, v4.zyxw, c14.x, c14.y
+    // o6 = temp0 dot product c0
     dp3 o6.x, r0, c0
     dp3 o6.y, r0, c1
     dp3 o6.z, r0, c2
     // temp0.w = 1
     mov r0.w, c14.z
+    // temp1.x = position.x * 1 + 0
+    // temp1.y = position.y * 1 + 0
+    // temp1.z = position.z * 1 + 0
+    // temp1.w = position.x * 0 + 1
     mad r1, v0.xyzx, c14.zzzw, c14.wwwz
+    // temp0 = temp1 dot product c0
     dp4 r0.x, r1, c0
     dp4 r0.z, r1, c2
     dp4 r0.y, r1, c1
+    // output position = temp0 dot product c3
     dp4 o0.x, r0, c3
     dp4 o0.y, r0, c4
     dp4 o0.z, r0, c5
