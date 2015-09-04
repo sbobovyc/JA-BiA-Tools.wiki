@@ -15,6 +15,24 @@ ubyte4 blendweight;
 
 Specular constant (defined in object materials) is passed through pixel shader constant float register 8. Example, USP 45 has a specular constant of (0.170, 0.170, 0.170, 0). Looking at device state at the call to DrawIndexedPrimitive that constant will be in that register.  
 
+
+
+```
+c0 = -0.895	-0.053	-0.443	-633.405
+c1 = 0.003	0.992	-0.124	2.008
+c2 = 0.446	-0.113	-0.888	-1301.420
+
+c3 = -0.117	0.000	2.340	2943.542
+c4 = -3.797	1.701	-0.190	-2779.526
+c5 = -0.409	-0.916	-0.020	226.678
+c6 = -0.408	-0.913	-0.020	232.955
+
+c10 = -0.408	-0.913	-0.020	232.955
+
+c11 = 0.500, 0.500, 0.500, 0.500
+
+c14 = 0.938	0.000	0.347	0.071
+```
 Vertex shader for static models:
 ```
     vs_3_0
