@@ -34,7 +34,7 @@ c11 = 0.500, 0.500, 0.500, 0.500
 
 c14 = 0.938	0.000	0.347	0.071
 ```
-Vertex shader for static models:
+Vertex shader for USP 45:
 ```
     vs_3_0
     // const float c14.xyzq = {2,-1,1,0}
