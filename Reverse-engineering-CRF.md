@@ -18,6 +18,7 @@ Specular constant (defined in object materials) is passed through pixel shader c
 
 
 ```
+Vertex shader float constants:
 c0 = -0.895	-0.053	-0.443	-633.405
 c1 = 0.003	0.992	-0.124	2.008
 c2 = 0.446	-0.113	-0.888	-1301.420
