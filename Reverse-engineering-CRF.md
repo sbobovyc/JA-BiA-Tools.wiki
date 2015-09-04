@@ -33,6 +33,8 @@ c10 = -0.408	-0.913	-0.020	232.955
 c11 = 0.500, 0.500, 0.500, 0.500
 c12 = 0.500, 0.500, 0.500, 0.500
 
+c13 = 1.000	1.000	0.000	0.000
+
 c14 = 0.938	0.000	0.347	0.071
 ```
 Vertex shader for USP 45:
@@ -44,6 +46,7 @@ Vertex shader for USP 45:
     dcl_position v0
     // blendweight1 in register v1
     dcl_blendweight1 v1
+    // UVs are in v2
     dcl_texcoord v2
     dcl_texcoord1 v3
     // normals are in v4
@@ -99,7 +102,10 @@ Vertex shader for USP 45:
     mul_sat r1.x, r1.x, r1.y
     add_sat o8.w, r0.w, -r1.x
     mad o1.zw, v3.xyxy, c12.xyxy, c12
+    // temp1.x = v2.x * 0.5 + 0.5
+    // temp1.y = v2.y * 0.5 + 0.5
     mad r1.xy, v2, c11, c11.zwzw
+    // output UVs = temp1 * 1
     mul o9.xy, r1, c13
     mov o1.xy, r1
     add r1.xyz, r0, -c7
