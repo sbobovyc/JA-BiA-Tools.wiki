@@ -16,13 +16,18 @@ ubyte4 blendweight;
 Vertex shader for static models:
 ```
     vs_3_0
+    // const float c14.xyzq = {2,-1,1,0}
     def c14, 2, -1, 1, 0
+    // vertex position in register v0
     dcl_position v0
+    // blendweight1 in register v1
     dcl_blendweight1 v1
     dcl_texcoord v2
     dcl_texcoord1 v3
+    // normals are in v4
     dcl_color v4
     dcl_color1 v5
+    // output vertex position to o0
     dcl_position o0
     dcl_texcoord o1
     dcl_texcoord1 o2.xyz
@@ -33,11 +38,10 @@ Vertex shader for static models:
     dcl_texcoord6 o7
     dcl_texcoord8 o8
     dcl_texcoord9 o9.xy
-    // r0.x = v4.z * c14.x + c14.y
-    // r0.y = v4.y * c14.x + c14.y
-    // r0.z = v4.x * c14.x + c14.y
+    // temp0.x = normal.z * 2 - 1 
+    // temp0.y = normal.y * 2 - 1
+    // temp0.z = normal.x * 2 - 1
     mad r0.xyz, v4.zyxw, c14.x, c14.y
-
     dp3 o6.x, r0, c0
     dp3 o6.y, r0, c1
     dp3 o6.z, r0, c2
