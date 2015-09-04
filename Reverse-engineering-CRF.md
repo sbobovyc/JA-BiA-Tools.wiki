@@ -65,6 +65,7 @@ Vertex shader for USP 45:
     // temp0.x = normal.z * 2 - 1 
     // temp0.y = normal.y * 2 - 1
     // temp0.z = normal.x * 2 - 1
+    // temp0.w = normal.w * 2 - 1
     mad r0.xyz, v4.zyxw, c14.x, c14.y
     // o6 = temp0 dot product c0
     dp3 o6.x, r0, c0
@@ -100,6 +101,7 @@ Vertex shader for USP 45:
     add r1.y, -r0.w, c14.z
     mul_sat r1.x, r1.x, r1.y
     add_sat o8.w, r0.w, -r1.x
+    // output texcord1 = 
     mad o1.zw, v3.xyxy, c12.xyxy, c12
     // temp1.x = v2.x * 0.5 + 0.5
     // temp1.y = v2.y * 0.5 + 0.5
