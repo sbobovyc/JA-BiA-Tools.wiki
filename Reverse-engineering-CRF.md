@@ -101,13 +101,16 @@ Vertex shader for USP 45:
     add r1.y, -r0.w, c14.z
     mul_sat r1.x, r1.x, r1.y
     add_sat o8.w, r0.w, -r1.x
-    // output texcord1 = 
+    // output texcord1.z = v3.x * 0.5 + 0.5
+    // output texcord1.w = v3.y * 0.5 + 0.5
     mad o1.zw, v3.xyxy, c12.xyxy, c12
     // temp1.x = v2.x * 0.5 + 0.5
     // temp1.y = v2.y * 0.5 + 0.5
     mad r1.xy, v2, c11, c11.zwzw
-    // output UVs = temp1 * 1
+    // output texcoord09.x = temp1.x * 1
+    // output texcoord09.y = temp1.y * 1
     mul o9.xy, r1, c13
+    // output texcoord01 (UVs) = temp1
     mov o1.xy, r1
     add r1.xyz, r0, -c7
     mov o3.xyz, r0
