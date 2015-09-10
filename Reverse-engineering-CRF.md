@@ -1,3 +1,5 @@
+Reference https://msdn.microsoft.com/en-us/library/windows/desktop/bb509656%28v=vs.85%29.aspx  
+
 Models that don't have skeletons:
 ```
 /* Specify buffer layout with type/name pairs, e.g. "float3 position;"
