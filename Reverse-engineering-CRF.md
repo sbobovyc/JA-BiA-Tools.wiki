@@ -154,6 +154,7 @@ Pixel shader
     mad r4.xyz, r0, r0.w, -r3
     mul r0.xyz, r0, r0.w
     nrm r5.xyz, r4
+    // sample s1 with coordinate v7 and store in r4, v7.w contains the level of details to use for sampling
     texld r4, v7, s1
     mad r4.xy, r4.wyzw, c10.x, c10.y
     mul r6.xyz, r4.y, v4
@@ -225,6 +226,7 @@ Pixel shader
     add r0.xyz, r0.xzww, r1
     mov r0.w, c8.w
     mad r0.xyz, c9, r0.w, r0
+    // sample s0 with coordinate v0 and store in r1
     texld r1, v0, s0
     mad r0.xyz, r1, r0, r2
     mov oC0.w, r1.w
