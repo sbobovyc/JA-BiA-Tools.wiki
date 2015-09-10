@@ -138,6 +138,7 @@ Pixel shader
     dcl_texcoord5 v5.xyz
     dcl_texcoord8 v6
     dcl_texcoord9 v7.xy
+    // 2d samplers
     dcl_2d s0
     dcl_2d s1
     add r0.xyz, c2, -v2
