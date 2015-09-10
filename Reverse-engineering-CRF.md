@@ -231,6 +231,7 @@ Pixel shader
     mad r0.xyz, r1, r0, r2
     mov oC0.w, r1.w
     add r0.xyz, r0, -v6
+    // this sets the final output color
     mad oC0.xyz, v6.w, r0, v6
 
 // approximately 104 instruction slots used (2 texture, 102 arithmetic)
