@@ -1,4 +1,7 @@
-Reference https://msdn.microsoft.com/en-us/library/windows/desktop/bb509656%28v=vs.85%29.aspx  
+References:  
+https://msdn.microsoft.com/en-us/library/windows/desktop/bb509656%28v=vs.85%29.aspx  
+Mapping texels to pixels  https://msdn.microsoft.com/en-us/library/windows/desktop/bb219690%28v=vs.85%29.aspx
+
 
 Models that don't have skeletons:
 ```
