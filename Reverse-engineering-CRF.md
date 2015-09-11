@@ -112,6 +112,7 @@ Vertex shader for USP 45:
     mad o1.zw, v3.xyxy, c12.xyxy, c12
     // temp1.x = v2.x * 0.5 + 0.5
     // temp1.y = v2.y * 0.5 + 0.5
+    // is adjustment by 0.5 for mapping texels to pixels?
     mad r1.xy, v2, c11, c11.zwzw
     // output texcoord09.x = temp1.x * 1
     // output texcoord09.y = temp1.y * 1
