@@ -57,11 +57,9 @@ Vertex shader for USP 45:
     dcl_position v0
     // blendweight1 in register v1
     dcl_blendweight1 v1
-    // UVs are in v2
-    dcl_texcoord v2
+    dcl_texcoord v2    // UVs are in v2
     dcl_texcoord1 v3
-    // normals are in v4
-    dcl_color v4
+    dcl_color v4     // normals are in v4
     dcl_color1 v5
     // output vertex position to o0
     dcl_position o0
@@ -82,7 +80,8 @@ Vertex shader for USP 45:
                                          // r0.z = normal.x * 2 - 1
                                          // r0.w is not updated due to mask!
     // dp3 = 3 element dot product
-    // since v4 has the normals, it looks like c0,c1,c2 contain an orthogonal WorldViewProjection matrix since the transformed normal was not renormalized
+    // since v4 has the normals, 
+    // it looks like c0,c1,c2 contain an orthogonal WorldViewProjection matrix since the transformed normal was not renormalized
     dp3 o6.x, r0, c0    // o6.x = r0.x*c0.x  + r0.y*c0.y + r0.z*c0.z
     dp3 o6.y, r0, c1
     dp3 o6.z, r0, c2
@@ -97,9 +96,8 @@ Vertex shader for USP 45:
     // Maybe c0,c1,c2 is the WorldTransform and c3,c4,c5 is ViewTransform*Projection?
     dp4 r0.x, r1, c0    // r0.x = r1.x*c0.x + r1.y*c0.y + r1.z*c0.z + r1.w*c0.w
     dp4 r0.z, r1, c2
-    dp4 r0.y, r1, c1
-    // output position = temp0 dot product c3
-    dp4 o0.x, r0, c3
+    dp4 r0.y, r1, c1    
+    dp4 o0.x, r0, c3   // output position = r0 dot product c3
     dp4 o0.y, r0, c4
     dp4 o0.z, r0, c5
     dp4 o0.w, r0, c6
