@@ -45,8 +45,8 @@ c13 = 1.000	1.000	0.000	0.000
 Vertex shader for USP 45:
 ```
     vs_3_0
-    // const float c14.xyzw = {2,-1,1,0}
-    def c14, 2, -1, 1, 0
+    // c14 is a constant 
+    def c14, 2, -1, 1, 0 // c14.xyzw = {2,-1,1,0}
     // vertex position in register v0
     dcl_position v0
     // blendweight1 in register v1
