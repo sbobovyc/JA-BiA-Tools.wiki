@@ -72,6 +72,7 @@ Vertex shader for USP 45:
     dcl_texcoord6 o7
     dcl_texcoord8 o8
     dcl_texcoord9 o9.xy
+    // mad = multiply add
     mad r0.xyz, v4.zyxw, c14.x, c14.y    // r0.x = normal.z * 2 - 1
                                          // r0.y = normal.y * 2 - 1
                                          // r0.z = normal.x * 2 - 1
