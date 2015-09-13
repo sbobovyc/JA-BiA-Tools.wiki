@@ -82,6 +82,7 @@ Vertex shader for USP 45:
                                          // r0.z = normal.x * 2 - 1
                                          // r0.w is not updated due to mask!
     // dp3 = 3 element dot product
+    // since v4 has the normals, it looks like c0,c1,c2 contain an orthogonal WorldViewProjection matrix since the transformed normal was not renormalized
     dp3 o6.x, r0, c0    // o6.x = r0.x*c0.x  + r0.y*c0.y + r0.z*c0.z
     dp3 o6.y, r0, c1
     dp3 o6.z, r0, c2
