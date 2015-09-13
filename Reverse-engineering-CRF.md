@@ -83,13 +83,12 @@ Vertex shader for USP 45:
     dp3 o6.x, r0, c0    // o6.x = r0.x*c0.x  + r0.y*c0.y + r0.z*c0.z
     dp3 o6.y, r0, c1
     dp3 o6.z, r0, c2
-    // temp0.w = 1
-    mov r0.w, c14.z
-    // temp1.x = position.x * 1 + 0
-    // temp1.y = position.y * 1 + 0
-    // temp1.z = position.z * 1 + 0
-    // temp1.w = position.x * 0 + 1
-    mad r1, v0.xyzx, c14.zzzw, c14.wwwz
+    // r0.w = 1
+    mov r0.w, c14.z    
+    mad r1, v0.xyzx, c14.zzzw, c14.wwwz    // r1.x = position.x * 1 + 0
+                                           // r1.y = position.y * 1 + 0
+                                           // r1.z = position.z * 1 + 0
+                                           // r1.w = position.x * 0 + 1
     // temp0 = temp1 dot product c0
     dp4 r0.x, r1, c0
     dp4 r0.z, r1, c2
