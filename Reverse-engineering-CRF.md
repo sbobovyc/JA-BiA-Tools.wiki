@@ -78,7 +78,7 @@ Vertex shader for USP 45:
     mad r0.xyz, v4.zyxw, c14.x, c14.y    // r0.x = normal.z * 2 - 1
                                          // r0.y = normal.y * 2 - 1
                                          // r0.z = normal.x * 2 - 1
-                                         // r0.w = normal.w * 2 - 1
+                                         // r0.w is not updated due to mask!
     // o6 = temp0 dot product c0
     dp3 o6.x, r0, c0
     dp3 o6.y, r0, c1
