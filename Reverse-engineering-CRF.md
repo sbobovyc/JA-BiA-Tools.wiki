@@ -47,7 +47,7 @@ c10 = -0.408	-0.913	-0.020	232.955
 c11 = 0.500, 0.500, 0.500, 0.500
 c12 = 0.500, 0.500, 0.500, 0.500
 
-c13 = 1.000	1.000	0.000	0.000
+c13 = 1.000	1.000	0.000	0.000 // some kind of scaling factor for diffuse UVs?
 ```
 Vertex shader for USP 45:
 ```
@@ -64,7 +64,7 @@ Vertex shader for USP 45:
     dcl_color1 v5
     // output vertex position to o0
     dcl_position o0
-    dcl_texcoord o1         // output diffuse UVs
+    dcl_texcoord o1         // output non-scaled diffuse UVs
     // output specular UVs to 02
     dcl_texcoord1 o2.xyz
     dcl_texcoord2 o3.xyz
@@ -73,7 +73,7 @@ Vertex shader for USP 45:
     dcl_texcoord5 o6.xyz    // output normal
     dcl_texcoord6 o7
     dcl_texcoord8 o8
-    dcl_texcoord9 o9.xy     // output diffuse UVs
+    dcl_texcoord9 o9.xy     // output scaled diffuse UVs
     // mad = multiply add
     mad r0.xyz, v4.zyxw, c14.x, c14.y    // r0.x = normal.z * 2 - 1
                                          // r0.y = normal.y * 2 - 1
