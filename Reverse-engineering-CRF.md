@@ -89,8 +89,8 @@ Vertex shader for USP 45:
                                            // r1.y = position.y * 1 + 0
                                            // r1.z = position.z * 1 + 0
                                            // r1.w = position.x * 0 + 1
-    // temp0 = temp1 dot product c0
-    dp4 r0.x, r1, c0
+    // dp4 = 4 element dot product
+    dp4 r0.x, r1, c0    // r0.x = r1.x*c0.x + r1.y*c0.y + r1.z*c0.z + r1.w*c0.w
     dp4 r0.z, r1, c2
     dp4 r0.y, r1, c1
     // output position = temp0 dot product c3
