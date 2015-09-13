@@ -1,7 +1,7 @@
 References:  
 https://msdn.microsoft.com/en-us/library/windows/desktop/bb509656%28v=vs.85%29.aspx  
 Mapping texels to pixels  https://msdn.microsoft.com/en-us/library/windows/desktop/bb219690%28v=vs.85%29.aspx
-
+Learn Vertex & Pixel Shader Programming With DirectX 9 - great examples of shader asm
 
 D3DDECLTYPE_D3DCOLOR has the order RGBA, and I have it as BGRA in my code! Fit it!
 
