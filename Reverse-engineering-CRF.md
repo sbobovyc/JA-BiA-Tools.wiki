@@ -72,7 +72,7 @@ Vertex shader for USP 45:
     dcl_texcoord2 o3.xyz
     dcl_texcoord3 o4.xyz
     dcl_texcoord4 o5.xyz
-    dcl_texcoord5 o6.xyz
+    dcl_texcoord5 o6.xyz    // output normal
     dcl_texcoord6 o7
     dcl_texcoord8 o8
     dcl_texcoord9 o9.xy
