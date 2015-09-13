@@ -64,17 +64,16 @@ Vertex shader for USP 45:
     dcl_color1 v5
     // output vertex position to o0
     dcl_position o0
-    // output diffuse UVs to o1
-    dcl_texcoord o1
+    dcl_texcoord o1         // output diffuse UVs
     // output specular UVs to 02
     dcl_texcoord1 o2.xyz
     dcl_texcoord2 o3.xyz
-    dcl_texcoord3 o4.xyz
-    dcl_texcoord4 o5.xyz
+    dcl_texcoord3 o4.xyz    // output transformed 2nd set of UVs
+    dcl_texcoord4 o5.xyz    // output transformed blendweights
     dcl_texcoord5 o6.xyz    // output normal
     dcl_texcoord6 o7
     dcl_texcoord8 o8
-    dcl_texcoord9 o9.xy
+    dcl_texcoord9 o9.xy     // output diffuse UVs
     // mad = multiply add
     mad r0.xyz, v4.zyxw, c14.x, c14.y    // r0.x = normal.z * 2 - 1
                                          // r0.y = normal.y * 2 - 1
@@ -86,8 +85,7 @@ Vertex shader for USP 45:
     dp3 o6.x, r0, c0    // o6.x = r0.x*c0.x  + r0.y*c0.y + r0.z*c0.z
     dp3 o6.y, r0, c1
     dp3 o6.z, r0, c2
-    // r0.w = 1
-    mov r0.w, c14.z    
+    mov r0.w, c14.z     // r0.w = 1   
     // Expand from compressed D3DCOLOR to –1 to 1 range
     mad r1, v0.xyzx, c14.zzzw, c14.wwwz    // r1.x = position.x * 1 + 0
                                            // r1.y = position.y * 1 + 0
@@ -109,6 +107,7 @@ Vertex shader for USP 45:
     mad r1.xyz, v5.zyxw, c14.x, c14.y    // r1.x = v5.z * 2 - 1
                                          // r1.y = v5.y * 2 - 1
                                          // r1.z = v5.x * 2 - 1
+    // transform second set of UVs
     dp3 o4.x, r1, c0
     dp3 o4.y, r1, c1
     dp3 o4.z, r1, c2
@@ -116,6 +115,7 @@ Vertex shader for USP 45:
     mad r1.xyz, v1.zyxw, c14.x, c14.y    // r1.x = v1.z * 2 - 1
                                          // r1.y = v1.y * 2 - 1
                                          // r1.z = v1.x * 2 - 1
+    // transform blendweights
     dp3 o5.x, r1, c0
     dp3 o5.y, r1, c1
     dp3 o5.z, r1, c2
