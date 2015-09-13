@@ -2,7 +2,7 @@ References:
 https://msdn.microsoft.com/en-us/library/windows/desktop/bb509656%28v=vs.85%29.aspx  
 Specific references:
 Mapping texels to pixels  https://msdn.microsoft.com/en-us/library/windows/desktop/bb219690%28v=vs.85%29.aspx
-Destination swizzling https://msdn.microsoft.com/en-us/library/windows/desktop/bb172949%28v=vs.85%29.aspx
+Destination register masks https://msdn.microsoft.com/en-us/library/windows/desktop/bb172949%28v=vs.85%29.aspx
 Learn Vertex & Pixel Shader Programming With DirectX 9 - great examples of shader asm
 
 Notes:
