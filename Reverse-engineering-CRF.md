@@ -5,6 +5,8 @@ Learn Vertex & Pixel Shader Programming With DirectX 9 - great examples of shade
 
 D3DDECLTYPE_D3DCOLOR has the order RGBA, and I have it as BGRA in my code! Fit it!
 
+cX registers are constants, rX registers are temporary registers
+
 Models that don't have skeletons:
 ```
 /* Specify buffer layout with type/name pairs, e.g. "float3 position;"
@@ -70,10 +72,10 @@ Vertex shader for USP 45:
     dcl_texcoord6 o7
     dcl_texcoord8 o8
     dcl_texcoord9 o9.xy
-    // temp0.x = normal.z * 2 - 1 
-    // temp0.y = normal.y * 2 - 1
-    // temp0.z = normal.x * 2 - 1
-    // temp0.w = normal.w * 2 - 1
+    // r0.x = normal.z * 2 - 1 
+    // r0.y = normal.y * 2 - 1
+    // r0.z = normal.x * 2 - 1
+    // r0.w = normal.w * 2 - 1
     mad r0.xyz, v4.zyxw, c14.x, c14.y
     // o6 = temp0 dot product c0
     dp3 o6.x, r0, c0
