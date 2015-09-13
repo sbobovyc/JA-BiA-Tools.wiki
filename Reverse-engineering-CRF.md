@@ -103,9 +103,9 @@ Vertex shader for USP 45:
     dp4 o0.w, r0, c6
     dp4 r0.w, r0, c10
     mad_sat r0.w, r0.w, c8.x, c8.y
-    mad r1.xyz, v5.zyxw, c14.x, c14.y    // r1.x = v5.z*2 - 1
-                                         // r1.y = v5.y*2 - 1
-                                         // r1.z = v5.x*2 - 1
+    mad r1.xyz, v5.zyxw, c14.x, c14.y    // r1.x = v5.z * 2 - 1
+                                         // r1.y = v5.y * 2 - 1
+                                         // r1.z = v5.x * 2 - 1
     dp3 o4.x, r1, c0
     dp3 o4.y, r1, c1
     dp3 o4.z, r1, c2
