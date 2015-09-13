@@ -3,6 +3,8 @@ https://msdn.microsoft.com/en-us/library/windows/desktop/bb509656%28v=vs.85%29.a
 Mapping texels to pixels  https://msdn.microsoft.com/en-us/library/windows/desktop/bb219690%28v=vs.85%29.aspx
 
 
+D3DDECLTYPE_D3DCOLOR has the order RGBA, and I have it as BGRA in my code! Fit it!
+
 Models that don't have skeletons:
 ```
 /* Specify buffer layout with type/name pairs, e.g. "float3 position;"
