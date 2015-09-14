@@ -148,14 +148,14 @@ Pixel shader
     ps_3_0
     def c10, 2, -1, 1, 0.5
     def c11, 0, 32, 0, 0
-    dcl_texcoord v0.xy
-    dcl_texcoord1 v1.xyz
+    dcl_texcoord v0.xy     // non-scaled diffuse UVs
+    dcl_texcoord1 v1.xyz   // 
     dcl_texcoord2 v2.xyz
-    dcl_texcoord3 v3.xyz
-    dcl_texcoord4 v4.xyz
-    dcl_texcoord5 v5.xyz
+    dcl_texcoord3 v3.xyz   // transformed 2nd set of UVs
+    dcl_texcoord4 v4.xyz   // transformed blendweights 
+    dcl_texcoord5 v5.xyz   // transformed normals
     dcl_texcoord8 v6
-    dcl_texcoord9 v7.xy
+    dcl_texcoord9 v7.xy    // scaled diffuse UVs
     // 2d samplers
     dcl_2d s0
     dcl_2d s1
