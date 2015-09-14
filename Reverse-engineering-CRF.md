@@ -147,9 +147,9 @@ Vertex shader for USP 45:
     mov o1.xy, r1                   // output texcoord01 (UVs) = temp1
     add r1.xyz, r0, -c7
     mov o3.xyz, r0
-    dp3 r0.x, r1, r1
+    dp3 r0.x, r1, r1                // r0.x = r1.x*r1.x + r1.y*r1.y + r1.z*r1.z
     rsq r0.x, r0.x                  // r0.x = 1 / sqrt(r0.x)
-    mul o2.xyz, r1, r0.x
+    mul o2.xyz, r1, r0.x            // o2.xyz = sqrt(r0.x) (multiplying original by reciprocal of sqrt root?)
     mov o7, c14.zzww
     mov o8.xyz, c9
 
