@@ -27,10 +27,6 @@ ushort2 uv1;
 ubyte4 blendweight;
 ```
 
-Specular constant (defined in object materials) is passed through pixel shader constant float register 8. Example, USP 45 has a specular constant of (0.170, 0.170, 0.170, 0). Looking at device state at the call to DrawIndexedPrimitive that constant will be in that register.  
-
-
-
 ```
 Vertex shader float constants:
 c0 = -0.895	-0.053	-0.443	-633.405
@@ -49,6 +45,24 @@ c12 = 0.500, 0.500, 0.500, 0.500
 
 c13 = 1.000	1.000	0.000	0.000 // some kind of scaling factor for diffuse UVs?
 ```
+
+Specular constant (defined in object materials) is passed through pixel shader constant float register c8. Example, USP 45 has a specular constant of (0.170, 0.170, 0.170, 0). Looking at device state at the call to DrawIndexedPrimitive that constant will be in that register.  
+
+```
+Pixel shader float constants:
+Register	0	1	2	3
+c0 = -6.435822E+08	5E+08	-5.794842E+08	0
+c1 = 0.3247058	0.3458823	0.4235294	0
+c2 = -636.7696	-18.1452	-1360.013	0.0001511053
+c3 = 0.4	0.4	0.35	1
+c4 = -686.0895	-39.44279	-1283.386	0.000144461
+c5 = 0.32	0.32	0.4	1
+c6 = 0.2941177	0.345098	0.6862745	0
+c7 = 0.09019608	0.09019608	0.09019608	0
+c8 = 0.17022	0.17022	0.17022	0
+c9 = 0	0	0	0
+```
+
 Vertex shader for USP 45:
 ```
     vs_3_0
