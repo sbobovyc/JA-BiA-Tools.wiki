@@ -148,7 +148,7 @@ Vertex shader for USP 45:
     add r1.xyz, r0, -c7
     mov o3.xyz, r0
     dp3 r0.x, r1, r1
-    rsq r0.x, r0.x
+    rsq r0.x, r0.x                  // r0.x = 1 / sqrt(r0.x)
     mul o2.xyz, r1, r0.x
     mov o7, c14.zzww
     mov o8.xyz, c9
