@@ -156,7 +156,7 @@ Pixel shader
     dcl_texcoord5 v5.xyz   // transformed normals
     dcl_texcoord8 v6
     dcl_texcoord9 v7.xy    // scaled diffuse UVs
-    // 2d samplers
+    // 2d samplers, only two textures are used
     dcl_2d s0
     dcl_2d s1
     add r0.xyz, c2, -v2
