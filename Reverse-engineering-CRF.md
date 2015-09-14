@@ -6,7 +6,7 @@ Destination register masks https://msdn.microsoft.com/en-us/library/windows/desk
 Learn Vertex & Pixel Shader Programming With DirectX 9 - great examples of shader asm
 Shaders for Game Programmers and Artists - discussion about bump map vs normal map
 Real Time Rendering - more theoretical description of normal mapping  
-ShaderX 1 - example of using D3DCOLOR to store normals, tangents and bitangents
+ShaderX 1 - example of using D3DCOLOR to store normals, tangents and bitangents, example of data compression and decompression
 
 Notes:
 D3DDECLTYPE_D3DCOLOR has the order RGBA, and I have it as BGRA in my code! Fit it!
