@@ -79,11 +79,9 @@ Vertex shader for USP 45:
     dcl_texcoord1 v3   // 2nd set of UVs
     dcl_color v4       // normals are in v4
     dcl_color1 v5      // tangents
-    // output vertex position to o0
-    dcl_position o0
+    dcl_position o0    // output transformed vertex positions
     dcl_texcoord o1         // output {non-scaled diffuse UVs, non-scaled 2nd set of UVs}
-    // output specular UVs to 02
-    dcl_texcoord1 o2.xyz
+    dcl_texcoord1 o2.xyz    // output 
     dcl_texcoord2 o3.xyz
     dcl_texcoord3 o4.xyz    // output transformed 2nd set of UVs
     dcl_texcoord4 o5.xyz    // output transformed blendweights
