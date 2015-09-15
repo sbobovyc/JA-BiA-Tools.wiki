@@ -146,7 +146,7 @@ Vertex shader for USP 45:
     mul o9.xy, r1, c13              // output texcoord09.x = temp1.x * 1
                                     // output texcoord09.y = temp1.y * 1
     mov o1.xy, r1                   // output texcoord01 (UVs) = temp1
-    add r1.xyz, r0, -c7
+    add r1.xyz, r0, -c7             // c7 is either light or camera position
     mov o3.xyz, r0
     dp3 r0.x, r1, r1                // r0.x = r1.x*r1.x + r1.y*r1.y + r1.z*r1.z (sum of squares)
     rsq r0.x, r0.x                  // r0.x = 1 / sqrt(r0.x) = 1/d
