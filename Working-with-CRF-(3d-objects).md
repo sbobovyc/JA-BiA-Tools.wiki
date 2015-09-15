@@ -64,6 +64,9 @@ vertex_blendweight_xyz
 vertex_blendweight_w  
 6. Export the selected object as CRF twice as the same file.  The first try won't generate the crf (just a dummy file), **but exporting it a second time will generate the proper crf**.  
 
+**Using crf_objects from Blender python shell**  
+from io_scene_crf import crf_objects
+
 **Notes on crf_magick.py**  
 This is a python script that can parse most CRF files. It is very helpful during the debugging. In addition, it can:
 * scale the model
