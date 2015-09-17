@@ -160,7 +160,6 @@ Vertex shader for USP 45:
 // approximately 38 instruction slots used
 ```
 
-
 Pixel shader
 ```
     ps_3_0
@@ -179,10 +178,10 @@ Pixel shader
     dcl_2d s1
     add r0.xyz, c2, -v2
     dp3 r0.w, r0, r0
-    mov r1.z, c10.z
+    mov r1.z, c10.z            // r1.z = 1
     mad r1.x, r0.w, -c2.w, r1.z
     rsq r0.w, r0.w
-    max r2.x, r1.x, c11.x
+    max r2.x, r1.x, c11.x      // r2.x = max(r1.x , 0)
     add_sat r1.x, r2.x, r2.x
     mul r1.xyw, r1.x, c3.xyzz
     mul r2.xyz, r1.xyww, c8
@@ -192,22 +191,23 @@ Pixel shader
     nrm r5.xyz, r4
     // sample s1 with coordinate v7 and store in r4, v7.w contains the level of details to use for sampling
     texld r4, v7, s1
-    mad r4.xy, r4.wyzw, c10.x, c10.y
+    mad r4.xy, r4.wyzw, c10.x, c10.y    // r4.x = r4.w * 2 - 1
+                                        // r4.y = r4.y * 2 - 1
     mul r6.xyz, r4.y, v4
     mad r6.xyz, r4.x, v3, r6
-    dp2add r0.w, r4, -r4, c10.z // r0.w = r4.x*-r4.x + r4.y*-r4.y + c10.z
-    rsq r0.w, r0.w              // r0.w = 1 / sqrt(r0.w)
-    rcp r0.w, r0.w              // r0.w  = sqrt(r0.w)
+    dp2add r0.w, r4, -r4, c10.z     // r0.w = r4.x*-r4.x + r4.y*-r4.y + 1
+    rsq r0.w, r0.w                  // r0.w = 1 / sqrt(r0.w)
+    rcp r0.w, r0.w                  // r0.w  = sqrt(r0.w)
     mad r4.xyz, r0.w, v5, r6
     dp3_sat r0.w, r4, r5
-    pow_sat r2.w, r0.w, c11.y      // r2.w = (r0.w)^c11.y
+    pow_sat r2.w, r0.w, c11.y       // r2.w = (r0.w)^32
     mul r2.xyz, r2, r2.w
     mul r5.xyz, r2, c3.w
     add r6.xyz, c0, -v2
     dp3 r0.w, r6, r6
     rsq r2.w, r0.w
     mad r0.w, r0.w, -c0.w, r1.z
-    max r3.w, r0.w, c11.x
+    max r3.w, r0.w, c11.x           // r3.w = max(r0.w, 0)
     add_sat r0.w, r3.w, r3.w
     mul r7.xyz, r0.w, c1
     mad r8.xyz, r6, r2.w, -r3
@@ -215,16 +215,16 @@ Pixel shader
     dp3_sat r0.w, r4, r6
     mul r6.xyz, r7, r0.w
     mul r7.xyz, r7, c8
-    nrm r9.xyz, r8            // r0.xyz = |r8|
+    nrm r9.xyz, r8                  // r0.xyz = |r8|
     dp3_sat r0.w, r4, r9
-    pow_sat r2.w, r0.w, c11.y
+    pow_sat r2.w, r0.w, c11.y       // r2.w = (r0.w)^32
     mul r7.xyz, r7, r2.w
     mad r5.xyz, r7, c1.w, r5
     add r8.xyz, c4, -v2
     dp3 r0.w, r8, r8
     rsq r2.w, r0.w
     mad r0.w, r0.w, -c4.w, r1.z
-    max r3.w, r0.w, c11.x
+    max r3.w, r0.w, c11.x           // r3.w = max(r0.2, 0)
     add_sat r0.w, r3.w, r3.w
     mul r9.xyz, r0.w, c5
     mad r3.xyz, r8, r2.w, -r3
@@ -234,7 +234,7 @@ Pixel shader
     mul r9.xyz, r9, c8
     nrm r10.xyz, r3
     dp3_sat r0.w, r4, r10
-    pow_sat r2.w, r0.w, c11.y
+    pow_sat r2.w, r0.w, c11.y       // r2.w = r0.w^32
     mul r3.xyz, r9, r2.w
     mad r5.xyz, r3, c5.w, r5
     add r0.w, r1.z, -c3.w
@@ -244,9 +244,11 @@ Pixel shader
     add r1.z, r1.z, -c5.w
     mad r2.xyz, r3, r1.z, r2
     add r2.xyz, r2, r2
-    mad r2.xyz, r5, c10.x, r2
+    mad r2.xyz, r5, c10.x, r2       // r2.x = r5.x * 2 - r2.x
+                                    // r2.y = r5.y * 2 - r2.y
+                                    // r2.z = r5.z * 2 - r2.z
     dp3_sat r0.x, r4, r0
-    mad r0.y, r4.y, c10.w, c10.w
+    mad r0.y, r4.y, c10.w, c10.w    // r0.y = r4.y * 0.5 + 0.5
     mul r1.xyw, r1, r0.x
     mul r0.xzw, r0.w, r1.xyyw
     mul r1.xyw, r1, c3.w
@@ -255,7 +257,9 @@ Pixel shader
     mad r0.xzw, r8.xyyz, r1.z, r0
     mad r1.xyz, r8, c5.w, r1.xyww
     add r0.xzw, r0, r0
-    mad r0.xzw, r1.xyyz, c10.x, r0
+    mad r0.xzw, r1.xyyz, c10.x, r0  // r0.x = r1.x * 2 + r0.x
+                                    // r0.z = r1.y * 2 + r0.y
+                                    // r0.w = r1.y * 2 + r0.z
     mov r1.xyz, c7
     add r1.xyz, -r1, c6
     mad r1.xyz, r0.y, r1, c7
