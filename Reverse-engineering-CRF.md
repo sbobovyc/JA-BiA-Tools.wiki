@@ -195,12 +195,12 @@ Pixel shader
     mad r4.xy, r4.wyzw, c10.x, c10.y
     mul r6.xyz, r4.y, v4
     mad r6.xyz, r4.x, v3, r6
-    dp2add r0.w, r4, -r4, c10.z
-    rsq r0.w, r0.w
-    rcp r0.w, r0.w
+    dp2add r0.w, r4, -r4, c10.z // r0.w = r4.x*-r4.x + r4.y*-r4.y + c10.z
+    rsq r0.w, r0.w              // r0.w = 1 / sqrt(r0.w)
+    rcp r0.w, r0.w              // r0.w  = sqrt(r0.w)
     mad r4.xyz, r0.w, v5, r6
     dp3_sat r0.w, r4, r5
-    pow_sat r2.w, r0.w, c11.y
+    pow_sat r2.w, r0.w, c11.y      // r2.w = (r0.w)^c11.y
     mul r2.xyz, r2, r2.w
     mul r5.xyz, r2, c3.w
     add r6.xyz, c0, -v2
@@ -215,7 +215,7 @@ Pixel shader
     dp3_sat r0.w, r4, r6
     mul r6.xyz, r7, r0.w
     mul r7.xyz, r7, c8
-    nrm r9.xyz, r8
+    nrm r9.xyz, r8            // r0.xyz = |r8|
     dp3_sat r0.w, r4, r9
     pow_sat r2.w, r0.w, c11.y
     mul r7.xyz, r7, r2.w
