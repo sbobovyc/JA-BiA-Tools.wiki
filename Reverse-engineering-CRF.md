@@ -103,7 +103,6 @@ Vertex shader for USP 45:
     dp3 o6.y, r0, c1
     dp3 o6.z, r0, c2
     mov r0.w, c14.z     // r0.w = 1   
-    // Expand from compressed D3DCOLOR to –1 to 1 range
     mad r1, v0.xyzx, c14.zzzw, c14.wwwz    // r1.x = position.x * 1 + 0
                                            // r1.y = position.y * 1 + 0
                                            // r1.z = position.z * 1 + 0
