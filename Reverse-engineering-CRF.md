@@ -10,11 +10,6 @@ Real Time Rendering - more theoretical description of normal mapping
 ShaderX 1 - example of using D3DCOLOR to store normals, tangents and bitangents, example of compressed vertex stream declaration  
 Real Time shader Programming - transforming normal vecotrs
 
-Notes:
-D3DDECLTYPE_D3DCOLOR has the order RGBA, and I have it as BGRA in my code! Fit it!
-D3DCOLOR automatically gets quantized (division by 255 is automatic)
-converting unsigned byte to float by multiply by 1.0/127.5 and subtract 1.0, this will simplify my code
-
 cX registers are constants, rX registers are temporary registers
 
 Models that don't have skeletons:
