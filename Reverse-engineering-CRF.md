@@ -83,7 +83,7 @@ Vertex shader for USP 45:
     dcl_texcoord3 o4.xyz    // output transformed tangent
     dcl_texcoord4 o5.xyz    // output transformed blendweights
     dcl_texcoord5 o6.xyz    // output transformed normal
-    dcl_texcoord6 o7
+    dcl_texcoord6 o7        // some kind of constant, not used in ps
     dcl_texcoord8 o8
     dcl_texcoord9 o9.xy     // output scaled diffuse UVs
     // mad = multiply add
