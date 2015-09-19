@@ -163,7 +163,7 @@ Pixel shader
     dcl_texcoord v0.xy     // non-scaled diffuse UVs
     dcl_texcoord1 v1.xyz   // 
     dcl_texcoord2 v2.xyz
-    dcl_texcoord3 v3.xyz   // transformed 2nd set of UVs
+    dcl_texcoord3 v3.xyz   // transformed tangents
     dcl_texcoord4 v4.xyz   // transformed blendweights 
     dcl_texcoord5 v5.xyz   // transformed normals
     dcl_texcoord8 v6
