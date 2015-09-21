@@ -9,7 +9,8 @@ Shaders for Game Programmers and Artists - discussion about bump map vs normal m
 Real Time Rendering - more theoretical description of normal mapping  
 ShaderX 1 - example of using D3DCOLOR to store normals, tangents and bitangents, example of compressed vertex stream declaration  
 Real Time shader Programming - transforming normal vecotrs  
-Data Structures and Algorithms for Game Developers - some details about DXT compression and normal maps
+Data Structures and Algorithms for Game Developers - some details about DXT compression and normal maps  
+Real Time Rendering Tricks and Techniques in DirectX - extensive examples of pixel shaders and bump mapping
 
 cX registers are constants, rX registers are temporary registers
 
