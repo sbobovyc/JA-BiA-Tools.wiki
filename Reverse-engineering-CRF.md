@@ -8,7 +8,8 @@ Learn Vertex & Pixel Shader Programming With DirectX 9 - great examples of shade
 Shaders for Game Programmers and Artists - discussion about bump map vs normal map  
 Real Time Rendering - more theoretical description of normal mapping  
 ShaderX 1 - example of using D3DCOLOR to store normals, tangents and bitangents, example of compressed vertex stream declaration  
-Real Time shader Programming - transforming normal vecotrs
+Real Time shader Programming - transforming normal vecotrs  
+Data Structures and Algorithms for Game Developers - some details about DXT compression and normal maps
 
 cX registers are constants, rX registers are temporary registers
 
