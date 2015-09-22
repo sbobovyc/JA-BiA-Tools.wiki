@@ -47,6 +47,7 @@ pak_magick.exe -h
 
 ## First steps
 **pak_magick.exe now supports .pak.crypt files.**  
+**JABIA uses cryptopp**  
 1. copy configs_win32.pak,interface_win32.pak and all .pak/.pak.crypt files found in JABiA's root directory to a work directory  
 2. unpack configs_win32.pak and interface_win32.pak  
 3. unpack all the data\*_win32.pak files sequentially, starting with data_win32.pak  
