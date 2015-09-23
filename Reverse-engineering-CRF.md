@@ -110,7 +110,7 @@ Vertex shader for USP 45:
                                            // r1.w = position.x * 0 + 1
     // dp4 = 4 element dot product
     // Here the vertex must be transformed by the transform matrix, but I am not sure how it's constructed.
-    // Maybe c0,c1,c2 is the WorldTransform and c3,c4,c5 is ViewTransform*Projection?
+    // Maybe c0,c1,c2 is the WorldTransform and c3,c4,c5,c6 is ViewTransform*Projection?
     // m4x3 r1, c0 (macro)
     dp4 r0.x, r1, c0    // r0.x = r1.x*c0.x + r1.y*c0.y + r1.z*c0.z + r1.w*c0.w
     dp4 r0.z, r1, c2
