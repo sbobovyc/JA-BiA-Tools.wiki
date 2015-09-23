@@ -96,6 +96,7 @@ Vertex shader for USP 45:
     // dp3 = 3 element dot product
     // since v4 has the normals, 
     // it looks like c0,c1,c2 contain an orthogonal WorldViewProjection matrix since the transformed normal was not renormalized
+    // m3x3 r0, c0 (macro)
     dp3 o6.x, r0, c0    // o6.x = r0.x*c0.x  + r0.y*c0.y + r0.z*c0.z
     dp3 o6.y, r0, c1
     dp3 o6.z, r0, c2
@@ -123,6 +124,7 @@ Vertex shader for USP 45:
                                          // r1.y = v5.y * 2 - 1
                                          // r1.z = v5.x * 2 - 1
     // transform tangents
+    // m3x3 r1, c0 (macro)
     dp3 o4.x, r1, c0
     dp3 o4.y, r1, c1
     dp3 o4.z, r1, c2
@@ -131,6 +133,7 @@ Vertex shader for USP 45:
                                          // r1.y = v1.y * 2 - 1
                                          // r1.z = v1.x * 2 - 1
     // transform blendweights
+    // m3x3 r1, c0 (macro)
     dp3 o5.x, r1, c0
     dp3 o5.y, r1, c1
     dp3 o5.z, r1, c2
