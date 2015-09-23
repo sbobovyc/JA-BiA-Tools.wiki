@@ -96,9 +96,9 @@ Vertex shader for USP 45:
                                          // r0.w is not updated due to mask!
     // dp3 = 3 element dot product
     // since v4 has the normals, 
-    // it looks like c0,c1,c2 contain an orthogonal WorldViewProjection matrix since the transformed normal was not renormalized
+    // it looks like WorldViewProjection transform is orthogonal since the transformed normal was not renormalized
     // If 3x3 matrix only contains rotations, it's transpose = inverse,
-    // so another theory is that c0,c1,c2 is only WorldTransform (Transpose) matrix since it's a 3x4 instead of 
+    // so another theory is that c0,c1,c2 is only WorldTransform (Transpose) matrix since it's a 3x3 instead of 
 4x4
     // m3x3 r0, c0 (macro)
     dp3 o6.x, r0, c0    // o6.x = r0.x*c0.x  + r0.y*c0.y + r0.z*c0.z
