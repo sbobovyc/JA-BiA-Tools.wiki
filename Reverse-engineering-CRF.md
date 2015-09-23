@@ -66,7 +66,7 @@ c9 = 0	0	0	0
 ```
 
 Vertex shader for USP 45:
-```
+```GLSL 
     vs_3_0
     // c14 is a constant 
     def c14, 2, -1, 1, 0 // c14.xyzw = {2,-1,1,0}
