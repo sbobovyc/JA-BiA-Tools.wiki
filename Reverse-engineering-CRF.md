@@ -167,7 +167,7 @@ Vertex shader for USP 45:
 ```
 
 Pixel shader
-```
+```GLSL
     ps_3_0
     def c10, 2, -1, 1, 0.5
     def c11, 0, 32, 0, 0
