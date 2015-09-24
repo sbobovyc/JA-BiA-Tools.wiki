@@ -183,7 +183,7 @@ Pixel shader
     dcl_2d s0
     dcl_2d s1
     add r0.xyz, c2, -v2
-    dp3 r0.w, r0, r0             // r0.w = r0^2 
+    dp3 r0.w, r0, r0             // 
     mov r1.z, c10.z              // r1.z = 1
     mad r1.x, r0.w, -c2.w, r1.z  // r1.x = r0.w * -c2.w + 1
     rsq r0.w, r0.w               // r0.w = 1/sqrt(r0.w)
