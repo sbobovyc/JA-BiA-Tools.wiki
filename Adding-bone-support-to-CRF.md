@@ -135,4 +135,6 @@ byte4 blendindices;
 ```  
 
 Some skinned meshes, such as helmets, hair, etc, have 3 streams. First stream has the vertex position, normals, UVs and perhaps blendweights (though they do not add up to 1), second stream is some unknown stream made of 2 floats for each vertex, and the third stream is 4 blendindices that are 0.  
-Stream with declaration 0xc has blend index/weights.
+Stream with declaration 0xc has blend index/weights.  
+
+Models have a mapping table that map blendindices to bone IDs. 
