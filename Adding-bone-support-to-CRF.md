@@ -138,3 +138,4 @@ Some skinned meshes, such as helmets, hair, etc, have 3 streams. First stream ha
 Stream with declaration 0xc has blend index/weights.  
 
 Models have a mapping table that map blendindices to bone IDs. 
+![skinned bone](https://github.com/sbobovyc/JA-BiA-Tools/raw/master/doc/bones/skinned_bone_weights.png) 
