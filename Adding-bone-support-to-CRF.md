@@ -143,4 +143,7 @@ Skeleton:
 	Mesh: 0, map of blendindices to bones (7, 8, 9, 10, 11, 12, 13, 14, 17, 18, 19, 20, 21, 22, 23, 24)
 	Mesh: 1, map of blendindices to bones (0, 1, 2, 3, 5, 6, 7, 8, 9, 15, 16, 17, 18, 19)
 ```
-![skinned bone](https://github.com/sbobovyc/JA-BiA-Tools/raw/master/doc/bones/skinned_bone_weights.png) 
+![skinned bone](https://github.com/sbobovyc/JA-BiA-Tools/raw/master/doc/bones/skinned_bone_weights.png)  
+
+CAF animation  
+Offset 0x34 is possible joint count. 
