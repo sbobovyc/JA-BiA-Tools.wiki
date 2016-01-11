@@ -146,4 +146,5 @@ Skeleton:
 ![skinned bone](https://github.com/sbobovyc/JA-BiA-Tools/raw/master/doc/bones/skinned_bone_weights.png)  
 
 CAF animation  
+First byte may be 2x the number of joints in model.
 Offset 0x34 is possible joint count. 
