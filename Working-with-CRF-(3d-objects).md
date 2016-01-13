@@ -83,77 +83,15 @@ For example, the following will scale the AKM by 10 and translate it 10 on y axi
 The following will read in the AKM and write it out:  
 ```python crf_magick.py --write akm_01.crf new_akm.crf```  
 
-The following is the example of the info output: 
+The following is an example of info output:
+```python crf_magick.py --info usp_45_01.crf```  
+
 ```
-python crf_magick.py --info akm_01.crf 
-===Parsing header===
-Footer offset 1: 0x106b3, footer offset 2: 0x106f3
-Footer entries 2
-===End of parsing header===
-===Parsing footer===
-Type: CRF_ROOT_NODE (0x0)
- Entry: 0
- File offset: 0x0
- Size: 0
- Unknown constants: (4294967295L, 1, 1, 0)
-Type: CRF_MESHFILE (0x1b4f7cc7)
- Entry: 1
- File offset: 0x14
- Size: 67231
- Unknown constants: (0, 0, 0, 0)
-Entry id: 0, entry name: root node, entry type: CRF_ROOT_NODE
-Entry id: 1, entry name: meshfile, entry type: CRF_MESHFILE
-===End of parsing footer===
-===Parsing meshfile===
+Pydot not installed, will not create graph.
+File: C:\Users\sbobovyc\usp_45_01.crf
 Number of meshes: 1
-Bounding box of entire model:  ((-0.28202876448631287, -1.4565869569778442, -7.7
-97624588012695), (0.28202876448631287, 1.422385811805725, 3.4082982540130615))
-Mesh 0, face/vertex list at 0x34
-Model vertices: 1526, faces: 993
-Vertex information starts at 0x1782
-Number of streams: 2
-Stream0 declaration: 0xc018021, stride: 32 bytes
-Vertex stream at 0x178b
-Stream1 declaration: 0x80000, stride: 8 bytes
-First blendweight and blendindex stream at 0xd653
-End of vertex data at 0x10603
-Bounding box of model 0: ((-0.28202876448631287, -1.4565869569778442, -7.7976245
-88012695), (0.28202876448631287, 1.422385811805725, 3.4082982540130615))
-==Parsing meshfile materials==
-Materials at: 0x1061b
-Material type: nm
-Material subtype: 0x100000004000000L
-Current state = read_diffuse
-Type: sffd
-Texture: wpn_ak47_02_c
-Current state = read_normal
-Type: smrn
-Texture: wpn_ak47_01_n
-Current state = read_overlay
-Type: 1tsc
-Texture:
-Current state = read_specular
-Type: lcps
-Texture:
-Custom data count 2
-Current state = read_specular_const
-Type: lcps
-0.553719997406 0.553719997406 0.553719997406
-Current state = read_custom
-Type: 1tsc
-custom1_1 = (0, 0, 0, 1)
-Type: 1tsc
-custom1_2 = 0
-0200000000000000000000000000000000000000
-Current state = done
-Current state = done
-Materials end at: 0x106b3
-==End of parsing meshfile materials==
-===End of parsing meshfile===
-Number of meshes: 1
-Model bounding box: ((-0.28202876448631287, -1.4565869569778442, -7.797624588012
-695), (0.28202876448631287, 1.422385811805725, 3.4082982540130615))
-Mesh number: 0, vertices= 1526, faces = 993
+Model bounding box: ((-0.14422965049743652, -1.0564026832580566, -1.8128454685211182), (0.2461031675338745, 0.7167925834655762, 0.7444033622741699))
+Mesh number: 0, vertices = 525, faces = 294
 ```
 
 **CRF file format**  
