@@ -6,7 +6,7 @@
 
 **Installing plugins**  
 
-1. Download Blender plugins in dis/io_scene_crf from [blender_1.0_tools.zip](https://github.com/sbobovyc/JA-BiA-Tools/archive/blender_1.0_tools.zip)  
+1. Download Blender plugins in dist/io_scene_crf from [blender_1.0_tools.zip](https://github.com/sbobovyc/JA-BiA-Tools/archive/blender_1.0_tools.zip)  
 2. copy io_scene_crf directory to your user Blender directory  
 ex. C:\Users\sbobovyc\AppData\Roaming\Blender Foundation\Blender\2.76\scripts\addons\io_scene_crf  
 [Blender reference documentation](http://wiki.blender.org/index.php/Doc:2.6/Manual/Introduction/Installing_Blender/DirectoryLayout)  
