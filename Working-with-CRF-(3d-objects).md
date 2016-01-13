@@ -74,6 +74,9 @@ This is a python script that can parse most CRF files. It is very helpful during
 * convert most CRF files to a static CRF file (useful to batch convert skinned models)
 * print out various information about the CRF
 
+To see all command line switches:  
+```python crf_magick.py -h```  
+
 For example, the following will scale the AKM by 10 and translate it 10 on y axis:  
 ```python crf_magick.py --write -s 10 -t 0 10 0 akm_01.crf new_akm.crf```  
 
