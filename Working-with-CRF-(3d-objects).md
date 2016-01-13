@@ -39,7 +39,7 @@ Now vertex color layer names are used to export various things:
 * vertex_blendweight_xyz  
 * vertex_blendweight_w
 
-**Export limitations**  
+**Exporter limitations**  
 * can only export static meshes, no supported for bones
 * mesh gets modified, so back up your work  
 * mesh must be composed of triangles (user must convert quads to triangles)
