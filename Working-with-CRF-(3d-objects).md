@@ -1,14 +1,14 @@
-**Warning, the Blender 2.69 plugins are in early stages of development. The importer and exporter have severe limitations.**  
-**Blender 2.62 and below are no longer supported.**  
+**Warning, the Blender 2.76 plugins are in early stages of development. The importer and exporter have severe limitations.**  
+**Blender 2.75 and below are no longer supported.**  
 **Huge thanks to Sir_Kane for the assistance of reversing CRF format. Also, thanks to Joe for the quick intro to plugins.**  
 **Latest version of plugins is 0.9. You should delete any previous plugins and replace them with this version.**
 
 
 **Installing plugins**  
 
-1. Download Blender plugins io_scene_crf.zip in [dist](https://github.com/sbobovyc/JA-BiA-Tools/tree/master/dist)  
+1. Download Blender plugins io_scene_crf in [dist](https://github.com/sbobovyc/JA-BiA-Tools/archive/blender_1.0_tools.zip)  
 2. copy io_scene_crf directory to your user Blender directory  
-ex. C:\Users\sbobovyc\AppData\Roaming\Blender Foundation\Blender\2.68\scripts\addons\io_scene_crf  
+ex. C:\Users\sbobovyc\AppData\Roaming\Blender Foundation\Blender\2.75\scripts\addons\io_scene_crf  
 [Blender reference documentation](http://wiki.blender.org/index.php/Doc:2.6/Manual/Introduction/Installing_Blender/DirectoryLayout)  
 3. Activate testing plugins: File->User Preferences-> Supported Level, make sure "Testing" is enabled  
 4. Activate plugin: Addons->Import-Export  
@@ -26,7 +26,7 @@ click the check box next to "JABIA CRF format"
 
 **Importer details**
 * can import most meshes (weapons, character models)
-* ~~no support for bones~~ **In 0.9, skeleton is imported but vertices are not skinned yet**  
+* **New in 1.0** skeleton is imported and vertices are skinned   
 
 **Exporting files**  
 1. Select a single or multiple objects.  
