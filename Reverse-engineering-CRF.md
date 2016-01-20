@@ -88,6 +88,8 @@ Vertex shader for USP 45:
     dcl_texcoord6 o7        // some kind of constant, not used in ps
     dcl_texcoord8 o8
     dcl_texcoord9 o9.xy     // output scaled diffuse UVs
+
+    // transform normals
     // mad = multiply add
     // Expand from compressed D3DCOLOR to –1 to 1 range
     mad r0.xyz, v4.zyxw, c14.x, c14.y    // r0.x = normal.z * 2 - 1
@@ -137,6 +139,7 @@ Vertex shader for USP 45:
     mad r1.xyz, v1.zyxw, c14.x, c14.y    // r1.x = v1.z * 2 - 1
                                          // r1.y = v1.y * 2 - 1
                                          // r1.z = v1.x * 2 - 1
+
     // transform blendweights
     // m3x3 r1, c0 (macro)
     dp3 o5.x, r1, c0
