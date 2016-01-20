@@ -135,12 +135,12 @@ Vertex shader for USP 45:
     dp3 o4.x, r1, c0
     dp3 o4.y, r1, c1
     dp3 o4.z, r1, c2
+
+    // transform blendweights
     // Expand from compressed D3DCOLOR to –1 to 1 range
     mad r1.xyz, v1.zyxw, c14.x, c14.y    // r1.x = v1.z * 2 - 1
                                          // r1.y = v1.y * 2 - 1
                                          // r1.z = v1.x * 2 - 1
-
-    // transform blendweights
     // m3x3 r1, c0 (macro)
     dp3 o5.x, r1, c0
     dp3 o5.y, r1, c1
