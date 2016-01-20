@@ -149,8 +149,12 @@ Vertex shader for USP 45:
     add r1.y, -r0.w, c14.z
     mul_sat r1.x, r1.x, r1.y
     add_sat o8.w, r0.w, -r1.x
+
+    // transform 2nd set of UV
     mad o1.zw, v3.xyxy, c12.xyxy, c12    // output texcord1.z = v3.x * 0.5 + 0.5
                                          // output texcord1.w = v3.y * 0.5 + 0.5
+
+    // transform 1st set of UV
     // is adjustment by 0.5 for mapping texels to pixels?
     mad r1.xy, v2, c11, c11.zwzw    // temp1.x = v2.x * 0.5 + 0.5
                                     // temp1.y = v2.y * 0.5 + 0.5
