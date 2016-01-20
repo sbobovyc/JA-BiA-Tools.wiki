@@ -14,7 +14,7 @@ Real Time Rendering Tricks and Techniques in DirectX - extensive examples of pix
 
 cX registers are constants, rX registers are temporary registers
 
-Models that don't have skeletons:
+Models that don't have skeletons have the following vertex buffer layout:
 ```
 /* Specify buffer layout with type/name pairs, e.g. "float3 position;"
    HLSL Base types: bool, byte, short, int, half, float, double
