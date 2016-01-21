@@ -85,7 +85,7 @@ Pixel shader float constant registers:
 | 12       | 0.120          | 0.300         | 0.900          | 0.000 |   |
 | 13       | 0.000          | 0.000         | 0.000          | 0.000 |   |
 
-Vertex shader for USP 45:
+Vertex shader:
 ```GLSL 
     vs_3_0
     // c14 is a constant 
@@ -196,7 +196,7 @@ Vertex shader for USP 45:
 // approximately 38 instruction slots used
 ```
 
-Pixel shader
+Pixel shader:
 ```GLSL
     ps_3_0
     def c10, 2, -1, 1, 0.5
