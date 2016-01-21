@@ -14,6 +14,7 @@ Real Time Rendering Tricks and Techniques in DirectX - extensive examples of pix
 
 cX registers are constants, rX registers are temporary registers
 
+# Static meshes
 Models that don't have skeletons have the following vertex buffer layout:
 ```
 /* Specify buffer layout with type/name pairs, e.g. "float3 position;"
@@ -304,3 +305,17 @@ Pixel shader
 // approximately 104 instruction slots used (2 texture, 102 arithmetic)
 
 ```
+
+# Skinned meshes
+
+| Stream      | Offset | Type        | Method  | Usage       | UsageIndex |
+|-------------|--------|-------------|---------|-------------|------------|
+| 0           | 0      | FLOAT3      | DEFAULT | POSITION    |            |
+| 0           | 12     | D3DCOLOR    | DEFAULT | COLOR       |            |
+| 0           | 16     | D3DCOLOR    | DEFAULT | COLOR       |            |
+| 0           | 20     | SHORT2N     | DEFAULT | TEXCOORD    |            |
+| 0           | 24     | SHORT2N     | DEFAULT | TEXCOORD    |            |
+| 0           | 28     | BLENDWEIGHT | DEFAULT | BLENDWEIGHT |            |
+| 2           | 0      | BLENDWEIGHT | DEFAULT | BLENDWEIGHT |            |
+| 2           | 4      | BLENDWEIGHT | DEFAULT | BLENDWEIGHT |            |
+| D3DDECL_END |        |             |         |             |            |
