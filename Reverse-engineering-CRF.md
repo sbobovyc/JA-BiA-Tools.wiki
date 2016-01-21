@@ -42,7 +42,7 @@ ubyte4 blendweight;
 ```
 
 # USP 45 example  
-Vertex Shader Float Constant Registers  
+Vertex shader float constant registers:  
 
 | Register |          |         |           |           |                                              |
 |----------|----------|---------|-----------|-----------|----------------------------------------------|
@@ -66,20 +66,24 @@ Vertex Shader Float Constant Registers
 
 Specular constant (defined in object materials) is passed through pixel shader constant float register c8. Example, USP 45 has a specular constant of (0.170, 0.170, 0.170, 0). Looking at device state at the call to DrawIndexedPrimitive that constant will be in that register.  
 
-```
-Pixel shader float constants:
-Register	0	1	2	3
-c0 = -6.435822E+08	5E+08	-5.794842E+08	0
-c1 = 0.3247058	0.3458823	0.4235294	0
-c2 = -636.7696	-18.1452	-1360.013	0.0001511053
-c3 = 0.4	0.4	0.35	1
-c4 = -686.0895	-39.44279	-1283.386	0.000144461
-c5 = 0.32	0.32	0.4	1
-c6 = 0.2941177	0.345098	0.6862745	0
-c7 = 0.09019608	0.09019608	0.09019608	0
-c8 = 0.17022	0.17022	0.17022	0
-c9 = 0	0	0	0
-```
+Pixel shader float constant registers:  
+
+| Register |                |               |                |       |   |
+|----------|----------------|---------------|----------------|-------|---|
+| 0        | -643582208.000 | 500000000.000 | -579484160.000 | 0.000 |   |
+| 1        | 0.325          | 0.346         | 0.424          | 0.000 |   |
+| 2        | -661.576       | -19.550       | -1353.910      | 0.000 |   |
+| 3        | 0.400          | 0.400         | 0.350          | 1.000 |   |
+| 4        | -671.998       | -40.875       | -1263.387      | 0.000 |   |
+| 5        | 0.320          | 0.320         | 0.400          | 1.000 |   |
+| 6        | 0.294          | 0.345         | 0.686          | 0.000 |   |
+| 7        | 0.090          | 0.090         | 0.090          | 0.000 |   |
+| 8        | 0.170          | 0.170         | 0.170          | 0.000 | specular constant?  |
+| 9        | 0.000          | 0.000         | 0.000          | 0.000 |   |
+| 10       | 0.090          | 0.090         | 0.090          | 0.000 |   |
+| 11       | 3.000          | 15.000        | 0.100          | 0.200 |   |
+| 12       | 0.120          | 0.300         | 0.900          | 0.000 |   |
+| 13       | 0.000          | 0.000         | 0.000          | 0.000 |   |
 
 Vertex shader for USP 45:
 ```GLSL 
