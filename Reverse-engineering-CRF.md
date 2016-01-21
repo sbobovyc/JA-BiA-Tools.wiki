@@ -29,6 +29,17 @@ ushort2 uv1;
 ubyte4 blendweight;
 ```
 
+| Stream      | Offset | Type     | Method  | Usage       | UsageIndex |
+|-------------|--------|----------|---------|-------------|------------|
+| 0           | 0      | FLOAT3   | DEFAULT | POSITION    | 0          |
+| 0           | 12     | D3DCOLOR | DEFAULT | COLOR       | 0          |
+| 0           | 16     | D3DCOLOR | DEFAULT | COLOR       | 1          |
+| 0           | 20     | SHORT2N  | DEFAULT | TEXCOORD    | 0          |
+| 0           | 24     | SHORT2N  | DEFAULT | TEXCOORD    | 1          |
+| 0           | 28     | D3DCOLOR | DEFAULT | BLENDWEIGHT | 1          |
+| D3DDECL_END |        |          |         |             |            |
+
+
 ```
 Vertex shader float constants:
 c0 = -0.895	-0.053	-0.443	-633.405
