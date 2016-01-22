@@ -146,11 +146,12 @@ Vertex shader:
     dp4 o0.w, r0, c6
     dp4 r0.w, r0, c10
     mad_sat r0.w, r0.w, c8.x, c8.y
+
+    // transform tangents
     // Expand from compressed D3DCOLOR to –1 to 1 range
     mad r1.xyz, v5.zyxw, c14.x, c14.y    // r1.x = v5.z * 2 - 1
                                          // r1.y = v5.y * 2 - 1
                                          // r1.z = v5.x * 2 - 1
-    // transform tangents
     // m3x3 r1, c0 (macro)
     dp3 o4.x, r1, c0
     dp3 o4.y, r1, c1
