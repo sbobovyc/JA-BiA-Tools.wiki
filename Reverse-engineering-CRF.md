@@ -94,15 +94,13 @@ Vertex shader:
     vs_3_0
     // c14 is a constant 
     def c14, 2, -1, 1, 0 // c14.xyzw = {2,-1,1,0}
-    // vertex position in register v0
-    dcl_position v0
-    // blendweight1 in register v1
-    dcl_blendweight1 v1
-    dcl_texcoord v2    // UVs (texture coordinates)
-    dcl_texcoord1 v3   // 2nd set of UVs
-    dcl_color v4       // normals
-    dcl_color1 v5      // tangents
-    dcl_position o0    // output transformed vertex position
+    dcl_position v0     // vertex position in register v0
+    dcl_blendweight1 v1 // blendweight1 in register v1
+    dcl_texcoord v2     // UVs (texture coordinates)
+    dcl_texcoord1 v3    // 2nd set of UVs?
+    dcl_color v4        // normals
+    dcl_color1 v5       // tangents?
+    dcl_position o0     // output transformed vertex position
     dcl_texcoord o1         // output {non-scaled diffuse UVs, non-scaled 2nd set of UVs}
     dcl_texcoord1 o2.xyz    // some normalized vector
     dcl_texcoord2 o3.xyz    // output vector from position to something
