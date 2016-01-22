@@ -6,6 +6,7 @@ Mapping texels to pixels:  https://msdn.microsoft.com/en-us/library/windows/desk
 Destination register masks: https://msdn.microsoft.com/en-us/library/windows/desktop/bb172949%28v=vs.85%29.aspx  
 How input and output semantics work: https://msdn.microsoft.com/en-us/library/windows/desktop/bb944006%28v=vs.85%29.aspx  
 D3D types: https://msdn.microsoft.com/en-us/library/windows/desktop/bb172533%28v=vs.85%29.aspx  
+D3DVERTEXELEMENT9 structure: https://msdn.microsoft.com/en-us/library/windows/desktop/bb172630%28v=vs.85%29.aspx
 
 Learn Vertex & Pixel Shader Programming With DirectX 9 - great examples of shader asm  
 Shaders for Game Programmers and Artists - discussion about bump map vs normal map  
