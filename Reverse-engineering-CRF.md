@@ -64,9 +64,7 @@ Vertex shader float constant registers:
 | 11       | 0.500    | 0.500   | 0.500     | 0.500     |                                              |
 | 12       | 0.500    | 0.500   | 0.500     | 0.500     |                                              |
 | 13       | 1.000    | 1.000   | 0.000     | 0.000     | some kind of scaling factor for diffuse UVs? |
-| 14       | 0.938    | 0.000   | 0.347     | 0.071     |                                              |
-| 15       | -0.000   | 1.000   | -0.000    | -0.005    |                                              |
-| 16       | -0.347   | 0.000   | 0.938     | -1.926    |                                              |
+| 14       | 2.000    | -1.000  | 1.000     | 0.000     | Set in vertex shader                         |
 
 Specular constant (defined in object materials) is passed through pixel shader constant float register c8. Example, USP 45 has a specular constant of (0.170, 0.170, 0.170, 0). Looking at device state at the call to DrawIndexedPrimitive that constant will be in that register.  
 
