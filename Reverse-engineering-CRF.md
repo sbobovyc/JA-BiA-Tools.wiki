@@ -183,14 +183,18 @@ Vertex shader:
                                     // output texcoord09.y = temp1.y * 1
     mov o1.xy, r1                   // output texcoord01 (UVs) = temp1
 
-    // need to figure this out
-    add r1.xyz, r0, -c7             // c7 is either light, camera or most likely eye position
-    mov o3.xyz, r0
+    // calculate and normalize some vector
+    // c7 is either light, camera or most likely eye position
+    add r1.xyz, r0, -c7             // vertex world position - c7
+    mov o3.xyz, r0                  // save vertex world position in o3
     dp3 r0.x, r1, r1                // r0.x = r1.x*r1.x + r1.y*r1.y + r1.z*r1.z (sum of squares)
     rsq r0.x, r0.x                  // r0.x = 1 / sqrt(r0.x) = 1/d
     mul o2.xyz, r1, r0.x            // o2.x = r1.x * 1/d
                                     // o2.y = r1.y * 1/d
                                     // o2.z = r1.z * 1/d (normalized each component)
+                                    // o2 has a normalized light, camera or eye vector
+
+    // unknown
     mov o7, c14.zzww
     mov o8.xyz, c9
 
