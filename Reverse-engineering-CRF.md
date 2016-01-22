@@ -20,15 +20,15 @@ cX registers are constants, rX registers are temporary registers
 # Static meshes
 Models that don't have skeletons have the following vertex buffer layout:
 
-| Stream      | Offset | Type     | Method  | Usage       | UsageIndex |
-|-------------|--------|----------|---------|-------------|------------|
-| 0           | 0      | FLOAT3   | DEFAULT | POSITION    | 0          |
-| 0           | 12     | D3DCOLOR | DEFAULT | COLOR       | 0          |
-| 0           | 16     | D3DCOLOR | DEFAULT | COLOR       | 1          |
-| 0           | 20     | SHORT2N  | DEFAULT | TEXCOORD    | 0          |
-| 0           | 24     | SHORT2N  | DEFAULT | TEXCOORD    | 1          |
-| 0           | 28     | D3DCOLOR | DEFAULT | BLENDWEIGHT | 1          |
-| D3DDECL_END |        |          |         |             |            |
+| Stream      | Offset | Type     | Method  | Usage       | UsageIndex | Remark              |
+|-------------|--------|----------|---------|-------------|------------|---------------------|
+| 0           | 0      | FLOAT3   | DEFAULT | POSITION    | 0          | Vertex position     |
+| 0           | 12     | D3DCOLOR | DEFAULT | COLOR       | 0          | Normal              |
+| 0           | 16     | D3DCOLOR | DEFAULT | COLOR       | 1          | Unknown (Tangents?) |
+| 0           | 20     | SHORT2N  | DEFAULT | TEXCOORD    | 0          | Texture coordinates |
+| 0           | 24     | SHORT2N  | DEFAULT | TEXCOORD    | 1          | Unknown             |
+| 0           | 28     | D3DCOLOR | DEFAULT | BLENDWEIGHT | 1          | Unknown             |
+| D3DDECL_END |        |          |         |             |            |                     |
 
 ```
 /* Specify buffer layout with type/name pairs, e.g. "float3 position;"
