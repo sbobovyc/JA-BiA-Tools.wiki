@@ -18,7 +18,7 @@ Welcome to the JA-BiA-Tools wiki!
 [Compiling project from source](https://github.com/sbobovyc/JA-BiA-Tools/wiki/Compiling-project-from-source)  
 
 **Reverse engineering notes**  
-[CRF materials] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/CRF-materials)  
+[CRF materials](https://github.com/sbobovyc/JA-BiA-Tools/wiki/CRF-materials)  
 [Refactoring code] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Refactoring-code)  
 [Adding bone support to CRF] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Adding-bone-support-to-CRF)  
 [Reverse engineering JABIA items] (https://github.com/sbobovyc/JA-BiA-Tools/wiki/Reverse-engineering-JABIA-items)  
